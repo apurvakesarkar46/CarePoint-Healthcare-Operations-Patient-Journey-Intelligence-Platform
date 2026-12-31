@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="860" viewBox="0 0 1440 860" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <linearGradient id="ehdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f4c81"/>
+    </linearGradient>
+    <filter id="esh" x="-3%" y="-5%" width="106%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="860" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1440" height="72" fill="url(#ehdr)"/>
+  <text x="34" y="34" fill="#fff" font-size="22" font-weight="700">CarePoint Healthcare Data Warehouse — Entity-Relationship Diagram (Mission C)</text>
+  <text x="34" y="56" fill="#cbd5e1" font-size="12.5">Owner: Zaid (Student 2)  |  Normalized 3NF Relational Model  |  Surrogate PKs + Natural UKs + Enforced Foreign Keys  |  MySQL 8.0 / SQLite Mirror</text>
+
+  <!-- Connector lines -->
+  <g stroke="#64748b" stroke-width="1.6" fill="none">
+    <path d="M 270 165 L 330 165"/>
+    <path d="M 270 215 L 300 215 L 300 355 L 330 355"/>
+    <path d="M 270 230 L 290 230 L 290 545 L 330 545"/>
+    <path d="M 455 250 L 455 300"/>
+    <path d="M 270 430 L 330 430"/>
+    <path d="M 270 470 L 305 470 L 305 565 L 330 565"/>
+    <path d="M 150 515 L 150 565"/>
+    <path d="M 270 500 L 285 500 L 285 745 L 640 745"/>
+    <path d="M 580 390 L 640 390 L 640 535 L 580 535" stroke="none"/>
+    <path d="M 455 472 L 455 502"/>
+    <!-- Visit fan out -->
+    <path d="M 580 555 L 635 555 L 635 190 L 680 190"/>
+    <path d="M 580 570 L 635 570 L 635 375 L 680 375"/>
+    <path d="M 580 585 L 680 585"/>
+    <path d="M 580 605 L 635 605 L 635 745 L 680 745"/>
+    <!-- Rx -> Dispense -->
+    <path d="M 940 375 L 1030 375"/>
+    <!-- Bill -> Payment -->
+    <path d="M 940 585 L 1030 585"/>
+  </g>
+
+  <!-- Helper label badges -->
+  <g font-size="9.5" fill="#0f4c81" font-weight="700">
+    <text x="292" y="159">1:N</text>
+    <text x="462" y="279">1:N</text>
+    <text x="462" y="492">1:N</text>
+    <text x="157" y="544">1:N</text>
+    <text x="975" y="368">1:N</text>
+    <text x="975" y="578">1:N</text>
+    <text x="646" y="184">1:N</text>
+    <text x="646" y="369">1:N</text>
+    <text x="618" y="579">1:N</text>
+    <text x="646" y="739">1:N</text>
+  </g>
+
+  <!-- Entities -->
+  <!-- DEPARTMENT -->
+  <g transform="translate(30,108)" filter="url(#esh)">
+    <rect width="240" height="145" rx="8" fill="#fff" stroke="#0f4c81" stroke-width="1.5"/>
+    <rect width="240" height="30" rx="8" fill="#0f4c81"/>
+    <rect y="18" width="240" height="12" fill="#0f4c81"/>
+    <text x="120" y="20" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">DEPARTMENT</text>
+    <g font-size="10.5" fill="#1e293b">
+      <text x="12" y="49"><tspan font-weight="700" fill="#b45309">PK</tspan> department_sk (BIGINT)</text>
+      <text x="12" y="67"><tspan font-weight="700" fill="#0d9488">UK</tspan> department_id (VARCHAR)</text>
+      <text x="12" y="85">department_name</text>
+      <text x="12" y="103">department_type</text>
+      <text x="12" y="121">active_flag (CHECK Y/N)</text>
+      <text x="12" y="137">updated_at</text>
+    </g>
+  </g>
+
+  <!-- PATIENT -->
+  <g transform="translate(30,305)" filter="url(#esh)">
+    <rect width="240" height="210" rx="8" fill="#fff" stroke="#0d9488" stroke-width="1.5"/>
+    <rect width="240" height="30" rx="8" fill="#0d9488"/>
+    <rect y="18" width="240" height="12" fill="#0d9488"/>
+    <text x="120" y="20" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">PATIENT</text>
+    <g font-size="10.5" fill="#1e293b">
+      <text x="12" y="49"><tspan font-weight="700" fill="#b45309">PK</tspan> patient_sk (BIGINT)</text>
+      <text x="12" y="67"><tspan font-weight="700" fill="#0d9488">UK</tspan> canonical_patient_key</text>
+      <text x="12" y="85">primary_patient_id</text>
+      <text x="12" y="103">name_token (synthetic)</text>
+      <text x="12" y="121">dob | gender_code (M/F/O/U)</text>
+      <text x="12" y="139">phone_token (synthetic)</text>
+      <text x="12" y="157">city | registration_date</text>
+      <text x="12" y="175">source_system | updated_at</text>
+      <text x="12" y="193">is_active | etl_batch_id</text>
+    </g>
+  </g>
+
+  <!-- PATIENT_XREF -->
+  <g transform="translate(30,565)" filter="url(#esh)">
+    <rect width="240" height="142" rx="8" fill="#fff" stroke="#0d9488" stroke-width="1.5"/>
+    <rect width="240" height="30" rx="8" fill="#0f766e"/>
+    <rect y="18" width="240" height="12" fill="#0f766e"/>
+    <text x="120" y="20" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">PATIENT_XREF</text>
+    <g font-size="10.5" fill="#1e293b">
+      <text x="12" y="49"><tspan font-weight="700" fill="#b45309">PK</tspan> xref_sk</text>
+      <text x="12" y="67"><tspan font-weight="700" fill="#0d9488">UK</tspan> (source_system, source_patient_id)</text>
+      <text x="12" y="85"><tspan font-weight="700" fill="#6d28d9">FK</tspan> canonical_patient_key</text>
+      <text x="12" y="103">match_rule (no name-only!)</text>
+      <text x="12" y="121">match_confidence | status</text>
+    </g>
+  </g>
+
+  <!-- DOCTOR -->
+  <g transform="translate(330,108)" filter="url(#esh)">
+    <rect width="250" height="142" rx="8" fill="#fff" stroke="#0f4c81" stroke-width="1.5"/>
+    <rect width="250" height="30" rx="8" fill="#0f4c81"/>
+    <rect y="18" width="250" height="12" fill="#0f4c81"/>
+    <text x="125" y="20" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">DOCTOR</text>
+    <g font-size="10.5" fill="#1e293b">
+      <text x="12" y="49"><tspan font-weight="700" fill="#b45309">PK</tspan> doctor_sk</text>
+      <text x="12" y="67"><tspan font-weight="700" fill="#0d9488">UK</tspan> doctor_id</text>
+      <text x="12" y="85"><tspan font-weight="700" fill="#6d28d9">FK</tspan> department_id</text>
+      <text x="12" y="103">doctor_token | specialty</text>
+      <text x="12" y="121">active_flag | updated_at</text>
+    </g>
+  </g>
+
+  <!-- APPOINTMENT -->
+  <g transform="translate(330,300)" filter="url(#esh)">
+    <rect width="250" height="172" rx="8" fill="#fff" stroke="#2563eb" stroke-width="1.5"/>
+    <rect width="250" height="30" rx="8" fill="#1d4ed8"/>
+    <rect y="18" width="250" height="12" fill="#1d4ed8"/>
+    <text x="125" y="20" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">APPOINTMENT</text>
+    <g font-size="10.5" fill="#1e293b">
+      <text x="12" y="49"><tspan font-weight="700" fill="#b45309">PK</tspan> appointment_sk</text>
+      <text x="12" y="67"><tspan font-weight="700" fill="#0d9488">UK</tspan> appointment_id</text>
+      <text x="12" y="85"><tspan font-weight="700" fill="#6d28d9">FK</tspan> canonical_patient_key</text>
+      <text x="12" y="103"><tspan font-weight="700" fill="#6d28d9">FK</tspan> department_id | doctor_id</text>
+      <text x="12" y="121">appointment_datetime</text>
+      <text x="12" y="139">status | source_system</text>
+      <text x="12" y="157">etl_batch_id | loaded_at</text>
+    </g>
+  </g>
+
+  <!-- VISIT -->
+  <g transform="translate(330,502)" filter="url(#esh)">
+    <rect width="250" height="186" rx="8" fill="#fff" stroke="#2563eb" stroke-width="1.8"/>
+    <rect width="250" height="30" rx="8" fill="#1e40af"/>
+    <rect y="18" width="250" height="12" fill="#1e40af"/>
+    <text x="125" y="20" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">VISIT (Core Hub)</text>
+    <g font-size="10.5" fill="#1e293b">
+      <text x="12" y="49"><tspan font-weight="700" fill="#b45309">PK</tspan> visit_sk</text>
+      <text x="12" y="67"><tspan font-weight="700" fill="#0d9488">UK</tspan> visit_id</text>
+      <text x="12" y="85"><tspan font-weight="700" fill="#6d28d9">FK</tspan> appointment_id (NULL=walk-in)</text>
+      <text x="12" y="103"><tspan font-weight="700" fill="#6d28d9">FK</tspan> canonical_patient_key</text>
+      <text x="12" y="121"><tspan font-weight="700" fill="#6d28d9">FK</tspan> department_id</text>
+      <text x="12" y="139">checkin_time</text>
+      <text x="12" y="157">consultation_start / end</text>
+      <text x="12" y="175">visit_status | etl_batch_id</text>
+    </g>
+  </g>
+
+  <!-- LAB_ORDER -->
+  <g transform="translate(680,108)" filter="url(#esh)">
+    <rect width="260" height="162" rx="8" fill="#fff" stroke="#0891b2" stroke-width="1.5"/>
+    <rect width="260" height="30" rx="8" fill="#0891b2"/>
+    <rect y="18" width="260" height="12" fill="#0891b2"/>
+    <text x="130" y="20" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">LAB_ORDER</text>
+    <g font-size="10.5" fill="#1e293b">
+      <text x="12" y="49"><tspan font-weight="700" fill="#b45309">PK</tspan> lab_order_sk</text>
+      <text x="12" y="67"><tspan font-weight="700" fill="#0d9488">UK</tspan> lab_order_id</text>
+      <text x="12" y="85"><tspan font-weight="700" fill="#6d28d9">FK</tspan> visit_id</text>
+      <text x="12" y="103">test_code | lab_status</text>
+      <text x="12" y="121">ordered_at | sample_collected_at</text>
+      <text x="12" y="139">result_ready_at | updated_at</text>
+    </g>
+  </g>
+
+  <!-- PRESCRIPTION -->
+  <g transform="translate(680,300)" filter="url(#esh)">
+    <rect width="260" height="150" rx="8" fill="#fff" stroke="#7c3aed" stroke-width="1.5"/>
+    <rect width="260" height="30" rx="8" fill="#7c3aed"/>
+    <rect y="18" width="260" height="12" fill="#7c3aed"/>
+    <text x="130" y="20" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">PRESCRIPTION</text>
+    <g font-size="10.5" fill="#1e293b">
+      <text x="12" y="49"><tspan font-weight="700" fill="#b45309">PK</tspan> prescription_sk</text>
+      <text x="12" y="67"><tspan font-weight="700" fill="#0d9488">UK</tspan> prescription_id</text>
+      <text x="12" y="85"><tspan font-weight="700" fill="#6d28d9">FK</tspan> visit_id</text>
+      <text x="12" y="103">medicine_code | prescribed_at</text>
+      <text x="12" y="121">prescribed_quantity (CHECK &gt; 0)</text>
+      <text x="12" y="139">prescription_status</text>
+    </g>
+  </g>
+
+  <!-- PHARMACY_DISPENSING -->
+  <g transform="translate(1030,300)" filter="url(#esh)">
+    <rect width="260" height="150" rx="8" fill="#fff" stroke="#9333ea" stroke-width="1.5"/>
+    <rect width="260" height="30" rx="8" fill="#9333ea"/>
+    <rect y="18" width="260" height="12" fill="#9333ea"/>
+    <text x="130" y="20" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">PHARMACY_DISPENSING</text>
+    <g font-size="10.5" fill="#1e293b">
+      <text x="12" y="49"><tspan font-weight="700" fill="#b45309">PK</tspan> dispense_sk</text>
+      <text x="12" y="67"><tspan font-weight="700" fill="#0d9488">UK</tspan> dispense_id</text>
+      <text x="12" y="85"><tspan font-weight="700" fill="#6d28d9">FK</tspan> prescription_id</text>
+      <text x="12" y="103">medicine_code (verified)</text>
+      <text x="12" y="121">dispensed_quantity (&gt;= 0)</text>
+      <text x="12" y="139">dispensed_at | dispense_status</text>
+    </g>
+  </g>
+
+  <!-- BILL -->
+  <g transform="translate(680,492)" filter="url(#esh)">
+    <rect width="260" height="176" rx="8" fill="#fff" stroke="#059669" stroke-width="1.5"/>
+    <rect width="260" height="30" rx="8" fill="#059669"/>
+    <rect y="18" width="260" height="12" fill="#059669"/>
+    <text x="130" y="20" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">BILL</text>
+    <g font-size="10.5" fill="#1e293b">
+      <text x="12" y="49"><tspan font-weight="700" fill="#b45309">PK</tspan> bill_sk</text>
+      <text x="12" y="67"><tspan font-weight="700" fill="#0d9488">UK</tspan> bill_id</text>
+      <text x="12" y="85"><tspan font-weight="700" fill="#6d28d9">FK</tspan> visit_id</text>
+      <text x="12" y="103">bill_date | bill_status</text>
+      <text x="12" y="121">consult / lab / pharm / discount</text>
+      <text x="12" y="139">net_amount | calculated_net</text>
+      <text x="12" y="157">net_amount_variance | updated_at</text>
+    </g>
+  </g>
+
+  <!-- PAYMENT -->
+  <g transform="translate(1030,492)" filter="url(#esh)">
+    <rect width="260" height="176" rx="8" fill="#fff" stroke="#047857" stroke-width="1.5"/>
+    <rect width="260" height="30" rx="8" fill="#047857"/>
+    <rect y="18" width="260" height="12" fill="#047857"/>
+    <text x="130" y="20" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">PAYMENT</text>
+    <g font-size="10.5" fill="#1e293b">
+      <text x="12" y="49"><tspan font-weight="700" fill="#b45309">PK</tspan> payment_sk</text>
+      <text x="12" y="67"><tspan font-weight="700" fill="#0d9488">UK</tspan> payment_id</text>
+      <text x="12" y="85"><tspan font-weight="700" fill="#0d9488">UK</tspan> transaction_reference</text>
+      <text x="12" y="103"><tspan font-weight="700" fill="#6d28d9">FK</tspan> bill_id</text>
+      <text x="12" y="121">amount (CHECK &gt; 0)</text>
+      <text x="12" y="139">payment_mode | payment_status</text>
+      <text x="12" y="157">payment_datetime | updated_at</text>
+    </g>
+  </g>
+
+  <!-- ADMISSION -->
+  <g transform="translate(680,692)" filter="url(#esh)">
+    <rect width="260" height="132" rx="8" fill="#fff" stroke="#d97706" stroke-width="1.5"/>
+    <rect width="260" height="30" rx="8" fill="#b45309"/>
+    <rect y="18" width="260" height="12" fill="#b45309"/>
+    <text x="130" y="20" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">ADMISSION (IPD)</text>
+    <g font-size="10.5" fill="#1e293b">
+      <text x="12" y="49"><tspan font-weight="700" fill="#b45309">PK</tspan> admission_sk | <tspan font-weight="700" fill="#0d9488">UK</tspan> admission_id</text>
+      <text x="12" y="67"><tspan font-weight="700" fill="#6d28d9">FK</tspan> canonical_patient_key | visit_id</text>
+      <text x="12" y="85">ward_id | discharge_status</text>
+      <text x="12" y="103">admitted_at | discharged_at</text>
+      <text x="12" y="121">etl_batch_id | loaded_at</text>
+    </g>
+  </g>
+
+  <!-- Governance / SCD2 Legend Panel -->
+  <g transform="translate(1030,108)" filter="url(#esh)">
+    <rect width="380" height="162" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.4"/>
+    <text x="16" y="26" fill="#92400e" font-size="12.5" font-weight="700">SCD Type 2 &amp; Governance Tables</text>
+    <g font-size="10.3" fill="#78350f">
+      <text x="16" y="48">• patient_scd2, department_scd2, doctor_scd2</text>
+      <text x="16" y="66">• etl_run_control (run_id, status, counts)</text>
+      <text x="16" y="84">• etl_watermarks (incremental high watermark)</text>
+      <text x="16" y="102">• quarantine_records (reason_code, severity)</text>
+      <text x="16" y="120">• dq_batch_scorecard (gate_status)</text>
+      <text x="16" y="138">• cdc_audit_log &amp; recovery_audit_log</text>
+    </g>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(1030,702)">
+    <rect width="380" height="118" rx="8" fill="#fff" stroke="#cbd5e1"/>
+    <text x="16" y="25" font-size="12" font-weight="700" fill="#0f172a">Key &amp; Constraint Legend</text>
+    <text x="16" y="49" font-size="10.5" fill="#b45309" font-weight="700">PK  <tspan fill="#334155" font-weight="400">Surrogate Primary Key (AUTO_INCREMENT)</tspan></text>
+    <text x="16" y="70" font-size="10.5" fill="#0d9488" font-weight="700">UK  <tspan fill="#334155" font-weight="400">Unique Business Key / Idempotency Guard</tspan></text>
+    <text x="16" y="91" font-size="10.5" fill="#6d28d9" font-weight="700">FK  <tspan fill="#334155" font-weight="400">Enforced Foreign Key Constraint (ON DELETE RESTRICT)</tspan></text>
+    <text x="16" y="110" font-size="9.6" fill="#64748b">Views: vw_patient_journey, vw_bill_payment_recon, vw_rx_dispense</text>
+  </g>
+</svg>

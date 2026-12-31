@@ -1,0 +1,139 @@
+erDiagram
+    DEPARTMENT ||--o{ DOCTOR : employs
+    DEPARTMENT ||--o{ APPOINTMENT : hosts
+    DEPARTMENT ||--o{ VISIT : serves
+    DEPARTMENT ||--o{ DEPARTMENT_SCD2 : history
+
+    DOCTOR ||--o{ APPOINTMENT : attends
+    DOCTOR ||--o{ DOCTOR_SCD2 : history
+
+    PATIENT ||--o{ PATIENT_XREF : maps_to
+    PATIENT ||--o{ PATIENT_SCD2 : history
+    PATIENT ||--o{ APPOINTMENT : books
+    PATIENT ||--o{ VISIT : completes
+    PATIENT ||--o{ ADMISSION : admitted_as
+
+    APPOINTMENT |o--o{ VISIT : converts_to
+    VISIT ||--o{ LAB_ORDER : orders
+    VISIT ||--o{ PRESCRIPTION : issues
+    VISIT ||--o{ ADMISSION : escalates_to
+    VISIT ||--o{ BILL : generates
+
+    PRESCRIPTION ||--o{ PHARMACY_DISPENSING : dispensed_by
+    BILL ||--o{ PAYMENT : settled_by
+
+    DEPARTMENT {
+        bigint department_sk PK
+        varchar department_id UK
+        varchar department_name
+        varchar department_type
+        char active_flag
+        datetime updated_at
+    }
+    DOCTOR {
+        bigint doctor_sk PK
+        varchar doctor_id UK
+        varchar doctor_token
+        varchar department_id FK
+        varchar specialty
+        char active_flag
+    }
+    PATIENT {
+        bigint patient_sk PK
+        varchar canonical_patient_key UK
+        varchar primary_patient_id
+        varchar name_token
+        date dob
+        char gender_code
+        varchar phone_token
+        varchar city
+        varchar source_system
+        datetime updated_at
+    }
+    PATIENT_XREF {
+        bigint xref_sk PK
+        varchar source_system
+        varchar source_patient_id
+        varchar canonical_patient_key FK
+        varchar match_rule
+        decimal match_confidence
+    }
+    APPOINTMENT {
+        bigint appointment_sk PK
+        varchar appointment_id UK
+        varchar canonical_patient_key FK
+        varchar department_id FK
+        varchar doctor_id FK
+        datetime appointment_datetime
+        varchar status
+    }
+    VISIT {
+        bigint visit_sk PK
+        varchar visit_id UK
+        varchar appointment_id FK
+        varchar canonical_patient_key FK
+        varchar department_id FK
+        datetime checkin_time
+        datetime consultation_start
+        datetime consultation_end
+        varchar visit_status
+    }
+    LAB_ORDER {
+        bigint lab_order_sk PK
+        varchar lab_order_id UK
+        varchar visit_id FK
+        varchar test_code
+        datetime ordered_at
+        datetime sample_collected_at
+        datetime result_ready_at
+        varchar lab_status
+    }
+    PRESCRIPTION {
+        bigint prescription_sk PK
+        varchar prescription_id UK
+        varchar visit_id FK
+        varchar medicine_code
+        int prescribed_quantity
+        datetime prescribed_at
+    }
+    PHARMACY_DISPENSING {
+        bigint dispense_sk PK
+        varchar dispense_id UK
+        varchar prescription_id FK
+        varchar medicine_code
+        int dispensed_quantity
+        datetime dispensed_at
+        varchar dispense_status
+    }
+    ADMISSION {
+        bigint admission_sk PK
+        varchar admission_id UK
+        varchar canonical_patient_key FK
+        varchar visit_id FK
+        varchar ward_id
+        datetime admitted_at
+        datetime discharged_at
+        varchar discharge_status
+    }
+    BILL {
+        bigint bill_sk PK
+        varchar bill_id UK
+        varchar visit_id FK
+        date bill_date
+        decimal consultation_charge
+        decimal lab_charge
+        decimal pharmacy_charge
+        decimal discount
+        decimal net_amount
+        varchar bill_status
+    }
+    PAYMENT {
+        bigint payment_sk PK
+        varchar payment_id UK
+        varchar bill_id FK
+        datetime payment_datetime
+        decimal amount
+        varchar payment_mode
+        varchar payment_status
+        varchar transaction_reference UK
+    }
