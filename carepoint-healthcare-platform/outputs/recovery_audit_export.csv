@@ -1,0 +1,2 @@
+recovery_id,target_batch_id,dataset_name,date_from,date_to,rows_reprocessed,status,executed_at
+REC_bills_20261231050930,BATCH_2026_12_01_FULL,bills,2026-11-10,2026-11-15,1109,COMPLETED,2026-12-31 05:09:31

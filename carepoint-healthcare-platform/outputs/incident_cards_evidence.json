@@ -1,0 +1,105 @@
+{
+  "total_incidents_tested": 7,
+  "all_passed": true,
+  "incidents": {
+    "INC_13_patient_identity_collision": {
+      "title": "Patient Identity Collision (Two Systems Reuse Same patient_id)",
+      "collisions_detected_and_blocked": 15,
+      "name_only_ambiguities_kept_separate": 20,
+      "sample_evidence": [
+        {
+          "source_record_id": "ER_REG:PAT00500",
+          "source_system": "ER_REG",
+          "reason_code": "IDENTITY_COLLISION_REVIEW",
+          "severity": "CRITICAL",
+          "details": "patient_id=PAT00500 reused across PARTNER_CLINIC and ER_REG (dob: 1998-05-10 vs 1965-03-24, phone: PH_COLL_0001 vs PH_100500). Unsafe merge prevented."
+        },
+        {
+          "source_record_id": "ER_REG:PAT00501",
+          "source_system": "ER_REG",
+          "reason_code": "IDENTITY_COLLISION_REVIEW",
+          "severity": "CRITICAL",
+          "details": "patient_id=PAT00501 reused across PARTNER_CLINIC and ER_REG (dob: 1998-07-22 vs 1977-07-09, phone: PH_COLL_0002 vs PH_100501). Unsafe merge prevented."
+        },
+        {
+          "source_record_id": "PARTNER_CLINIC:PAT00502",
+          "source_system": "PARTNER_CLINIC",
+          "reason_code": "IDENTITY_COLLISION_REVIEW",
+          "severity": "CRITICAL",
+          "details": "patient_id=PAT00502 reused across WEB_PORTAL and PARTNER_CLINIC (dob: 1975-01-31 vs 1998-10-03, phone: PH_100502 vs PH_COLL_0003). Unsafe merge prevented."
+        }
+      ],
+      "status": "PASSED",
+      "resolution": "Unsafe merge prevented; primary record preserved and colliding PARTNER_CLINIC record routed to quarantine_records."
+    },
+    "INC_14_late_laboratory_result": {
+      "title": "Late Laboratory Result Arriving After Day-1 ETL",
+      "pending_labs_before": 404,
+      "late_results_processed": 25,
+      "pending_labs_after": 379,
+      "patient_scd2_versions_created": 11,
+      "status": "PASSED",
+      "resolution": "Processed incrementally via updated_at high watermark; lab_status flipped PENDING -> RESULT_READY cleanly."
+    },
+    "INC_15_duplicate_payment_file": {
+      "title": "Duplicate Payment File Delivered Twice",
+      "duplicate_rows_in_file": 40,
+      "rows_inserted_on_replay": 0,
+      "rows_updated_on_replay": 0,
+      "rows_unchanged_skipped": 40,
+      "payment_count_before": 5685,
+      "payment_count_after": 5685,
+      "total_collected_before": 12217922.62,
+      "total_collected_after": 12217922.62,
+      "double_counting_prevented": true,
+      "status": "PASSED",
+      "resolution": "UNIQUE constraints on payment_id & transaction_reference + idempotent upsert prevented double-counting collections."
+    },
+    "INC_16_prescription_mismatch": {
+      "title": "Prescription Mismatch (Missing Rx or Different Medicine Code)",
+      "unmatched_prescription_quarantined": 40,
+      "medicine_code_mismatch_quarantined": 30,
+      "status": "PASSED",
+      "resolution": "All unmatched and wrong-medicine pharmacy records quarantined with explicit reason codes before warehouse load."
+    },
+    "INC_17_partial_etl_failure": {
+      "title": "Partial ETL Failure (Patient/Appt OK, Billing Fails -> Safe Restart)",
+      "billing_failure_triggered": true,
+      "error_caught": "FOREIGN KEY constraint failed",
+      "rollback_kept_bill_count_exact": true,
+      "restart_inserted_duplicates": 0,
+      "patients_unchanged": true,
+      "appointments_unchanged": true,
+      "status": "PASSED",
+      "resolution": "Transaction rollback prevented partial bill load; restarting ETL produced 0 duplicate patients, appointments, or bills."
+    },
+    "INC_18_billing_correction": {
+      "title": "Billing Correction Revised After Earlier Payment Load",
+      "bills_revised": 15,
+      "sample_bill_id": "BILL000001",
+      "amount_before": 1842.75,
+      "amount_after": 1992.75,
+      "reconciled_balance_view": [
+        {
+          "bill_id": "BILL000001",
+          "net_amount": 1992.75,
+          "successful_paid": 1492.75,
+          "balance_diff": -500.0,
+          "reconciliation_status": "PARTIALLY_PAID"
+        }
+      ],
+      "status": "PASSED",
+      "resolution": "Upsert updated bill revision cleanly; vw_bill_payment_reconciliation automatically reflected the updated balance."
+    },
+    "INC_19_invalid_chronology": {
+      "title": "Invalid Chronology (End < Start / Discharge < Admission)",
+      "quarantined_consultation_anomalies": 28,
+      "quarantined_admission_anomalies": 25,
+      "quarantined_lab_anomalies": 20,
+      "bad_consultations_in_warehouse": 0,
+      "bad_admissions_in_warehouse": 0,
+      "status": "PASSED",
+      "resolution": "Impossible timestamps quarantined prior to load, guaranteeing zero negative durations in downstream KPIs."
+    }
+  }
+}

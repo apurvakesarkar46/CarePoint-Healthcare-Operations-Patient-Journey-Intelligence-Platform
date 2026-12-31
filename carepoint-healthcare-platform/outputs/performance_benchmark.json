@@ -1,0 +1,66 @@
+{
+  "engine": "sqlite",
+  "benchmarks": [
+    {
+      "query": "Q1_revenue_reconciliation_join",
+      "before_ms": 11.316,
+      "after_ms": 8.876,
+      "speedup_factor": 1.27,
+      "pct_change": -21.56,
+      "rows_returned": 184,
+      "plan_before": [
+        "12 | 0 | 0 | SCAN b",
+        "14 | 0 | 0 | SEARCH v USING INDEX sqlite_autoindex_visit_1 (visit_id=?)",
+        "19 | 0 | 0 | SEARCH d USING INDEX sqlite_autoindex_department_1 (department_id=?)",
+        "36 | 0 | 0 | SEARCH p USING AUTOMATIC PARTIAL COVERING INDEX (bill_id=? AND payment_status=?) LEFT-JOIN",
+        "43 | 0 | 0 | USE TEMP B-TREE FOR GROUP BY",
+        "96 | 0 | 0 | USE TEMP B-TREE FOR ORDER BY"
+      ],
+      "plan_after": [
+        "12 | 0 | 0 | SCAN b",
+        "14 | 0 | 0 | SEARCH v USING INDEX sqlite_autoindex_visit_1 (visit_id=?)",
+        "19 | 0 | 0 | SEARCH d USING INDEX sqlite_autoindex_department_1 (department_id=?)",
+        "24 | 0 | 0 | SEARCH p USING COVERING INDEX idx_pay_bill_status (bill_id=? AND payment_status=?) LEFT-JOIN",
+        "31 | 0 | 0 | USE TEMP B-TREE FOR GROUP BY",
+        "84 | 0 | 0 | USE TEMP B-TREE FOR ORDER BY"
+      ]
+    },
+    {
+      "query": "Q2_pending_labs_lookup",
+      "before_ms": 0.903,
+      "after_ms": 0.751,
+      "speedup_factor": 1.2,
+      "pct_change": -16.83,
+      "rows_returned": 221,
+      "plan_before": [
+        "3 | 0 | 0 | SCAN lab_order",
+        "16 | 0 | 0 | USE TEMP B-TREE FOR ORDER BY"
+      ],
+      "plan_after": [
+        "4 | 0 | 0 | SEARCH lab_order USING INDEX idx_lab_status_ordered (lab_status=? AND ordered_at>?)"
+      ]
+    },
+    {
+      "query": "Q3_patient_journey_history",
+      "before_ms": 19.285,
+      "after_ms": 15.383,
+      "speedup_factor": 1.25,
+      "pct_change": -20.23,
+      "rows_returned": 702,
+      "plan_before": [
+        "8 | 0 | 0 | SCAN p USING COVERING INDEX sqlite_autoindex_patient_1",
+        "19 | 0 | 0 | SEARCH v USING AUTOMATIC COVERING INDEX (canonical_patient_key=?)",
+        "32 | 0 | 0 | SEARCH a USING AUTOMATIC COVERING INDEX (canonical_patient_key=?) LEFT-JOIN",
+        "79 | 0 | 0 | USE TEMP B-TREE FOR count(DISTINCT)",
+        "81 | 0 | 0 | USE TEMP B-TREE FOR count(DISTINCT)"
+      ],
+      "plan_after": [
+        "10 | 0 | 0 | SCAN p USING COVERING INDEX sqlite_autoindex_patient_1",
+        "12 | 0 | 0 | SEARCH v USING INDEX idx_visit_patient (canonical_patient_key=?)",
+        "17 | 0 | 0 | SEARCH a USING INDEX idx_appt_patient (canonical_patient_key=?) LEFT-JOIN",
+        "66 | 0 | 0 | USE TEMP B-TREE FOR count(DISTINCT)",
+        "68 | 0 | 0 | USE TEMP B-TREE FOR count(DISTINCT)"
+      ]
+    }
+  ]
+}

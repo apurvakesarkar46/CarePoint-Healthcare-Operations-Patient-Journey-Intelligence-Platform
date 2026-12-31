@@ -1,0 +1,5 @@
+dispense_recon_status,prescription_count,total_prescribed_qty,total_dispensed_qty,net_qty_variance
+EXACT_DISPENSE,3673,58008,58008,0
+PARTIAL_DISPENSE,491,7857,5773,-2084
+NOT_DISPENSED,293,4582,0,-4582
+EXCESS_DISPENSE,243,3832,5294,1462

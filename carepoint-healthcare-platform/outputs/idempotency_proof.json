@@ -1,0 +1,19 @@
+{
+  "counts_before": {
+    "patient": 5020,
+    "appointment": 8250,
+    "visit": 6420,
+    "bill": 5500,
+    "payment": 5685
+  },
+  "counts_after": {
+    "patient": 5020,
+    "appointment": 8250,
+    "visit": 6420,
+    "bill": 5500,
+    "payment": 5685
+  },
+  "total_paid_before": 12217922.62,
+  "total_paid_after": 12217922.62,
+  "is_idempotent": true
+}

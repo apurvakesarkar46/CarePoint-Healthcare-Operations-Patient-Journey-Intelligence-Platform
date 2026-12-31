@@ -1,0 +1,7 @@
+department_name,total_appointments,converted_visits,conversion_rate_pct,noshow_cancel_rate_pct
+Inpatient Ward Wing,1366,673,49.27,32.5
+Emergency & Trauma,1287,612,47.55,33.26
+Pediatrics,1408,663,47.09,32.95
+Orthopedics,1435,675,47.04,34.43
+Cardiology & Vascular Center,1401,659,47.04,35.05
+General Medicine OPD,1353,635,46.93,32.96

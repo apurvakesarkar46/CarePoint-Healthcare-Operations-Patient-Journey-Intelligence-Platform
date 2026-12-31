@@ -1,0 +1,61 @@
+department_name,test_code,completed_tests,avg_tat_hours,late_over_24h
+Orthopedics,CRP,63,45.73,11
+Pediatrics,URINE,30,36.72,5
+Orthopedics,TROPI,68,36.03,14
+Pediatrics,CRP,28,35.63,5
+Emergency & Trauma,CRP,73,34.56,8
+Cardiology & Vascular Center,CBC,38,34.38,4
+Cardiology & Vascular Center,URINE,31,33.29,4
+Orthopedics,LFT,66,29.67,8
+General Medicine OPD,CBC,61,28.83,11
+Cardiology & Vascular Center,HBA1C,33,28.14,10
+Cardiology & Vascular Center,KFT,53,28.0,12
+Inpatient Ward Wing,LIPID,89,27.99,14
+Emergency & Trauma,XRAY_CHEST,67,27.73,8
+Orthopedics,CBC,84,27.55,16
+Emergency & Trauma,CBC,75,27.32,10
+Orthopedics,XRAY_CHEST,75,26.94,13
+Cardiology & Vascular Center,LFT,34,26.48,4
+Emergency & Trauma,KFT,66,25.95,8
+General Medicine OPD,LFT,70,25.8,9
+General Medicine OPD,LIPID,59,25.42,11
+Orthopedics,LIPID,85,25.39,12
+Orthopedics,URINE,82,23.64,7
+Orthopedics,TSH,56,23.18,13
+Pediatrics,TSH,34,21.45,6
+Pediatrics,TROPI,39,21.15,8
+Inpatient Ward Wing,LFT,92,20.69,13
+General Medicine OPD,KFT,70,20.52,14
+Cardiology & Vascular Center,CRP,36,20.49,7
+General Medicine OPD,HBA1C,78,20.34,14
+Pediatrics,CBC,36,20.14,6
+Inpatient Ward Wing,XRAY_CHEST,78,19.83,15
+General Medicine OPD,URINE,74,19.2,15
+General Medicine OPD,CRP,74,18.76,12
+Emergency & Trauma,TROPI,84,18.29,11
+Cardiology & Vascular Center,TSH,36,17.94,5
+General Medicine OPD,TSH,75,17.75,11
+Orthopedics,KFT,83,17.75,12
+Emergency & Trauma,HBA1C,85,17.47,10
+Inpatient Ward Wing,KFT,74,17.43,9
+General Medicine OPD,XRAY_CHEST,64,17.13,9
+Orthopedics,HBA1C,82,17.09,12
+Emergency & Trauma,LFT,57,16.93,7
+Cardiology & Vascular Center,LIPID,42,16.65,5
+General Medicine OPD,TROPI,89,16.4,11
+Cardiology & Vascular Center,TROPI,43,16.05,5
+Pediatrics,LFT,39,15.98,4
+Inpatient Ward Wing,HBA1C,66,15.71,7
+Emergency & Trauma,TSH,66,15.62,7
+Inpatient Ward Wing,CRP,69,15.52,7
+Inpatient Ward Wing,TROPI,64,15.4,9
+Inpatient Ward Wing,CBC,73,15.27,9
+Inpatient Ward Wing,TSH,77,15.03,8
+Pediatrics,KFT,34,14.86,4
+Pediatrics,LIPID,42,14.75,5
+Emergency & Trauma,URINE,86,14.62,7
+Emergency & Trauma,LIPID,62,14.26,5
+Pediatrics,XRAY_CHEST,34,14.16,2
+Inpatient Ward Wing,URINE,64,13.12,4
+Pediatrics,HBA1C,42,11.99,0
+Cardiology & Vascular Center,XRAY_CHEST,42,10.65,2

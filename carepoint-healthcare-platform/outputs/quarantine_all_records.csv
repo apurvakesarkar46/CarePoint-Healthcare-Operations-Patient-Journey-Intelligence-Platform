@@ -1,0 +1,1246 @@
+source_table,source_record_id,source_system,reason_code,severity,details
+patient_master,NULL_KEY,WEB_PORTAL,NULL_PRIMARY_KEY,CRITICAL,Missing patient_id for name_token=NULL_PAT_0
+patient_master,NULL_KEY,WEB_PORTAL,NULL_PRIMARY_KEY,CRITICAL,Missing patient_id for name_token=NULL_PAT_1
+patient_master,NULL_KEY,WEB_PORTAL,NULL_PRIMARY_KEY,CRITICAL,Missing patient_id for name_token=NULL_PAT_2
+patient_master,NULL_KEY,WEB_PORTAL,NULL_PRIMARY_KEY,CRITICAL,Missing patient_id for name_token=NULL_PAT_3
+patient_master,NULL_KEY,WEB_PORTAL,NULL_PRIMARY_KEY,CRITICAL,Missing patient_id for name_token=NULL_PAT_4
+patient_master,HIS_OPD:PAT00047,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00047 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT00073,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00073 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT00088,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00088 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT00119,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00119 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT00198,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00198 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT00301,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00301 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT00352,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00352 superseded by latest updated_at.
+patient_master,ER_REG:PAT00403,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00403 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT00452,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00452 superseded by latest updated_at.
+patient_master,ER_REG:PAT00481,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00481 superseded by latest updated_at.
+patient_master,ER_REG:PAT00500,ER_REG,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00500 reused across PARTNER_CLINIC and ER_REG (dob: 1998-05-10 vs 1965-03-24, phone: PH_COLL_0001 vs PH_100500). Unsafe merge prevented."
+patient_master,ER_REG:PAT00501,ER_REG,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00501 reused across PARTNER_CLINIC and ER_REG (dob: 1998-07-22 vs 1977-07-09, phone: PH_COLL_0002 vs PH_100501). Unsafe merge prevented."
+patient_master,PARTNER_CLINIC:PAT00502,PARTNER_CLINIC,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00502 reused across WEB_PORTAL and PARTNER_CLINIC (dob: 1975-01-31 vs 1998-10-03, phone: PH_100502 vs PH_COLL_0003). Unsafe merge prevented."
+patient_master,ER_REG:PAT00503,ER_REG,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00503 reused across PARTNER_CLINIC and ER_REG (dob: 1998-12-15 vs 2012-09-24, phone: PH_COLL_0004 vs PH_100503). Unsafe merge prevented."
+patient_master,PARTNER_CLINIC:PAT00504,PARTNER_CLINIC,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00504 reused across HIS_OPD and PARTNER_CLINIC (dob: 1989-09-28 vs 1999-02-26, phone: PH_100504 vs PH_COLL_0005). Unsafe merge prevented."
+patient_master,HIS_OPD:PAT00504,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00504 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT00505,HIS_OPD,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00505 reused across PARTNER_CLINIC and HIS_OPD (dob: 1999-05-10 vs 1977-08-31, phone: PH_COLL_0006 vs PH_100505). Unsafe merge prevented."
+patient_master,HIS_OPD:PAT00506,HIS_OPD,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00506 reused across PARTNER_CLINIC and HIS_OPD (dob: 1999-07-22 vs 1956-06-02, phone: PH_COLL_0007 vs PH_100506). Unsafe merge prevented."
+patient_master,HIS_IPD:PAT00507,HIS_IPD,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00507 reused across PARTNER_CLINIC and HIS_IPD (dob: 1999-10-03 vs 2015-03-01, phone: PH_COLL_0008 vs PH_100507). Unsafe merge prevented."
+patient_master,HIS_OPD:PAT00508,HIS_OPD,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00508 reused across PARTNER_CLINIC and HIS_OPD (dob: 1999-12-15 vs 1958-02-08, phone: PH_COLL_0009 vs PH_100508). Unsafe merge prevented."
+patient_master,HIS_IPD:PAT00509,HIS_IPD,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00509 reused across PARTNER_CLINIC and HIS_IPD (dob: 2000-02-26 vs 2018-09-05, phone: PH_COLL_0010 vs PH_100509). Unsafe merge prevented."
+patient_master,HIS_OPD:PAT00510,HIS_OPD,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00510 reused across PARTNER_CLINIC and HIS_OPD (dob: 2000-05-09 vs 2015-11-07, phone: PH_COLL_0011 vs PH_100510). Unsafe merge prevented."
+patient_master,PARTNER_CLINIC:PAT00511,PARTNER_CLINIC,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00511 reused across HIS_OPD and PARTNER_CLINIC (dob: 2005-05-01 vs 2000-07-21, phone: PH_100511 vs PH_COLL_0012). Unsafe merge prevented."
+patient_master,HIS_OPD:PAT00511,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00511 superseded by latest updated_at.
+patient_master,ER_REG:PAT00512,ER_REG,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00512 reused across PARTNER_CLINIC and ER_REG (dob: 2000-10-02 vs 1960-09-06, phone: PH_COLL_0013 vs PH_100512). Unsafe merge prevented."
+patient_master,HIS_OPD:PAT00513,HIS_OPD,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00513 reused across PARTNER_CLINIC and HIS_OPD (dob: 2000-12-14 vs 1982-07-04, phone: PH_COLL_0014 vs PH_100513). Unsafe merge prevented."
+patient_master,PARTNER_CLINIC:PAT00514,PARTNER_CLINIC,IDENTITY_COLLISION_REVIEW,CRITICAL,"patient_id=PAT00514 reused across ER_REG and PARTNER_CLINIC (dob: 1997-03-09 vs 2001-02-25, phone: PH_100514 vs PH_COLL_0015). Unsafe merge prevented."
+patient_master,HIS_OPD:PAT00564,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00564 superseded by latest updated_at.
+patient_master,ER_REG:PAT00576,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00576 superseded by latest updated_at.
+patient_master,ER_REG:PAT00652,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00652 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT00703,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00703 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT00708,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00708 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT00763,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00763 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT00825,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00825 superseded by latest updated_at.
+patient_master,ER_REG:PAT00865,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00865 superseded by latest updated_at.
+patient_master,ER_REG:PAT00913,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00913 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT00949,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00949 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT00996,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT00996 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT01031,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01031 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT01038,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01038 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT01074,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01074 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT01106,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01106 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT01162,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01162 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT01219,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01219 superseded by latest updated_at.
+patient_master,ER_REG:PAT01322,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01322 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT01355,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01355 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT01364,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01364 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT01392,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01392 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT01414,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01414 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT01432,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01432 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT01483,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01483 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT01516,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01516 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT01715,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01715 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT01793,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01793 superseded by latest updated_at.
+patient_master,ER_REG:PAT01811,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01811 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT01848,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01848 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT01863,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01863 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT01892,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01892 superseded by latest updated_at.
+patient_master,ER_REG:PAT01898,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01898 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT01901,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT01901 superseded by latest updated_at.
+patient_master,ER_REG:PAT02012,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02012 superseded by latest updated_at.
+patient_master,ER_REG:PAT02014,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02014 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT02024,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02024 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT02037,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02037 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT02068,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02068 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT02121,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02121 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT02138,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02138 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT02194,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02194 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT02323,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02323 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT02396,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02396 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT02413,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02413 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT02456,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02456 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT02473,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02473 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT02503,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02503 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT02534,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02534 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT02562,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02562 superseded by latest updated_at.
+patient_master,ER_REG:PAT02596,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02596 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT02666,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02666 superseded by latest updated_at.
+patient_master,ER_REG:PAT02722,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02722 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT02768,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02768 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT02773,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02773 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT02819,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02819 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT02873,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02873 superseded by latest updated_at.
+patient_master,ER_REG:PAT02873,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02873 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT02879,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02879 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT02898,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02898 superseded by latest updated_at.
+patient_master,ER_REG:PAT02909,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT02909 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT03092,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03092 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT03092,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03092 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT03092,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03092 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT03093,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03093 superseded by latest updated_at.
+patient_master,ER_REG:PAT03205,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03205 superseded by latest updated_at.
+patient_master,ER_REG:PAT03209,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03209 superseded by latest updated_at.
+patient_master,ER_REG:PAT03301,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03301 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT03389,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03389 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT03474,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03474 superseded by latest updated_at.
+patient_master,ER_REG:PAT03518,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03518 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT03542,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03542 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT03595,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03595 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT03619,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03619 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT03683,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03683 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT03693,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03693 superseded by latest updated_at.
+patient_master,ER_REG:PAT03719,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03719 superseded by latest updated_at.
+patient_master,ER_REG:PAT03752,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03752 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT03756,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03756 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT03764,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03764 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT03795,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03795 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT03843,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03843 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT03866,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03866 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT03872,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03872 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT03930,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03930 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT03946,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03946 superseded by latest updated_at.
+patient_master,ER_REG:PAT03990,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT03990 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT04045,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04045 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT04130,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04130 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT04206,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04206 superseded by latest updated_at.
+patient_master,ER_REG:PAT04273,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04273 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT04307,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04307 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT04321,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04321 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT04322,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04322 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT04326,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04326 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT04347,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04347 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT04348,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04348 superseded by latest updated_at.
+patient_master,ER_REG:PAT04384,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04384 superseded by latest updated_at.
+patient_master,ER_REG:PAT04433,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04433 superseded by latest updated_at.
+patient_master,ER_REG:PAT04476,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04476 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT04514,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04514 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT04534,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04534 superseded by latest updated_at.
+patient_master,ER_REG:PAT04584,ER_REG,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04584 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT04630,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04630 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT04642,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04642 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT04707,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04707 superseded by latest updated_at.
+patient_master,WEB_PORTAL:PAT04793,WEB_PORTAL,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04793 superseded by latest updated_at.
+patient_master,HIS_OPD:PAT04859,HIS_OPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04859 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT04895,HIS_IPD,EXACT_DUPLICATE_DEDUPED,WARNING,Older duplicate export for patient_id=PAT04895 superseded by latest updated_at.
+patient_master,HIS_IPD:PAT00201,HIS_IPD,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00201 as AMB0001 (CPK000001) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,HIS_OPD:PAT00202,HIS_OPD,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00202 as AMB0002 (CPK000002) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,ER_REG:PAT00203,ER_REG,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00203 as AMB0003 (CPK000003) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,HIS_OPD:PAT00204,HIS_OPD,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00204 as AMB0004 (CPK000004) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,WEB_PORTAL:PAT00205,WEB_PORTAL,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00205 as AMB0005 (CPK000005) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,ER_REG:PAT00206,ER_REG,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00206 as AMB0006 (CPK000006) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,WEB_PORTAL:PAT00207,WEB_PORTAL,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00207 as AMB0007 (CPK000007) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,HIS_OPD:PAT00208,HIS_OPD,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00208 as AMB0008 (CPK000008) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,HIS_OPD:PAT00209,HIS_OPD,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00209 as AMB0009 (CPK000009) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,HIS_OPD:PAT00210,HIS_OPD,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00210 as AMB0010 (CPK000010) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,ER_REG:PAT00211,ER_REG,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00211 as AMB0011 (CPK000011) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,ER_REG:PAT00212,ER_REG,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00212 as AMB0012 (CPK000012) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,HIS_OPD:PAT00213,HIS_OPD,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00213 as AMB0013 (CPK000013) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,ER_REG:PAT00214,ER_REG,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00214 as AMB0014 (CPK000014) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,HIS_OPD:PAT00215,HIS_OPD,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00215 as AMB0015 (CPK000015) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,ER_REG:PAT00216,ER_REG,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00216 as AMB0016 (CPK000016) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,ER_REG:PAT00217,ER_REG,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00217 as AMB0017 (CPK000017) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,WEB_PORTAL:PAT00218,WEB_PORTAL,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00218 as AMB0018 (CPK000018) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,ER_REG:PAT00219,ER_REG,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00219 as AMB0019 (CPK000019) but DOB/phone/gender differ. Kept separate for steward review.
+patient_master,HIS_OPD:PAT00220,HIS_OPD,UNRESOLVED_NAME_ONLY_MATCH,WARNING,Same name_token=NAME_TOK_00220 as AMB0020 (CPK000020) but DOB/phone/gender differ. Kept separate for steward review.
+appointments,APT003047,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007027,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002905,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007935,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001380,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007980,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006089,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007954,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006798,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT003644,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006700,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007077,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT003063,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004773,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001730,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007342,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007826,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT008004,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007929,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004719,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT000759,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001624,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT000827,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007704,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT003371,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004124,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006162,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT003400,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007872,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001352,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002040,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001917,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007911,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004612,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT005486,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002959,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006356,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006726,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004511,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002432,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007187,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006875,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007275,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001379,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002224,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT003840,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004985,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT003203,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT003119,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006106,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT000123,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002729,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002140,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006847,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001548,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007570,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006864,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006578,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT008237,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT000117,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT000214,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004672,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006207,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002141,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007901,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT003448,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT005226,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004655,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT005853,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT005632,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006900,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001804,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT005959,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006522,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004446,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT005169,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002777,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT005909,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT005682,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001170,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001696,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT003187,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001862,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004902,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006126,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006007,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002916,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001465,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001065,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007216,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004576,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007261,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002382,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004996,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007586,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001647,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT006594,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002085,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001563,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT002729,MOBILE_APP,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT003193,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT007616,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT005315,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT005672,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT008063,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT003421,WEB_PORTAL,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004931,IPD_DESK,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT001129,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT004577,OPD_SYS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT003191,ER_TRIAGE,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate appointment_id deduplicated.
+appointments,APT_UNK_0001,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_001.
+appointments,APT_UNK_0002,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_002.
+appointments,APT_UNK_0003,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_003.
+appointments,APT_UNK_0004,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_004.
+appointments,APT_UNK_0005,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_005.
+appointments,APT_UNK_0006,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_006.
+appointments,APT_UNK_0007,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_007.
+appointments,APT_UNK_0008,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_008.
+appointments,APT_UNK_0009,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_009.
+appointments,APT_UNK_0010,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_010.
+appointments,APT_UNK_0011,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_011.
+appointments,APT_UNK_0012,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_012.
+appointments,APT_UNK_0013,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_013.
+appointments,APT_UNK_0014,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_014.
+appointments,APT_UNK_0015,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_015.
+appointments,APT_UNK_0016,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_016.
+appointments,APT_UNK_0017,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_017.
+appointments,APT_UNK_0018,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_018.
+appointments,APT_UNK_0019,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_019.
+appointments,APT_UNK_0020,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_020.
+appointments,APT_UNK_0021,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_021.
+appointments,APT_UNK_0022,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_022.
+appointments,APT_UNK_0023,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_023.
+appointments,APT_UNK_0024,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_024.
+appointments,APT_UNK_0025,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_025.
+appointments,APT_UNK_0026,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_026.
+appointments,APT_UNK_0027,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_027.
+appointments,APT_UNK_0028,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_028.
+appointments,APT_UNK_0029,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_029.
+appointments,APT_UNK_0030,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_030.
+appointments,APT_UNK_0031,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_031.
+appointments,APT_UNK_0032,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_032.
+appointments,APT_UNK_0033,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_033.
+appointments,APT_UNK_0034,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_034.
+appointments,APT_UNK_0035,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_035.
+appointments,APT_UNK_0036,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_036.
+appointments,APT_UNK_0037,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_037.
+appointments,APT_UNK_0038,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_038.
+appointments,APT_UNK_0039,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_039.
+appointments,APT_UNK_0040,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_040.
+appointments,APT_UNK_0041,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_041.
+appointments,APT_UNK_0042,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_042.
+appointments,APT_UNK_0043,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_043.
+appointments,APT_UNK_0044,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_044.
+appointments,APT_UNK_0045,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_045.
+appointments,APT_UNK_0046,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_046.
+appointments,APT_UNK_0047,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_047.
+appointments,APT_UNK_0048,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_048.
+appointments,APT_UNK_0049,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_049.
+appointments,APT_UNK_0050,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_050.
+appointments,APT_UNK_0051,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_051.
+appointments,APT_UNK_0052,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_052.
+appointments,APT_UNK_0053,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_053.
+appointments,APT_UNK_0054,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_054.
+appointments,APT_UNK_0055,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_055.
+appointments,APT_UNK_0056,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_056.
+appointments,APT_UNK_0057,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_057.
+appointments,APT_UNK_0058,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_058.
+appointments,APT_UNK_0059,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_059.
+appointments,APT_UNK_0060,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_060.
+appointments,APT_UNK_0061,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_061.
+appointments,APT_UNK_0062,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_062.
+appointments,APT_UNK_0063,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_063.
+appointments,APT_UNK_0064,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_064.
+appointments,APT_UNK_0065,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_065.
+appointments,APT_UNK_0066,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_066.
+appointments,APT_UNK_0067,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_067.
+appointments,APT_UNK_0068,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_068.
+appointments,APT_UNK_0069,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_069.
+appointments,APT_UNK_0070,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_070.
+appointments,APT_UNK_0071,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_071.
+appointments,APT_UNK_0072,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_072.
+appointments,APT_UNK_0073,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_073.
+appointments,APT_UNK_0074,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_074.
+appointments,APT_UNK_0075,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_075.
+appointments,APT_UNK_0076,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_076.
+appointments,APT_UNK_0077,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_077.
+appointments,APT_UNK_0078,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_078.
+appointments,APT_UNK_0079,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_079.
+appointments,APT_UNK_0080,WEB_PORTAL,INVALID_PATIENT_FK,CRITICAL,Unknown patient_id=PAT_GHOST_080.
+appointments,APT_DEPT_0001,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0002,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0003,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0004,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0005,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0006,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0007,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0008,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0009,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0010,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0011,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0012,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0013,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0014,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0015,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0016,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0017,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0018,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0019,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0020,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0021,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0022,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0023,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0024,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0025,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0026,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0027,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0028,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0029,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0030,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0031,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0032,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0033,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_DEPT_0034,OPD_SYS,INVALID_DEPARTMENT_FK,CRITICAL,Unknown department_id=DEPT99.
+appointments,APT_DEPT_0035,OPD_SYS,INACTIVE_DEPARTMENT_REF,WARNING,Inactive department_id=DEPT10.
+appointments,APT_BADST_0001,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0002,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0003,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0004,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0005,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0006,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0007,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0008,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0009,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0010,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0011,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0012,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0013,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0014,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0015,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0016,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0017,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0018,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0019,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0020,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0021,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0022,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0023,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0024,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+appointments,APT_BADST_0025,MOBILE_APP,INVALID_STATUS_CODE,WARNING,Unrecognized appointment status code.
+visits,VIS000624,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS001926,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS001739,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS003836,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS002966,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS000251,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS001146,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS000369,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS003826,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS003123,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS000289,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS003181,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS000981,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS000324,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS002611,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS002306,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS002720,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS002895,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS001635,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS002749,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS001230,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS001044,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS003700,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS002242,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS001209,HIS_OPD,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate visit_id deduplicated.
+visits,VIS_ORPH_0001,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_001 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0002,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_002 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0003,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_003 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0004,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_004 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0005,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_005 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0006,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_006 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0007,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_007 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0008,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_008 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0009,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_009 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0010,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_010 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0011,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_011 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0012,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_012 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0013,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_013 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0014,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_014 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0015,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_015 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0016,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_016 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0017,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_017 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0018,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_018 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0019,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_019 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0020,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_020 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0021,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_021 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0022,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_022 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0023,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_023 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0024,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_024 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0025,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_025 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0026,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_026 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0027,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_027 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0028,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_028 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0029,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_029 not found; quarantined to preserve FK integrity.
+visits,VIS_ORPH_0030,HIS_OPD,UNMATCHED_APPOINTMENT_FK,WARNING,appointment_id=APT_MISSING_030 not found; quarantined to preserve FK integrity.
+visits,VIS_TIME_0001,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-26 15:21:00) < consultation_start (2026-11-26 15:38:00).
+visits,VIS_TIME_0002,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-10 09:44:00) < consultation_start (2026-11-10 10:07:00).
+visits,VIS_TIME_0003,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-19 10:32:00) < consultation_start (2026-11-19 10:47:00).
+visits,VIS_TIME_0004,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-15 12:37:00) < consultation_start (2026-11-15 12:58:00).
+visits,VIS_TIME_0005,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-19 13:48:00) < consultation_start (2026-11-19 14:22:00).
+visits,VIS_TIME_0006,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-28 12:05:00) < consultation_start (2026-11-28 12:41:00).
+visits,VIS_TIME_0007,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-04 15:23:00) < consultation_start (2026-11-04 16:05:00).
+visits,VIS_TIME_0008,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-10 11:23:00) < consultation_start (2026-11-10 11:53:00).
+visits,VIS_TIME_0009,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-03 11:54:00) < consultation_start (2026-11-03 12:08:00).
+visits,VIS_TIME_0010,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-07 09:11:00) < consultation_start (2026-11-07 09:21:00).
+visits,VIS_TIME_0011,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-13 09:30:00) < consultation_start (2026-11-13 09:53:00).
+visits,VIS_TIME_0012,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-23 15:51:00) < consultation_start (2026-11-23 16:28:00).
+visits,VIS_TIME_0013,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-17 10:25:00) < consultation_start (2026-11-17 11:01:00).
+visits,VIS_TIME_0014,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-15 15:48:00) < consultation_start (2026-11-15 16:33:00).
+visits,VIS_TIME_0015,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-28 11:15:00) < consultation_start (2026-11-28 11:58:00).
+visits,VIS_TIME_0016,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-12 13:37:00) < consultation_start (2026-11-12 13:54:00).
+visits,VIS_TIME_0017,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-05 15:52:00) < consultation_start (2026-11-05 16:22:00).
+visits,VIS_TIME_0018,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-19 11:58:00) < consultation_start (2026-11-19 12:15:00).
+visits,VIS_TIME_0019,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-17 18:49:00) < consultation_start (2026-11-17 19:08:00).
+visits,VIS_TIME_0020,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-21 17:08:00) < consultation_start (2026-11-21 17:38:00).
+visits,VIS_TIME_0021,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-14 15:38:00) < consultation_start (2026-11-14 16:00:00).
+visits,VIS_TIME_0022,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-03 13:09:00) < consultation_start (2026-11-03 13:48:00).
+visits,VIS_TIME_0023,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-22 19:37:00) < consultation_start (2026-11-22 20:07:00).
+visits,VIS_TIME_0024,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-15 14:42:00) < consultation_start (2026-11-15 15:16:00).
+visits,VIS_TIME_0025,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-07 11:23:00) < consultation_start (2026-11-07 11:59:00).
+visits,VIS_TIME_0026,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-26 17:21:00) < consultation_start (2026-11-26 17:39:00).
+visits,VIS_TIME_0027,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-06 10:32:00) < consultation_start (2026-11-06 11:01:00).
+visits,VIS_TIME_0028,HIS_OPD,INVALID_CHRONOLOGY_CONSULTATION,CRITICAL,consultation_end (2026-11-20 11:23:00) < consultation_start (2026-11-20 11:45:00).
+lab_orders,LAB002890,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB002531,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB000155,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB000888,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB002713,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB002043,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB000407,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB001485,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB000757,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB002524,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB002449,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB003105,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB000102,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB002227,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB001336,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB003459,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB002046,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB001192,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB000744,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB002129,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB001466,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB001118,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB000380,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB001114,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB002575,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB000335,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB003308,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB003079,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB002555,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB000362,LIS_LAB,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate lab_order_id deduplicated.
+lab_orders,LAB_ORPH_0005,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_005.
+lab_orders,LAB_ORPH_0011,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_011.
+lab_orders,LAB_ORPH_0052,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0001,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_001.
+lab_orders,LAB_ORPH_0057,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_057.
+lab_orders,LAB_ORPH_0050,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0064,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0014,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0028,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0053,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_053.
+lab_orders,LAB_ORPH_0008,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0060,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0030,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0038,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0059,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_059.
+lab_orders,LAB_ORPH_0013,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_013.
+lab_orders,LAB_ORPH_0037,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_037.
+lab_orders,LAB_TIME_0014,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-08 10:52:00) < ordered_at (2026-11-08 13:52:00).
+lab_orders,LAB_ORPH_0031,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_031.
+lab_orders,LAB_ORPH_0058,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_TIME_0013,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-09 11:39:00) < ordered_at (2026-11-09 14:39:00).
+lab_orders,LAB_ORPH_0009,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_009.
+lab_orders,LAB_TIME_0010,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-10 05:13:00) < ordered_at (2026-11-10 08:13:00).
+lab_orders,LAB_TIME_0019,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-10 07:11:00) < ordered_at (2026-11-10 10:11:00).
+lab_orders,LAB_ORPH_0063,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_063.
+lab_orders,LAB_ORPH_0007,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_007.
+lab_orders,LAB_TIME_0006,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-12 05:58:00) < ordered_at (2026-11-12 08:58:00).
+lab_orders,LAB_ORPH_0045,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_045.
+lab_orders,LAB_ORPH_0021,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_021.
+lab_orders,LAB_ORPH_0023,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_023.
+lab_orders,LAB_ORPH_0036,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0043,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_043.
+lab_orders,LAB_TIME_0017,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-12 15:32:00) < ordered_at (2026-11-12 18:32:00).
+lab_orders,LAB_TIME_0020,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-12 16:29:00) < ordered_at (2026-11-12 19:29:00).
+lab_orders,LAB_ORPH_0047,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_047.
+lab_orders,LAB_TIME_0003,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-13 06:48:00) < ordered_at (2026-11-13 09:48:00).
+lab_orders,LAB_ORPH_0056,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0051,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_051.
+lab_orders,LAB_TIME_0007,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-13 13:03:00) < ordered_at (2026-11-13 16:03:00).
+lab_orders,LAB_ORPH_0041,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_041.
+lab_orders,LAB_ORPH_0049,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_049.
+lab_orders,LAB_ORPH_0016,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0003,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_003.
+lab_orders,LAB_ORPH_0027,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_027.
+lab_orders,LAB_ORPH_0035,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_035.
+lab_orders,LAB_TIME_0009,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-15 15:55:00) < ordered_at (2026-11-15 18:55:00).
+lab_orders,LAB_TIME_0015,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-16 08:31:00) < ordered_at (2026-11-16 11:31:00).
+lab_orders,LAB_TIME_0012,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-16 09:14:00) < ordered_at (2026-11-16 12:14:00).
+lab_orders,LAB_ORPH_0062,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0022,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_TIME_0002,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-17 07:26:00) < ordered_at (2026-11-17 10:26:00).
+lab_orders,LAB_TIME_0004,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-17 12:21:00) < ordered_at (2026-11-17 15:21:00).
+lab_orders,LAB_TIME_0001,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-18 06:03:00) < ordered_at (2026-11-18 09:03:00).
+lab_orders,LAB_ORPH_0024,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0006,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0002,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0020,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0026,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0018,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0054,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0046,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0012,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_TIME_0016,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-20 08:46:00) < ordered_at (2026-11-20 11:46:00).
+lab_orders,LAB_ORPH_0004,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0065,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_065.
+lab_orders,LAB_ORPH_0017,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_017.
+lab_orders,LAB_TIME_0005,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-21 06:40:00) < ordered_at (2026-11-21 09:40:00).
+lab_orders,LAB_ORPH_0032,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0040,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_TIME_0018,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-21 14:03:00) < ordered_at (2026-11-21 17:03:00).
+lab_orders,LAB_ORPH_0039,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_039.
+lab_orders,LAB_ORPH_0034,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0042,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0055,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_055.
+lab_orders,LAB_ORPH_0019,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_019.
+lab_orders,LAB_ORPH_0029,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_029.
+lab_orders,LAB_ORPH_0033,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_033.
+lab_orders,LAB_TIME_0008,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-25 11:46:00) < ordered_at (2026-11-25 14:46:00).
+lab_orders,LAB_ORPH_0010,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0015,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_015.
+lab_orders,LAB_ORPH_0044,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_TIME_0011,LIS_LAB,INVALID_CHRONOLOGY_LAB,CRITICAL,result_ready_at (2026-11-26 12:45:00) < ordered_at (2026-11-26 15:45:00).
+lab_orders,LAB_ORPH_0048,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+lab_orders,LAB_ORPH_0025,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_025.
+lab_orders,LAB_ORPH_0061,LIS_LAB,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_GHOST_061.
+prescriptions,RX000411,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002553,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002828,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002293,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX001706,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX000722,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX003987,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX003139,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002458,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX003790,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX001349,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX000923,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX003026,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX001243,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX000472,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX000198,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX000711,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX000823,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX003553,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002668,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX003266,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX001777,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002349,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX001468,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002980,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX001697,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX000417,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX003848,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002476,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002828,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX001588,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX003353,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX000243,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX000968,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002320,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002405,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX000205,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX000149,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002385,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX001123,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002925,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX002030,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX003870,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX001990,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX003982,HIS_EHR,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate prescription_id deduplicated.
+prescriptions,RX_BADQ_0001,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-5.
+prescriptions,RX_BADQ_0002,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0003,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0004,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-5.
+prescriptions,RX_BADQ_0005,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-10.
+prescriptions,RX_BADQ_0006,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0007,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-5.
+prescriptions,RX_BADQ_0008,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0009,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-5.
+prescriptions,RX_BADQ_0010,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0011,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0012,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0013,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-5.
+prescriptions,RX_BADQ_0014,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-10.
+prescriptions,RX_BADQ_0015,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-5.
+prescriptions,RX_BADQ_0016,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-5.
+prescriptions,RX_BADQ_0017,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0018,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-10.
+prescriptions,RX_BADQ_0019,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-10.
+prescriptions,RX_BADQ_0020,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-5.
+prescriptions,RX_BADQ_0021,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-10.
+prescriptions,RX_BADQ_0022,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-10.
+prescriptions,RX_BADQ_0023,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-10.
+prescriptions,RX_BADQ_0024,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-10.
+prescriptions,RX_BADQ_0025,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-5.
+prescriptions,RX_BADQ_0026,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-10.
+prescriptions,RX_BADQ_0027,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-10.
+prescriptions,RX_BADQ_0028,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0029,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0030,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0031,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0032,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0033,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-10.
+prescriptions,RX_BADQ_0034,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=0.
+prescriptions,RX_BADQ_0035,HIS_EHR,INVALID_PRESCRIBED_QUANTITY,CRITICAL,Invalid prescribed_quantity=-10.
+prescriptions,RX_ORPH_0001,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_001.
+prescriptions,RX_ORPH_0002,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_002.
+prescriptions,RX_ORPH_0003,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_003.
+prescriptions,RX_ORPH_0004,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_004.
+prescriptions,RX_ORPH_0005,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_005.
+prescriptions,RX_ORPH_0006,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_006.
+prescriptions,RX_ORPH_0007,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_007.
+prescriptions,RX_ORPH_0008,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_008.
+prescriptions,RX_ORPH_0009,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_009.
+prescriptions,RX_ORPH_0010,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_010.
+prescriptions,RX_ORPH_0011,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_011.
+prescriptions,RX_ORPH_0012,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_012.
+prescriptions,RX_ORPH_0013,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_013.
+prescriptions,RX_ORPH_0014,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_014.
+prescriptions,RX_ORPH_0015,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_015.
+prescriptions,RX_ORPH_0016,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_016.
+prescriptions,RX_ORPH_0017,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_017.
+prescriptions,RX_ORPH_0018,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_018.
+prescriptions,RX_ORPH_0019,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_019.
+prescriptions,RX_ORPH_0020,HIS_EHR,INVALID_VISIT_FK,CRITICAL,Unknown visit_id=VIS_NOEXIST_020.
+pharmacy_dispensing,DSP002376,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP001960,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP002723,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP002925,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP000830,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP002716,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP000213,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP002001,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP000012,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP001901,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP000628,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP003034,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP000533,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP000741,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP002125,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP001708,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP003464,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP000908,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP002755,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP000359,PHARMACY_POS,DUPLICATE_BUSINESS_KEY,WARNING,Duplicate dispense_id deduplicated.
+pharmacy_dispensing,DSP_MISM_0001,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED108 for RX000001, got MED102."
+pharmacy_dispensing,DSP_MISM_0002,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED102 for RX000002, got MED104."
+pharmacy_dispensing,DSP_MISM_0003,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED102 for RX000003, got MED110."
+pharmacy_dispensing,DSP_MISM_0004,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED103 for RX000004, got MED101."
+pharmacy_dispensing,DSP_MISM_0005,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED107 for RX000005, got MED102."
+pharmacy_dispensing,DSP_MISM_0006,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED109 for RX000006, got MED105."
+pharmacy_dispensing,DSP_MISM_0007,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED108 for RX000007, got MED103."
+pharmacy_dispensing,DSP_MISM_0008,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED107 for RX000008, got MED105."
+pharmacy_dispensing,DSP_MISM_0009,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED105 for RX000009, got MED102."
+pharmacy_dispensing,DSP_MISM_0010,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED107 for RX000010, got MED102."
+pharmacy_dispensing,DSP_MISM_0011,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED110 for RX000011, got MED108."
+pharmacy_dispensing,DSP_MISM_0012,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED103 for RX000012, got MED101."
+pharmacy_dispensing,DSP_MISM_0013,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED110 for RX000013, got MED107."
+pharmacy_dispensing,DSP_MISM_0014,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED107 for RX000014, got MED105."
+pharmacy_dispensing,DSP_MISM_0015,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED101 for RX000015, got MED104."
+pharmacy_dispensing,DSP_MISM_0016,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED103 for RX000016, got MED109."
+pharmacy_dispensing,DSP_MISM_0017,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED102 for RX000017, got MED106."
+pharmacy_dispensing,DSP_MISM_0018,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED106 for RX000018, got MED103."
+pharmacy_dispensing,DSP_MISM_0019,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED106 for RX000019, got MED110."
+pharmacy_dispensing,DSP_MISM_0020,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED105 for RX000020, got MED109."
+pharmacy_dispensing,DSP_MISM_0021,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED103 for RX000021, got MED105."
+pharmacy_dispensing,DSP_MISM_0022,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED107 for RX000022, got MED108."
+pharmacy_dispensing,DSP_MISM_0023,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED109 for RX000023, got MED101."
+pharmacy_dispensing,DSP_MISM_0024,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED110 for RX000024, got MED106."
+pharmacy_dispensing,DSP_MISM_0025,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED110 for RX000025, got MED107."
+pharmacy_dispensing,DSP_MISM_0026,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED106 for RX000026, got MED101."
+pharmacy_dispensing,DSP_MISM_0027,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED110 for RX000027, got MED109."
+pharmacy_dispensing,DSP_MISM_0028,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED105 for RX000028, got MED104."
+pharmacy_dispensing,DSP_MISM_0029,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED108 for RX000029, got MED110."
+pharmacy_dispensing,DSP_MISM_0030,PHARMACY_POS,MEDICINE_CODE_MISMATCH,CRITICAL,"Expected MED106 for RX000030, got MED110."
+pharmacy_dispensing,DSP_ORPH_0001,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_001 does not exist.
+pharmacy_dispensing,DSP_ORPH_0002,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_002 does not exist.
+pharmacy_dispensing,DSP_ORPH_0003,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_003 does not exist.
+pharmacy_dispensing,DSP_ORPH_0004,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_004 does not exist.
+pharmacy_dispensing,DSP_ORPH_0005,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_005 does not exist.
+pharmacy_dispensing,DSP_ORPH_0006,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_006 does not exist.
+pharmacy_dispensing,DSP_ORPH_0007,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_007 does not exist.
+pharmacy_dispensing,DSP_ORPH_0008,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_008 does not exist.
+pharmacy_dispensing,DSP_ORPH_0009,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_009 does not exist.
+pharmacy_dispensing,DSP_ORPH_0010,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_010 does not exist.
+pharmacy_dispensing,DSP_ORPH_0011,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_011 does not exist.
+pharmacy_dispensing,DSP_ORPH_0012,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_012 does not exist.
+pharmacy_dispensing,DSP_ORPH_0013,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_013 does not exist.
+pharmacy_dispensing,DSP_ORPH_0014,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_014 does not exist.
+pharmacy_dispensing,DSP_ORPH_0015,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_015 does not exist.
+pharmacy_dispensing,DSP_ORPH_0016,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_016 does not exist.
+pharmacy_dispensing,DSP_ORPH_0017,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_017 does not exist.
+pharmacy_dispensing,DSP_ORPH_0018,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_018 does not exist.
+pharmacy_dispensing,DSP_ORPH_0019,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_019 does not exist.
+pharmacy_dispensing,DSP_ORPH_0020,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_020 does not exist.
+pharmacy_dispensing,DSP_ORPH_0021,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_021 does not exist.
+pharmacy_dispensing,DSP_ORPH_0022,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_022 does not exist.
+pharmacy_dispensing,DSP_ORPH_0023,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_023 does not exist.
+pharmacy_dispensing,DSP_ORPH_0024,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_024 does not exist.
+pharmacy_dispensing,DSP_ORPH_0025,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_025 does not exist.
+pharmacy_dispensing,DSP_ORPH_0026,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_026 does not exist.
+pharmacy_dispensing,DSP_ORPH_0027,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_027 does not exist.
+pharmacy_dispensing,DSP_ORPH_0028,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_028 does not exist.
+pharmacy_dispensing,DSP_ORPH_0029,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_029 does not exist.
+pharmacy_dispensing,DSP_ORPH_0030,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_030 does not exist.
+pharmacy_dispensing,DSP_ORPH_0031,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_031 does not exist.
+pharmacy_dispensing,DSP_ORPH_0032,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_032 does not exist.
+pharmacy_dispensing,DSP_ORPH_0033,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_033 does not exist.
+pharmacy_dispensing,DSP_ORPH_0034,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_034 does not exist.
+pharmacy_dispensing,DSP_ORPH_0035,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_035 does not exist.
+pharmacy_dispensing,DSP_ORPH_0036,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_036 does not exist.
+pharmacy_dispensing,DSP_ORPH_0037,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_037 does not exist.
+pharmacy_dispensing,DSP_ORPH_0038,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_038 does not exist.
+pharmacy_dispensing,DSP_ORPH_0039,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_039 does not exist.
+pharmacy_dispensing,DSP_ORPH_0040,PHARMACY_POS,UNMATCHED_PRESCRIPTION_FK,CRITICAL,prescription_id=RX_GHOST_040 does not exist.
+admissions_discharge,ADM_ORPH_0001,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_001.
+admissions_discharge,ADM_ORPH_0002,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0003,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_003.
+admissions_discharge,ADM_ORPH_0004,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0005,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_005.
+admissions_discharge,ADM_ORPH_0006,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0007,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_007.
+admissions_discharge,ADM_ORPH_0008,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0009,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_009.
+admissions_discharge,ADM_ORPH_0010,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0011,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_011.
+admissions_discharge,ADM_ORPH_0012,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0013,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_013.
+admissions_discharge,ADM_ORPH_0014,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0015,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_015.
+admissions_discharge,ADM_ORPH_0016,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0017,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_017.
+admissions_discharge,ADM_ORPH_0018,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0019,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_019.
+admissions_discharge,ADM_ORPH_0020,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0021,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_021.
+admissions_discharge,ADM_ORPH_0022,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0023,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_023.
+admissions_discharge,ADM_ORPH_0024,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0025,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_025.
+admissions_discharge,ADM_ORPH_0026,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0027,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_027.
+admissions_discharge,ADM_ORPH_0028,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_ORPH_0029,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=VIS_ADM_MISS_029.
+admissions_discharge,ADM_ORPH_0030,IPD_ADT,INVALID_VISIT_FK,CRITICAL,Missing/invalid visit_id=nan.
+admissions_discharge,ADM_TIME_0001,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-28 15:09:00) < admitted_at (2026-11-29 03:09:00).
+admissions_discharge,ADM_TIME_0002,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-12 04:57:00) < admitted_at (2026-11-13 16:57:00).
+admissions_discharge,ADM_TIME_0003,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-14 10:33:00) < admitted_at (2026-11-15 08:33:00).
+admissions_discharge,ADM_TIME_0004,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-08 21:00:00) < admitted_at (2026-11-09 23:00:00).
+admissions_discharge,ADM_TIME_0005,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-03 21:27:00) < admitted_at (2026-11-04 14:27:00).
+admissions_discharge,ADM_TIME_0006,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-15 20:28:00) < admitted_at (2026-11-16 20:28:00).
+admissions_discharge,ADM_TIME_0007,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-16 01:24:00) < admitted_at (2026-11-16 17:24:00).
+admissions_discharge,ADM_TIME_0008,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-10-31 10:07:00) < admitted_at (2026-11-01 14:07:00).
+admissions_discharge,ADM_TIME_0009,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-30 02:03:00) < admitted_at (2026-11-30 22:03:00).
+admissions_discharge,ADM_TIME_0010,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-02 12:13:00) < admitted_at (2026-11-02 23:13:00).
+admissions_discharge,ADM_TIME_0011,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-04 06:55:00) < admitted_at (2026-11-04 14:55:00).
+admissions_discharge,ADM_TIME_0012,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-28 02:55:00) < admitted_at (2026-11-29 07:55:00).
+admissions_discharge,ADM_TIME_0013,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-05 22:27:00) < admitted_at (2026-11-06 14:27:00).
+admissions_discharge,ADM_TIME_0014,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-10 05:49:00) < admitted_at (2026-11-11 13:49:00).
+admissions_discharge,ADM_TIME_0015,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-28 02:00:00) < admitted_at (2026-11-29 10:00:00).
+admissions_discharge,ADM_TIME_0016,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-02 22:03:00) < admitted_at (2026-11-04 14:03:00).
+admissions_discharge,ADM_TIME_0017,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-27 14:19:00) < admitted_at (2026-11-28 17:19:00).
+admissions_discharge,ADM_TIME_0018,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-15 10:22:00) < admitted_at (2026-11-16 00:22:00).
+admissions_discharge,ADM_TIME_0019,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-25 22:15:00) < admitted_at (2026-11-26 12:15:00).
+admissions_discharge,ADM_TIME_0020,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-23 16:15:00) < admitted_at (2026-11-25 07:15:00).
+admissions_discharge,ADM_TIME_0021,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-20 13:55:00) < admitted_at (2026-11-20 20:55:00).
+admissions_discharge,ADM_TIME_0022,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-17 06:36:00) < admitted_at (2026-11-17 21:36:00).
+admissions_discharge,ADM_TIME_0023,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-21 14:26:00) < admitted_at (2026-11-22 04:26:00).
+admissions_discharge,ADM_TIME_0024,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-21 09:40:00) < admitted_at (2026-11-22 15:40:00).
+admissions_discharge,ADM_TIME_0025,IPD_ADT,INVALID_CHRONOLOGY_ADMISSION,CRITICAL,discharged_at (2026-11-25 08:19:00) < admitted_at (2026-11-27 07:19:00).
+bills,BILL000001,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000001 superseded by latest revision.
+bills,BILL000002,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000002 superseded by latest revision.
+bills,BILL000003,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000003 superseded by latest revision.
+bills,BILL000004,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000004 superseded by latest revision.
+bills,BILL000005,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000005 superseded by latest revision.
+bills,BILL000006,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000006 superseded by latest revision.
+bills,BILL000007,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000007 superseded by latest revision.
+bills,BILL000008,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000008 superseded by latest revision.
+bills,BILL000009,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000009 superseded by latest revision.
+bills,BILL000010,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000010 superseded by latest revision.
+bills,BILL000011,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000011 superseded by latest revision.
+bills,BILL000012,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000012 superseded by latest revision.
+bills,BILL000013,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000013 superseded by latest revision.
+bills,BILL000014,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000014 superseded by latest revision.
+bills,BILL000015,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000015 superseded by latest revision.
+bills,BILL000016,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000016 superseded by latest revision.
+bills,BILL000017,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000017 superseded by latest revision.
+bills,BILL000018,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000018 superseded by latest revision.
+bills,BILL000019,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000019 superseded by latest revision.
+bills,BILL000020,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000020 superseded by latest revision.
+bills,BILL000021,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000021 superseded by latest revision.
+bills,BILL000022,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000022 superseded by latest revision.
+bills,BILL000023,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000023 superseded by latest revision.
+bills,BILL000024,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000024 superseded by latest revision.
+bills,BILL000025,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000025 superseded by latest revision.
+bills,BILL000026,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000026 superseded by latest revision.
+bills,BILL000027,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000027 superseded by latest revision.
+bills,BILL000028,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000028 superseded by latest revision.
+bills,BILL000029,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000029 superseded by latest revision.
+bills,BILL000030,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000030 superseded by latest revision.
+bills,BILL000031,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000031 superseded by latest revision.
+bills,BILL000032,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000032 superseded by latest revision.
+bills,BILL000033,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000033 superseded by latest revision.
+bills,BILL000034,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000034 superseded by latest revision.
+bills,BILL000035,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000035 superseded by latest revision.
+bills,BILL000036,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000036 superseded by latest revision.
+bills,BILL000037,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000037 superseded by latest revision.
+bills,BILL000038,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000038 superseded by latest revision.
+bills,BILL000039,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000039 superseded by latest revision.
+bills,BILL000040,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000040 superseded by latest revision.
+bills,BILL000296,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000296 superseded by latest revision.
+bills,BILL000387,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000387 superseded by latest revision.
+bills,BILL000412,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000412 superseded by latest revision.
+bills,BILL000480,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000480 superseded by latest revision.
+bills,BILL000644,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000644 superseded by latest revision.
+bills,BILL000715,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000715 superseded by latest revision.
+bills,BILL000782,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000782 superseded by latest revision.
+bills,BILL000803,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000803 superseded by latest revision.
+bills,BILL000828,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000828 superseded by latest revision.
+bills,BILL000836,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL000836 superseded by latest revision.
+bills,BILL001006,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001006 superseded by latest revision.
+bills,BILL001090,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001090 superseded by latest revision.
+bills,BILL001187,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001187 superseded by latest revision.
+bills,BILL001194,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001194 superseded by latest revision.
+bills,BILL001305,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001305 superseded by latest revision.
+bills,BILL001307,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001307 superseded by latest revision.
+bills,BILL001315,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001315 superseded by latest revision.
+bills,BILL001380,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001380 superseded by latest revision.
+bills,BILL001409,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001409 superseded by latest revision.
+bills,BILL001541,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001541 superseded by latest revision.
+bills,BILL001618,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001618 superseded by latest revision.
+bills,BILL001790,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001790 superseded by latest revision.
+bills,BILL001807,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001807 superseded by latest revision.
+bills,BILL001869,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL001869 superseded by latest revision.
+bills,BILL002051,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002051 superseded by latest revision.
+bills,BILL002063,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002063 superseded by latest revision.
+bills,BILL002065,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002065 superseded by latest revision.
+bills,BILL002095,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002095 superseded by latest revision.
+bills,BILL002216,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002216 superseded by latest revision.
+bills,BILL002244,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002244 superseded by latest revision.
+bills,BILL002290,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002290 superseded by latest revision.
+bills,BILL002302,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002302 superseded by latest revision.
+bills,BILL002545,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002545 superseded by latest revision.
+bills,BILL002720,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002720 superseded by latest revision.
+bills,BILL002911,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002911 superseded by latest revision.
+bills,BILL002914,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002914 superseded by latest revision.
+bills,BILL002966,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL002966 superseded by latest revision.
+bills,BILL003193,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003193 superseded by latest revision.
+bills,BILL003199,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003199 superseded by latest revision.
+bills,BILL003204,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003204 superseded by latest revision.
+bills,BILL003446,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003446 superseded by latest revision.
+bills,BILL003526,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003526 superseded by latest revision.
+bills,BILL003550,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003550 superseded by latest revision.
+bills,BILL003559,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003559 superseded by latest revision.
+bills,BILL003668,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003668 superseded by latest revision.
+bills,BILL003711,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003711 superseded by latest revision.
+bills,BILL003748,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003748 superseded by latest revision.
+bills,BILL003846,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003846 superseded by latest revision.
+bills,BILL003897,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003897 superseded by latest revision.
+bills,BILL003972,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL003972 superseded by latest revision.
+bills,BILL004006,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL004006 superseded by latest revision.
+bills,BILL004010,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL004010 superseded by latest revision.
+bills,BILL004023,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL004023 superseded by latest revision.
+bills,BILL004026,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL004026 superseded by latest revision.
+bills,BILL004058,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL004058 superseded by latest revision.
+bills,BILL004301,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL004301 superseded by latest revision.
+bills,BILL004331,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL004331 superseded by latest revision.
+bills,BILL004482,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL004482 superseded by latest revision.
+bills,BILL004618,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL004618 superseded by latest revision.
+bills,BILL004797,BILLING_SYS,DUPLICATE_OR_SUPERSEDED_BILL,WARNING,Earlier/duplicate version of bill_id=BILL004797 superseded by latest revision.
+bills,BILL001045,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2225.14 != calculated=2049.64 (corrected in staging).
+bills,BILL002174,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=486.51 != calculated=736.51 (corrected in staging).
+bills,BILL004799,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1535.22 != calculated=1115.22 (corrected in staging).
+bills,BILL000376,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1530.45 != calculated=1354.95 (corrected in staging).
+bills,BILL002979,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2868.16 != calculated=2692.66 (corrected in staging).
+bills,BILL000211,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3144.76 != calculated=3394.76 (corrected in staging).
+bills,BILL001273,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3220.76 != calculated=2800.76 (corrected in staging).
+bills,BILL001208,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2992.48 != calculated=3242.48 (corrected in staging).
+bills,BILL004109,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1180.51 != calculated=1430.51 (corrected in staging).
+bills,BILL001339,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4619.95 != calculated=4199.95 (corrected in staging).
+bills,BILL004695,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=441.56 != calculated=691.56 (corrected in staging).
+bills,BILL003590,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=5023.88 != calculated=5273.88 (corrected in staging).
+bills,BILL001007,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1584.64 != calculated=1409.14 (corrected in staging).
+bills,BILL001305,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3029.13 != calculated=2609.13 (corrected in staging).
+bills,BILL003126,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=853.91 != calculated=1103.91 (corrected in staging).
+bills,BILL003007,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4945.54 != calculated=4770.04 (corrected in staging).
+bills,BILL002552,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3711.03 != calculated=3535.53 (corrected in staging).
+bills,BILL005413,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2241.27 != calculated=2491.27 (corrected in staging).
+bills,BILL004917,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3496.85 != calculated=3321.35 (corrected in staging).
+bills,BILL002663,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2393.24 != calculated=2643.24 (corrected in staging).
+bills,BILL005275,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4216.06 != calculated=4040.56 (corrected in staging).
+bills,BILL000059,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2812.44 != calculated=2392.44 (corrected in staging).
+bills,BILL000093,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1485.12 != calculated=1065.12 (corrected in staging).
+bills,BILL003205,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1707.28 != calculated=1531.78 (corrected in staging).
+bills,BILL000794,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1616.2 != calculated=1440.7 (corrected in staging).
+bills,BILL001220,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3029.04 != calculated=2853.54 (corrected in staging).
+bills,BILL002718,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2058.4 != calculated=1882.9 (corrected in staging).
+bills,BILL004281,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3099.12 != calculated=2679.12 (corrected in staging).
+bills,BILL002702,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1575.41 != calculated=1825.41 (corrected in staging).
+bills,BILL004228,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1437.32 != calculated=1261.82 (corrected in staging).
+bills,BILL002961,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1278.41 != calculated=1528.41 (corrected in staging).
+bills,BILL003078,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1259.63 != calculated=1084.13 (corrected in staging).
+bills,BILL005297,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3552.9 != calculated=3802.9 (corrected in staging).
+bills,BILL003051,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=5083.22 != calculated=4907.72 (corrected in staging).
+bills,BILL000187,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2193.25 != calculated=2017.75 (corrected in staging).
+bills,BILL002161,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2970.54 != calculated=3220.54 (corrected in staging).
+bills,BILL002460,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4693.7 != calculated=4273.7 (corrected in staging).
+bills,BILL000931,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1632.3 != calculated=1882.3 (corrected in staging).
+bills,BILL003484,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1064.55 != calculated=1314.55 (corrected in staging).
+bills,BILL000203,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3066.79 != calculated=2646.79 (corrected in staging).
+bills,BILL005299,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2608.96 != calculated=2188.96 (corrected in staging).
+bills,BILL003789,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2489.16 != calculated=2069.16 (corrected in staging).
+bills,BILL004180,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3701.65 != calculated=3281.65 (corrected in staging).
+bills,BILL001942,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3134.87 != calculated=3384.87 (corrected in staging).
+bills,BILL003853,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1146.66 != calculated=971.16 (corrected in staging).
+bills,BILL001513,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2472.89 != calculated=2297.39 (corrected in staging).
+bills,BILL001727,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1480.65 != calculated=1060.65 (corrected in staging).
+bills,BILL004515,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1050.17 != calculated=1300.17 (corrected in staging).
+bills,BILL004352,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3450.85 != calculated=3030.85 (corrected in staging).
+bills,BILL001495,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=5175.65 != calculated=4755.65 (corrected in staging).
+bills,BILL002160,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=702.07 != calculated=952.07 (corrected in staging).
+bills,BILL005197,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1571.28 != calculated=1821.28 (corrected in staging).
+bills,BILL003599,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=5282.38 != calculated=5106.88 (corrected in staging).
+bills,BILL004469,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3422.04 != calculated=3002.04 (corrected in staging).
+bills,BILL004682,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=5751.2 != calculated=5331.2 (corrected in staging).
+bills,BILL003447,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2976.73 != calculated=3226.73 (corrected in staging).
+bills,BILL000249,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1366.48 != calculated=1616.48 (corrected in staging).
+bills,BILL003056,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3236.34 != calculated=3060.84 (corrected in staging).
+bills,BILL001522,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1762.87 != calculated=1342.87 (corrected in staging).
+bills,BILL002635,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2836.53 != calculated=3086.53 (corrected in staging).
+bills,BILL004381,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3436.86 != calculated=3261.36 (corrected in staging).
+bills,BILL002296,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3684.6 != calculated=3509.1 (corrected in staging).
+bills,BILL004239,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1418.04 != calculated=1242.54 (corrected in staging).
+bills,BILL001088,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3175.75 != calculated=3000.25 (corrected in staging).
+bills,BILL004240,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3243.81 != calculated=3068.31 (corrected in staging).
+bills,BILL004653,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1830.86 != calculated=2080.86 (corrected in staging).
+bills,BILL005438,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1487.88 != calculated=1312.38 (corrected in staging).
+bills,BILL004913,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2454.84 != calculated=2034.84 (corrected in staging).
+bills,BILL003817,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1684.23 != calculated=1264.23 (corrected in staging).
+bills,BILL002154,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2133.38 != calculated=1957.88 (corrected in staging).
+bills,BILL001924,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=860.51 != calculated=1110.51 (corrected in staging).
+bills,BILL004081,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1850.57 != calculated=2100.57 (corrected in staging).
+bills,BILL001452,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1698.45 != calculated=1522.95 (corrected in staging).
+bills,BILL000623,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=6332.86 != calculated=6157.36 (corrected in staging).
+bills,BILL005466,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1453.09 != calculated=1033.09 (corrected in staging).
+bills,BILL001299,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3292.59 != calculated=3542.59 (corrected in staging).
+bills,BILL005217,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2329.93 != calculated=1909.93 (corrected in staging).
+bills,BILL001130,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=5220.22 != calculated=4800.22 (corrected in staging).
+bills,BILL001507,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1571.03 != calculated=1395.53 (corrected in staging).
+bills,BILL004327,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1288.84 != calculated=868.84 (corrected in staging).
+bills,BILL000702,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1638.45 != calculated=1462.95 (corrected in staging).
+bills,BILL001506,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3075.85 != calculated=2655.85 (corrected in staging).
+bills,BILL002191,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1911.35 != calculated=1735.85 (corrected in staging).
+bills,BILL005075,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3018.88 != calculated=2598.88 (corrected in staging).
+bills,BILL000138,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=864.65 != calculated=444.65 (corrected in staging).
+bills,BILL001065,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2139.42 != calculated=1963.92 (corrected in staging).
+bills,BILL000612,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3597.39 != calculated=3847.39 (corrected in staging).
+bills,BILL004532,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1493.44 != calculated=1743.44 (corrected in staging).
+bills,BILL005452,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3360.93 != calculated=3185.43 (corrected in staging).
+bills,BILL000807,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3958.2 != calculated=3538.2 (corrected in staging).
+bills,BILL001100,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3814.72 != calculated=3394.72 (corrected in staging).
+bills,BILL001672,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2873.49 != calculated=2453.49 (corrected in staging).
+bills,BILL002265,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1879.13 != calculated=1459.13 (corrected in staging).
+bills,BILL001612,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2411.93 != calculated=2236.43 (corrected in staging).
+bills,BILL003243,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1817.47 != calculated=2067.47 (corrected in staging).
+bills,BILL001350,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2290.73 != calculated=2115.23 (corrected in staging).
+bills,BILL003691,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4174.24 != calculated=3754.24 (corrected in staging).
+bills,BILL000272,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3966.7 != calculated=4216.7 (corrected in staging).
+bills,BILL001816,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2491.72 != calculated=2316.22 (corrected in staging).
+bills,BILL000833,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=738.31 != calculated=562.81 (corrected in staging).
+bills,BILL003402,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2268.51 != calculated=2093.01 (corrected in staging).
+bills,BILL002001,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1106.59 != calculated=931.09 (corrected in staging).
+bills,BILL000505,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=5243.72 != calculated=4823.72 (corrected in staging).
+bills,BILL003412,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3219.2 != calculated=3043.7 (corrected in staging).
+bills,BILL002039,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3166.57 != calculated=2991.07 (corrected in staging).
+bills,BILL002723,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2217.12 != calculated=2467.12 (corrected in staging).
+bills,BILL003607,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1380.68 != calculated=1630.68 (corrected in staging).
+bills,BILL002083,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1529.66 != calculated=1109.66 (corrected in staging).
+bills,BILL004883,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4329.19 != calculated=3909.19 (corrected in staging).
+bills,BILL002392,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3173.43 != calculated=3423.43 (corrected in staging).
+bills,BILL002063,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2011.71 != calculated=2261.71 (corrected in staging).
+bills,BILL004849,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4257.13 != calculated=4081.63 (corrected in staging).
+bills,BILL001839,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=5707.84 != calculated=5287.84 (corrected in staging).
+bills,BILL001533,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4698.42 != calculated=4522.92 (corrected in staging).
+bills,BILL003944,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3994.58 != calculated=3574.58 (corrected in staging).
+bills,BILL003525,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3115.4 != calculated=3365.4 (corrected in staging).
+bills,BILL005104,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3723.82 != calculated=3303.82 (corrected in staging).
+bills,BILL000644,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1341.49 != calculated=1591.49 (corrected in staging).
+bills,BILL001195,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1034.96 != calculated=859.46 (corrected in staging).
+bills,BILL000911,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3397.91 != calculated=3222.41 (corrected in staging).
+bills,BILL001256,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=557.33 != calculated=381.83 (corrected in staging).
+bills,BILL004357,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2220.62 != calculated=1800.62 (corrected in staging).
+bills,BILL003751,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2909.35 != calculated=2489.35 (corrected in staging).
+bills,BILL003153,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2672.0 != calculated=2252.0 (corrected in staging).
+bills,BILL004307,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1450.82 != calculated=1030.82 (corrected in staging).
+bills,BILL003496,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=5271.19 != calculated=4851.19 (corrected in staging).
+bills,BILL004417,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4910.59 != calculated=4490.59 (corrected in staging).
+bills,BILL001684,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1988.33 != calculated=1812.83 (corrected in staging).
+bills,BILL005183,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=5088.15 != calculated=4912.65 (corrected in staging).
+bills,BILL000295,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4839.31 != calculated=4663.81 (corrected in staging).
+bills,BILL005048,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4382.63 != calculated=4207.13 (corrected in staging).
+bills,BILL004233,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=2460.64 != calculated=2285.14 (corrected in staging).
+bills,BILL005451,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3562.67 != calculated=3387.17 (corrected in staging).
+bills,BILL003404,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=950.29 != calculated=774.79 (corrected in staging).
+bills,BILL001252,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3233.41 != calculated=3057.91 (corrected in staging).
+bills,BILL002337,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1591.96 != calculated=1841.96 (corrected in staging).
+bills,BILL001572,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4015.07 != calculated=3595.07 (corrected in staging).
+bills,BILL002309,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=3087.16 != calculated=2667.16 (corrected in staging).
+bills,BILL005158,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=4077.38 != calculated=4327.38 (corrected in staging).
+bills,BILL005207,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=916.96 != calculated=741.46 (corrected in staging).
+bills,BILL003779,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1284.45 != calculated=1108.95 (corrected in staging).
+bills,BILL000476,BILLING_SYS,BILL_TOTAL_MISMATCH,WARNING,Stored net_amount=1811.85 != calculated=1391.85 (corrected in staging).
+payments,PAY001407,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001407 prevented from double-counting.
+payments,PAY003315,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0003315 prevented from double-counting.
+payments,PAY001324,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001324 prevented from double-counting.
+payments,PAY001482,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_FAIL_0001482 prevented from double-counting.
+payments,PAY001999,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001999 prevented from double-counting.
+payments,PAY001226,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001226 prevented from double-counting.
+payments,PAY003165,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0003165 prevented from double-counting.
+payments,PAY001448,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001448 prevented from double-counting.
+payments,PAY002381,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002381 prevented from double-counting.
+payments,PAY000290,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000290 prevented from double-counting.
+payments,PAY003335,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0003335 prevented from double-counting.
+payments,PAY002495,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002495 prevented from double-counting.
+payments,PAY000104,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000104 prevented from double-counting.
+payments,PAY000628,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000628 prevented from double-counting.
+payments,PAY001185,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001185 prevented from double-counting.
+payments,PAY001904,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001904 prevented from double-counting.
+payments,PAY000678,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_FAIL_0000678 prevented from double-counting.
+payments,PAY001699,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001699 prevented from double-counting.
+payments,PAY000695,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000695 prevented from double-counting.
+payments,PAY001354,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001354 prevented from double-counting.
+payments,PAY001599,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001599 prevented from double-counting.
+payments,PAY001772,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001772 prevented from double-counting.
+payments,PAY001312,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001312 prevented from double-counting.
+payments,PAY001308,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001308 prevented from double-counting.
+payments,PAY002739,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002739 prevented from double-counting.
+payments,PAY002266,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002266 prevented from double-counting.
+payments,PAY000732,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000732 prevented from double-counting.
+payments,PAY001048,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001048 prevented from double-counting.
+payments,PAY002187,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002187 prevented from double-counting.
+payments,PAY000148,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000148 prevented from double-counting.
+payments,PAY003225,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0003225 prevented from double-counting.
+payments,PAY001259,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001259 prevented from double-counting.
+payments,PAY003262,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0003262 prevented from double-counting.
+payments,PAY002667,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002667 prevented from double-counting.
+payments,PAY002297,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002297 prevented from double-counting.
+payments,PAY000381,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000381 prevented from double-counting.
+payments,PAY002623,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_FAIL_0002623 prevented from double-counting.
+payments,PAY001455,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001455 prevented from double-counting.
+payments,PAY002783,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002783 prevented from double-counting.
+payments,PAY000491,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000491 prevented from double-counting.
+payments,PAY001926,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001926 prevented from double-counting.
+payments,PAY000465,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000465 prevented from double-counting.
+payments,PAY001491,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001491 prevented from double-counting.
+payments,PAY002219,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002219 prevented from double-counting.
+payments,PAY002821,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002821 prevented from double-counting.
+payments,PAY002933,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002933 prevented from double-counting.
+payments,PAY000326,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000326 prevented from double-counting.
+payments,PAY000104,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000104 prevented from double-counting.
+payments,PAY003029,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0003029 prevented from double-counting.
+payments,PAY000492,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000492 prevented from double-counting.
+payments,PAY000727,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000727 prevented from double-counting.
+payments,PAY000106,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000106 prevented from double-counting.
+payments,PAY001268,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001268 prevented from double-counting.
+payments,PAY003036,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0003036 prevented from double-counting.
+payments,PAY000127,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000127 prevented from double-counting.
+payments,PAY003353,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0003353 prevented from double-counting.
+payments,PAY000762,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000762 prevented from double-counting.
+payments,PAY002944,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002944 prevented from double-counting.
+payments,PAY002507,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002507 prevented from double-counting.
+payments,PAY001895,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001895 prevented from double-counting.
+payments,PAY000466,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000466 prevented from double-counting.
+payments,PAY003173,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0003173 prevented from double-counting.
+payments,PAY000296,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000296 prevented from double-counting.
+payments,PAY001606,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001606 prevented from double-counting.
+payments,PAY001693,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001693 prevented from double-counting.
+payments,PAY001382,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001382 prevented from double-counting.
+payments,PAY001977,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001977 prevented from double-counting.
+payments,PAY000224,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000224 prevented from double-counting.
+payments,PAY002446,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002446 prevented from double-counting.
+payments,PAY002479,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002479 prevented from double-counting.
+payments,PAY001397,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001397 prevented from double-counting.
+payments,PAY000514,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000514 prevented from double-counting.
+payments,PAY002059,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002059 prevented from double-counting.
+payments,PAY001998,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001998 prevented from double-counting.
+payments,PAY000983,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000983 prevented from double-counting.
+payments,PAY000135,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000135 prevented from double-counting.
+payments,PAY003008,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0003008 prevented from double-counting.
+payments,PAY002328,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002328 prevented from double-counting.
+payments,PAY003335,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0003335 prevented from double-counting.
+payments,PAY001978,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0001978 prevented from double-counting.
+payments,PAY002141,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002141 prevented from double-counting.
+payments,PAY002342,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002342 prevented from double-counting.
+payments,PAY001269,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_FAIL_0001269 prevented from double-counting.
+payments,PAY002138,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002138 prevented from double-counting.
+payments,PAY001733,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_FAIL_0001733 prevented from double-counting.
+payments,PAY002235,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002235 prevented from double-counting.
+payments,PAY000275,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0000275 prevented from double-counting.
+payments,PAY000830,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_FAIL_0000830 prevented from double-counting.
+payments,PAY002847,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0002847 prevented from double-counting.
+payments,PAY003303,PAYMENT_GW,DUPLICATE_TRANSACTION_KEY,CRITICAL,Duplicate transaction_reference=TXN_0003303 prevented from double-counting.
+payments,PAY_ORPH_0001,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_001.
+payments,PAY_ORPH_0002,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_002.
+payments,PAY_ORPH_0003,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_003.
+payments,PAY_ORPH_0004,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_004.
+payments,PAY_ORPH_0005,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_005.
+payments,PAY_ORPH_0006,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_006.
+payments,PAY_ORPH_0007,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_007.
+payments,PAY_ORPH_0008,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_008.
+payments,PAY_ORPH_0009,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_009.
+payments,PAY_ORPH_0010,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_010.
+payments,PAY_ORPH_0011,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_011.
+payments,PAY_ORPH_0012,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_012.
+payments,PAY_ORPH_0013,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_013.
+payments,PAY_ORPH_0014,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_014.
+payments,PAY_ORPH_0015,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_015.
+payments,PAY_ORPH_0016,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_016.
+payments,PAY_ORPH_0017,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_017.
+payments,PAY_ORPH_0018,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_018.
+payments,PAY_ORPH_0019,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_019.
+payments,PAY_ORPH_0020,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_020.
+payments,PAY_ORPH_0021,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_021.
+payments,PAY_ORPH_0022,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_022.
+payments,PAY_ORPH_0023,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_023.
+payments,PAY_ORPH_0024,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_024.
+payments,PAY_ORPH_0025,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_025.
+payments,PAY_ORPH_0026,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_026.
+payments,PAY_ORPH_0027,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_027.
+payments,PAY_ORPH_0028,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_028.
+payments,PAY_ORPH_0029,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_029.
+payments,PAY_ORPH_0030,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_030.
+payments,PAY_ORPH_0031,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_031.
+payments,PAY_ORPH_0032,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_032.
+payments,PAY_ORPH_0033,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_033.
+payments,PAY_ORPH_0034,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_034.
+payments,PAY_ORPH_0035,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_035.
+payments,PAY_ORPH_0036,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_036.
+payments,PAY_ORPH_0037,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_037.
+payments,PAY_ORPH_0038,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_038.
+payments,PAY_ORPH_0039,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_039.
+payments,PAY_ORPH_0040,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_040.
+payments,PAY_ORPH_0041,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_041.
+payments,PAY_ORPH_0042,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_042.
+payments,PAY_ORPH_0043,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_043.
+payments,PAY_ORPH_0044,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_044.
+payments,PAY_ORPH_0045,PAYMENT_GW,ORPHAN_PAYMENT_BILL_FK,CRITICAL,Unknown bill_id=BILL_GHOST_045.
+payments,PAY_NEG_0001,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-358.06.
+payments,PAY_NEG_0002,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-318.26.
+payments,PAY_NEG_0003,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-540.45.
+payments,PAY_NEG_0004,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-729.51.
+payments,PAY_NEG_0005,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-264.87.
+payments,PAY_NEG_0006,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-734.66.
+payments,PAY_NEG_0007,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-165.42.
+payments,PAY_NEG_0008,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-540.78.
+payments,PAY_NEG_0009,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-327.01.
+payments,PAY_NEG_0010,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-473.93.
+payments,PAY_NEG_0011,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-224.58.
+payments,PAY_NEG_0012,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-437.87.
+payments,PAY_NEG_0013,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-173.0.
+payments,PAY_NEG_0014,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-134.61.
+payments,PAY_NEG_0015,PAYMENT_GW,NEGATIVE_PAYMENT_AMOUNT,CRITICAL,Invalid payment amount=-687.63.

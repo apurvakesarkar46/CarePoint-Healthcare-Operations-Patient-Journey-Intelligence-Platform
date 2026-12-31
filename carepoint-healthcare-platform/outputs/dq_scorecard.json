@@ -1,0 +1,269 @@
+{
+  "batch_id": "BATCH_2026_12_01_FULL",
+  "overall_gate_status": "PASSED",
+  "rule_catalog": {
+    "patient_master": {
+      "CRITICAL": [
+        "NULL_PRIMARY_KEY",
+        "IDENTITY_COLLISION_REVIEW"
+      ],
+      "WARNING": [
+        "EXACT_DUPLICATE_DEDUPED",
+        "UNRESOLVED_NAME_ONLY_MATCH",
+        "MISSING_OPTIONAL_ATTRIBUTE"
+      ]
+    },
+    "appointments": {
+      "CRITICAL": [
+        "NULL_PRIMARY_KEY",
+        "INVALID_PATIENT_FK",
+        "INVALID_DEPARTMENT_FK",
+        "INVALID_DOCTOR_FK"
+      ],
+      "WARNING": [
+        "DUPLICATE_BUSINESS_KEY",
+        "INACTIVE_DEPARTMENT_REF",
+        "INVALID_STATUS_CODE"
+      ]
+    },
+    "visits": {
+      "CRITICAL": [
+        "NULL_PRIMARY_KEY",
+        "INVALID_PATIENT_FK",
+        "INVALID_DEPARTMENT_FK",
+        "INVALID_CHRONOLOGY_CONSULTATION"
+      ],
+      "WARNING": [
+        "DUPLICATE_BUSINESS_KEY",
+        "UNMATCHED_APPOINTMENT_FK"
+      ]
+    },
+    "lab_orders": {
+      "CRITICAL": [
+        "INVALID_VISIT_FK",
+        "INVALID_CHRONOLOGY_LAB"
+      ],
+      "WARNING": [
+        "DUPLICATE_BUSINESS_KEY",
+        "LATE_LAB_RESULT_GT_24H"
+      ]
+    },
+    "prescriptions": {
+      "CRITICAL": [
+        "INVALID_VISIT_FK",
+        "INVALID_PRESCRIBED_QUANTITY"
+      ],
+      "WARNING": [
+        "DUPLICATE_BUSINESS_KEY"
+      ]
+    },
+    "pharmacy_dispensing": {
+      "CRITICAL": [
+        "UNMATCHED_PRESCRIPTION_FK",
+        "MEDICINE_CODE_MISMATCH"
+      ],
+      "WARNING": [
+        "DUPLICATE_BUSINESS_KEY"
+      ]
+    },
+    "admissions_discharge": {
+      "CRITICAL": [
+        "INVALID_VISIT_FK",
+        "INVALID_PATIENT_FK",
+        "INVALID_CHRONOLOGY_ADMISSION"
+      ],
+      "WARNING": [
+        "MISSING_DISCHARGE_PENDING"
+      ]
+    },
+    "bills": {
+      "CRITICAL": [
+        "INVALID_VISIT_FK"
+      ],
+      "WARNING": [
+        "DUPLICATE_OR_SUPERSEDED_BILL",
+        "BILL_TOTAL_MISMATCH"
+      ]
+    },
+    "payments": {
+      "CRITICAL": [
+        "DUPLICATE_TRANSACTION_KEY",
+        "NEGATIVE_PAYMENT_AMOUNT",
+        "ORPHAN_PAYMENT_BILL_FK"
+      ],
+      "WARNING": []
+    }
+  },
+  "scorecard": [
+    {
+      "batch_id": "BATCH_2026_12_01_FULL",
+      "source_table": "department_master",
+      "total_records": 10,
+      "accepted_records": 10,
+      "rejected_records": 0,
+      "duplicate_records": 0,
+      "unresolved_records": 0,
+      "late_arriving": 0,
+      "warning_count": 0,
+      "critical_failures": 0,
+      "rejected_pct_critical": 0.0,
+      "gate_status": "PASSED"
+    },
+    {
+      "batch_id": "BATCH_2026_12_01_FULL",
+      "source_table": "doctor_master",
+      "total_records": 44,
+      "accepted_records": 44,
+      "rejected_records": 0,
+      "duplicate_records": 0,
+      "unresolved_records": 0,
+      "late_arriving": 0,
+      "warning_count": 0,
+      "critical_failures": 0,
+      "rejected_pct_critical": 0.0,
+      "gate_status": "PASSED"
+    },
+    {
+      "batch_id": "BATCH_2026_12_01_FULL",
+      "source_table": "patient_master",
+      "total_records": 5251,
+      "accepted_records": 5020,
+      "rejected_records": 140,
+      "duplicate_records": 120,
+      "unresolved_records": 35,
+      "late_arriving": 0,
+      "warning_count": 140,
+      "critical_failures": 20,
+      "rejected_pct_critical": 0.38,
+      "gate_status": "PASSED"
+    },
+    {
+      "batch_id": "BATCH_2026_12_01_FULL",
+      "source_table": "appointments",
+      "total_records": 8500,
+      "accepted_records": 8250,
+      "rejected_records": 140,
+      "duplicate_records": 110,
+      "unresolved_records": 0,
+      "late_arriving": 0,
+      "warning_count": 153,
+      "critical_failures": 97,
+      "rejected_pct_critical": 1.14,
+      "gate_status": "PASSED"
+    },
+    {
+      "batch_id": "BATCH_2026_12_01_FULL",
+      "source_table": "visits",
+      "total_records": 6503,
+      "accepted_records": 6420,
+      "rejected_records": 58,
+      "duplicate_records": 25,
+      "unresolved_records": 0,
+      "late_arriving": 0,
+      "warning_count": 55,
+      "critical_failures": 28,
+      "rejected_pct_critical": 0.43,
+      "gate_status": "PASSED"
+    },
+    {
+      "batch_id": "BATCH_2026_12_01_FULL",
+      "source_table": "lab_orders",
+      "total_records": 4165,
+      "accepted_records": 4050,
+      "rejected_records": 85,
+      "duplicate_records": 30,
+      "unresolved_records": 0,
+      "late_arriving": 489,
+      "warning_count": 30,
+      "critical_failures": 85,
+      "rejected_pct_critical": 2.04,
+      "gate_status": "PASSED"
+    },
+    {
+      "batch_id": "BATCH_2026_12_01_FULL",
+      "source_table": "prescriptions",
+      "total_records": 4800,
+      "accepted_records": 4700,
+      "rejected_records": 55,
+      "duplicate_records": 45,
+      "unresolved_records": 0,
+      "late_arriving": 0,
+      "warning_count": 45,
+      "critical_failures": 55,
+      "rejected_pct_critical": 1.15,
+      "gate_status": "PASSED"
+    },
+    {
+      "batch_id": "BATCH_2026_12_01_FULL",
+      "source_table": "pharmacy_dispensing",
+      "total_records": 4497,
+      "accepted_records": 4407,
+      "rejected_records": 70,
+      "duplicate_records": 20,
+      "unresolved_records": 0,
+      "late_arriving": 0,
+      "warning_count": 20,
+      "critical_failures": 70,
+      "rejected_pct_critical": 1.56,
+      "gate_status": "PASSED"
+    },
+    {
+      "batch_id": "BATCH_2026_12_01_FULL",
+      "source_table": "admissions_discharge",
+      "total_records": 1395,
+      "accepted_records": 1340,
+      "rejected_records": 55,
+      "duplicate_records": 0,
+      "unresolved_records": 0,
+      "late_arriving": 0,
+      "warning_count": 0,
+      "critical_failures": 55,
+      "rejected_pct_critical": 3.94,
+      "gate_status": "PASSED"
+    },
+    {
+      "batch_id": "BATCH_2026_12_01_FULL",
+      "source_table": "bills",
+      "total_records": 5600,
+      "accepted_records": 5500,
+      "rejected_records": 0,
+      "duplicate_records": 100,
+      "unresolved_records": 0,
+      "late_arriving": 0,
+      "warning_count": 242,
+      "critical_failures": 0,
+      "rejected_pct_critical": 0.0,
+      "gate_status": "PASSED"
+    },
+    {
+      "batch_id": "BATCH_2026_12_01_FULL",
+      "source_table": "payments",
+      "total_records": 5835,
+      "accepted_records": 5685,
+      "rejected_records": 60,
+      "duplicate_records": 90,
+      "unresolved_records": 0,
+      "late_arriving": 0,
+      "warning_count": 0,
+      "critical_failures": 150,
+      "rejected_pct_critical": 2.57,
+      "gate_status": "PASSED"
+    }
+  ],
+  "blocked_gate_simulation": {
+    "corrupted_batch_attempt": {
+      "allowed_to_publish": false,
+      "gate_status": "BLOCKED",
+      "blocking_reasons": [
+        "NULL primary key detected in `payment_id`",
+        "Duplicate primary key detected in `payment_id`",
+        "Non-positive financial value detected in `amount`"
+      ]
+    },
+    "corrected_rerun": {
+      "allowed_to_publish": true,
+      "gate_status": "PASSED",
+      "blocking_reasons": []
+    }
+  }
+}

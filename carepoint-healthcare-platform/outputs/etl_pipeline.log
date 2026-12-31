@@ -1,0 +1,208 @@
+2026-12-31 05:07:19 | INFO    | carepoint.main | === CarePoint End-to-End Pipeline START ===
+2026-12-31 05:07:19 | INFO    | carepoint.main | [Mission A] Running Source Profiling & Data Discovery...
+2026-12-31 05:07:20 | INFO    | carepoint.main | Profiled 11 datasets (46600 raw rows).
+2026-12-31 05:07:20 | INFO    | carepoint.main | [Mission C] Warehouse initialized on engine=sqlite.
+2026-12-31 05:07:20 | INFO    | carepoint.main | [Mission B/D] Executing FULL ETL batch load (Run 1)...
+2026-12-31 05:07:20 | INFO    | carepoint.main | EXTRACT | department_master | file=department_master.csv | rows=10
+2026-12-31 05:07:20 | INFO    | carepoint.main | EXTRACT | doctor_master | file=doctor_master.csv | rows=44
+2026-12-31 05:07:20 | INFO    | carepoint.main | EXTRACT | patient_master | file=patient_master.csv | rows=5251
+2026-12-31 05:07:20 | INFO    | carepoint.main | EXTRACT | appointments | file=appointments.csv | rows=8500
+2026-12-31 05:07:20 | INFO    | carepoint.main | EXTRACT | visits | file=visits.csv | rows=6503
+2026-12-31 05:07:20 | INFO    | carepoint.main | EXTRACT | lab_orders | file=lab_orders.csv | rows=4165
+2026-12-31 05:07:20 | INFO    | carepoint.main | EXTRACT | prescriptions | file=prescriptions.csv | rows=4800
+2026-12-31 05:07:20 | INFO    | carepoint.main | EXTRACT | pharmacy_dispensing | file=pharmacy_dispensing.csv | rows=4497
+2026-12-31 05:07:20 | INFO    | carepoint.main | EXTRACT | admissions_discharge | file=admissions_discharge.csv | rows=1395
+2026-12-31 05:07:20 | INFO    | carepoint.main | EXTRACT | bills | file=bills.csv | rows=5600
+2026-12-31 05:07:20 | INFO    | carepoint.main | EXTRACT | payments | file=payments.csv | rows=5835
+2026-12-31 05:07:45 | INFO    | carepoint.main | === CarePoint End-to-End Pipeline START ===
+2026-12-31 05:07:45 | INFO    | carepoint.main | [Mission A] Running Source Profiling & Data Discovery...
+2026-12-31 05:07:45 | INFO    | carepoint.main | Profiled 11 datasets (46600 raw rows).
+2026-12-31 05:07:46 | INFO    | carepoint.main | [Mission C] Warehouse initialized on engine=sqlite.
+2026-12-31 05:07:46 | INFO    | carepoint.main | [Mission B/D] Executing FULL ETL batch load (Run 1)...
+2026-12-31 05:07:46 | INFO    | carepoint.main | EXTRACT | department_master | file=department_master.csv | rows=10
+2026-12-31 05:07:46 | INFO    | carepoint.main | EXTRACT | doctor_master | file=doctor_master.csv | rows=44
+2026-12-31 05:07:46 | INFO    | carepoint.main | EXTRACT | patient_master | file=patient_master.csv | rows=5251
+2026-12-31 05:07:46 | INFO    | carepoint.main | EXTRACT | appointments | file=appointments.csv | rows=8500
+2026-12-31 05:07:46 | INFO    | carepoint.main | EXTRACT | visits | file=visits.csv | rows=6503
+2026-12-31 05:07:46 | INFO    | carepoint.main | EXTRACT | lab_orders | file=lab_orders.csv | rows=4165
+2026-12-31 05:07:46 | INFO    | carepoint.main | EXTRACT | prescriptions | file=prescriptions.csv | rows=4800
+2026-12-31 05:07:46 | INFO    | carepoint.main | EXTRACT | pharmacy_dispensing | file=pharmacy_dispensing.csv | rows=4497
+2026-12-31 05:07:46 | INFO    | carepoint.main | EXTRACT | admissions_discharge | file=admissions_discharge.csv | rows=1395
+2026-12-31 05:07:46 | INFO    | carepoint.main | EXTRACT | bills | file=bills.csv | rows=5600
+2026-12-31 05:07:46 | INFO    | carepoint.main | EXTRACT | payments | file=payments.csv | rows=5835
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | department | clean_rows=10
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | doctor | clean_rows=44
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | patient | clean_rows=5020
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | patient_xref | clean_rows=5111
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | appointment | clean_rows=8250
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | visit | clean_rows=6420
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | lab_order | clean_rows=4050
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | prescription | clean_rows=4700
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | pharmacy_dispensing | clean_rows=4407
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | admission | clean_rows=1340
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | bill | clean_rows=5500
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | payment | clean_rows=5685
+2026-12-31 05:07:50 | INFO    | carepoint.main | TRANSFORM | quarantine | exception_rows=1245
+2026-12-31 05:07:50 | INFO    | carepoint.main | LOAD | department | batch=BATCH_2026_12_01_FULL | ins=10 upd=0 unchanged=0
+2026-12-31 05:07:51 | INFO    | carepoint.main | LOAD | doctor | batch=BATCH_2026_12_01_FULL | ins=44 upd=0 unchanged=0
+2026-12-31 05:07:51 | INFO    | carepoint.main | LOAD | patient | batch=BATCH_2026_12_01_FULL | ins=5020 upd=0 unchanged=0
+2026-12-31 05:07:51 | INFO    | carepoint.main | LOAD | patient_xref | batch=BATCH_2026_12_01_FULL | ins=5111 upd=0 unchanged=0
+2026-12-31 05:07:52 | INFO    | carepoint.main | LOAD | appointment | batch=BATCH_2026_12_01_FULL | ins=8250 upd=0 unchanged=0
+2026-12-31 05:07:52 | INFO    | carepoint.main | LOAD | visit | batch=BATCH_2026_12_01_FULL | ins=6420 upd=0 unchanged=0
+2026-12-31 05:07:53 | INFO    | carepoint.main | LOAD | lab_order | batch=BATCH_2026_12_01_FULL | ins=4050 upd=0 unchanged=0
+2026-12-31 05:07:53 | INFO    | carepoint.main | LOAD | prescription | batch=BATCH_2026_12_01_FULL | ins=4700 upd=0 unchanged=0
+2026-12-31 05:07:54 | INFO    | carepoint.main | LOAD | pharmacy_dispensing | batch=BATCH_2026_12_01_FULL | ins=4407 upd=0 unchanged=0
+2026-12-31 05:07:54 | INFO    | carepoint.main | LOAD | admission | batch=BATCH_2026_12_01_FULL | ins=1340 upd=0 unchanged=0
+2026-12-31 05:07:55 | INFO    | carepoint.main | LOAD | bill | batch=BATCH_2026_12_01_FULL | ins=5500 upd=0 unchanged=0
+2026-12-31 05:07:55 | INFO    | carepoint.main | LOAD | payment | batch=BATCH_2026_12_01_FULL | ins=5685 upd=0 unchanged=0
+2026-12-31 05:07:55 | INFO    | carepoint.main | [Mission D] Executing IDEMPOTENT RERUN (Run 2 — same batch)...
+2026-12-31 05:07:55 | INFO    | carepoint.main | EXTRACT | department_master | file=department_master.csv | rows=10
+2026-12-31 05:07:55 | INFO    | carepoint.main | EXTRACT | doctor_master | file=doctor_master.csv | rows=44
+2026-12-31 05:07:55 | INFO    | carepoint.main | EXTRACT | patient_master | file=patient_master.csv | rows=5251
+2026-12-31 05:07:55 | INFO    | carepoint.main | EXTRACT | appointments | file=appointments.csv | rows=8500
+2026-12-31 05:07:55 | INFO    | carepoint.main | EXTRACT | visits | file=visits.csv | rows=6503
+2026-12-31 05:07:55 | INFO    | carepoint.main | EXTRACT | lab_orders | file=lab_orders.csv | rows=4165
+2026-12-31 05:07:55 | INFO    | carepoint.main | EXTRACT | prescriptions | file=prescriptions.csv | rows=4800
+2026-12-31 05:07:55 | INFO    | carepoint.main | EXTRACT | pharmacy_dispensing | file=pharmacy_dispensing.csv | rows=4497
+2026-12-31 05:07:55 | INFO    | carepoint.main | EXTRACT | admissions_discharge | file=admissions_discharge.csv | rows=1395
+2026-12-31 05:07:55 | INFO    | carepoint.main | EXTRACT | bills | file=bills.csv | rows=5600
+2026-12-31 05:07:55 | INFO    | carepoint.main | EXTRACT | payments | file=payments.csv | rows=5835
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | department | clean_rows=10
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | doctor | clean_rows=44
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | patient | clean_rows=5020
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | patient_xref | clean_rows=5111
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | appointment | clean_rows=8250
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | visit | clean_rows=6420
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | lab_order | clean_rows=4050
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | prescription | clean_rows=4700
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | pharmacy_dispensing | clean_rows=4407
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | admission | clean_rows=1340
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | bill | clean_rows=5500
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | payment | clean_rows=5685
+2026-12-31 05:08:01 | INFO    | carepoint.main | TRANSFORM | quarantine | exception_rows=1245
+2026-12-31 05:08:01 | INFO    | carepoint.main | LOAD | department | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=10
+2026-12-31 05:08:01 | INFO    | carepoint.main | LOAD | doctor | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=44
+2026-12-31 05:08:01 | INFO    | carepoint.main | LOAD | patient | batch=BATCH_2026_12_01_FULL | ins=0 upd=220 unchanged=4800
+2026-12-31 05:08:01 | INFO    | carepoint.main | LOAD | patient_xref | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=5111
+2026-12-31 05:08:02 | INFO    | carepoint.main | LOAD | appointment | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=8250
+2026-12-31 05:08:02 | INFO    | carepoint.main | LOAD | visit | batch=BATCH_2026_12_01_FULL | ins=0 upd=2663 unchanged=3757
+2026-12-31 05:08:02 | INFO    | carepoint.main | LOAD | lab_order | batch=BATCH_2026_12_01_FULL | ins=0 upd=404 unchanged=3646
+2026-12-31 05:08:02 | INFO    | carepoint.main | LOAD | prescription | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=4700
+2026-12-31 05:08:02 | INFO    | carepoint.main | LOAD | pharmacy_dispensing | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=4407
+2026-12-31 05:08:02 | INFO    | carepoint.main | LOAD | admission | batch=BATCH_2026_12_01_FULL | ins=0 upd=185 unchanged=1155
+2026-12-31 05:08:02 | INFO    | carepoint.main | LOAD | bill | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=5500
+2026-12-31 05:08:03 | INFO    | carepoint.main | LOAD | payment | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=5685
+2026-12-31 05:08:03 | INFO    | carepoint.main | Idempotency verified: True
+2026-12-31 05:08:03 | INFO    | carepoint.main | [Mission F] Evaluating Data Quality Scorecard & Publication Gate...
+2026-12-31 05:08:03 | INFO    | carepoint.main | DQ Gate Status: PASSED
+2026-12-31 05:08:03 | INFO    | carepoint.main | [Incidents] Running ALL 7 Real-World Incident Cards (#13-#19)...
+2026-12-31 05:08:03 | INFO    | carepoint.main | Incident Cards Passed: False (7/7)
+2026-12-31 05:08:03 | INFO    | carepoint.main | [Extensions] Running CDC Stream Simulation (B)...
+2026-12-31 05:08:03 | INFO    | carepoint.main | [Extensions] Running Controlled Date-Range Recovery (G)...
+2026-12-31 05:08:03 | INFO    | carepoint.main | [Extensions] Running Query Index Performance Benchmark (D)...
+2026-12-31 05:08:04 | INFO    | carepoint.main | Benchmark completed for 3 queries.
+2026-12-31 05:08:04 | INFO    | carepoint.main | [Extensions] Running PySpark vs Pandas Comparison (E)...
+2026-12-31 05:08:04 | INFO    | carepoint.main | [Mission E] Generating Patient Journey & Reconciliation outputs...
+2026-12-31 05:08:04 | INFO    | carepoint.main | Reconciliation billed=14879570.53 collected=12217922.62
+2026-12-31 05:08:04 | INFO    | carepoint.main | [Mission G] Executing 14 SQL BI Queries...
+2026-12-31 05:08:04 | INFO    | carepoint.main | Executed 14 SQL BI queries.
+2026-12-31 05:08:04 | INFO    | carepoint.main | [Extensions] Generating End-to-End KPI Data Lineage (C)...
+2026-12-31 05:08:04 | INFO    | carepoint.main | [Mission H] Generating Executive HTML Management Dashboard...
+2026-12-31 05:08:05 | INFO    | carepoint.main | Dashboard written to: /home/antigravity/carepoint-healthcare-platform/outputs/executive_dashboard.html
+2026-12-31 05:08:05 | INFO    | carepoint.main | === CarePoint End-to-End Pipeline COMPLETE ===
+2026-12-31 05:09:16 | INFO    | carepoint.main | === CarePoint End-to-End Pipeline START ===
+2026-12-31 05:09:16 | INFO    | carepoint.main | [Mission A] Running Source Profiling & Data Discovery...
+2026-12-31 05:09:16 | INFO    | carepoint.main | Profiled 11 datasets (46600 raw rows).
+2026-12-31 05:09:17 | INFO    | carepoint.main | [Mission C] Warehouse initialized on engine=sqlite.
+2026-12-31 05:09:17 | INFO    | carepoint.main | [Mission B/D] Executing FULL ETL batch load (Run 1)...
+2026-12-31 05:09:17 | INFO    | carepoint.main | EXTRACT | department_master | file=department_master.csv | rows=10
+2026-12-31 05:09:17 | INFO    | carepoint.main | EXTRACT | doctor_master | file=doctor_master.csv | rows=44
+2026-12-31 05:09:17 | INFO    | carepoint.main | EXTRACT | patient_master | file=patient_master.csv | rows=5251
+2026-12-31 05:09:17 | INFO    | carepoint.main | EXTRACT | appointments | file=appointments.csv | rows=8500
+2026-12-31 05:09:17 | INFO    | carepoint.main | EXTRACT | visits | file=visits.csv | rows=6503
+2026-12-31 05:09:17 | INFO    | carepoint.main | EXTRACT | lab_orders | file=lab_orders.csv | rows=4165
+2026-12-31 05:09:17 | INFO    | carepoint.main | EXTRACT | prescriptions | file=prescriptions.csv | rows=4800
+2026-12-31 05:09:17 | INFO    | carepoint.main | EXTRACT | pharmacy_dispensing | file=pharmacy_dispensing.csv | rows=4497
+2026-12-31 05:09:17 | INFO    | carepoint.main | EXTRACT | admissions_discharge | file=admissions_discharge.csv | rows=1395
+2026-12-31 05:09:17 | INFO    | carepoint.main | EXTRACT | bills | file=bills.csv | rows=5600
+2026-12-31 05:09:17 | INFO    | carepoint.main | EXTRACT | payments | file=payments.csv | rows=5835
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | department | clean_rows=10
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | doctor | clean_rows=44
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | patient | clean_rows=5020
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | patient_xref | clean_rows=5111
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | appointment | clean_rows=8250
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | visit | clean_rows=6420
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | lab_order | clean_rows=4050
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | prescription | clean_rows=4700
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | pharmacy_dispensing | clean_rows=4407
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | admission | clean_rows=1340
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | bill | clean_rows=5500
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | payment | clean_rows=5685
+2026-12-31 05:09:22 | INFO    | carepoint.main | TRANSFORM | quarantine | exception_rows=1245
+2026-12-31 05:09:22 | INFO    | carepoint.main | LOAD | department | batch=BATCH_2026_12_01_FULL | ins=10 upd=0 unchanged=0
+2026-12-31 05:09:22 | INFO    | carepoint.main | LOAD | doctor | batch=BATCH_2026_12_01_FULL | ins=44 upd=0 unchanged=0
+2026-12-31 05:09:22 | INFO    | carepoint.main | LOAD | patient | batch=BATCH_2026_12_01_FULL | ins=5020 upd=0 unchanged=0
+2026-12-31 05:09:22 | INFO    | carepoint.main | LOAD | patient_xref | batch=BATCH_2026_12_01_FULL | ins=5111 upd=0 unchanged=0
+2026-12-31 05:09:22 | INFO    | carepoint.main | LOAD | appointment | batch=BATCH_2026_12_01_FULL | ins=8250 upd=0 unchanged=0
+2026-12-31 05:09:22 | INFO    | carepoint.main | LOAD | visit | batch=BATCH_2026_12_01_FULL | ins=6420 upd=0 unchanged=0
+2026-12-31 05:09:23 | INFO    | carepoint.main | LOAD | lab_order | batch=BATCH_2026_12_01_FULL | ins=4050 upd=0 unchanged=0
+2026-12-31 05:09:23 | INFO    | carepoint.main | LOAD | prescription | batch=BATCH_2026_12_01_FULL | ins=4700 upd=0 unchanged=0
+2026-12-31 05:09:23 | INFO    | carepoint.main | LOAD | pharmacy_dispensing | batch=BATCH_2026_12_01_FULL | ins=4407 upd=0 unchanged=0
+2026-12-31 05:09:23 | INFO    | carepoint.main | LOAD | admission | batch=BATCH_2026_12_01_FULL | ins=1340 upd=0 unchanged=0
+2026-12-31 05:09:23 | INFO    | carepoint.main | LOAD | bill | batch=BATCH_2026_12_01_FULL | ins=5500 upd=0 unchanged=0
+2026-12-31 05:09:23 | INFO    | carepoint.main | LOAD | payment | batch=BATCH_2026_12_01_FULL | ins=5685 upd=0 unchanged=0
+2026-12-31 05:09:23 | INFO    | carepoint.main | [Mission D] Executing IDEMPOTENT RERUN (Run 2 — same batch)...
+2026-12-31 05:09:23 | INFO    | carepoint.main | EXTRACT | department_master | file=department_master.csv | rows=10
+2026-12-31 05:09:23 | INFO    | carepoint.main | EXTRACT | doctor_master | file=doctor_master.csv | rows=44
+2026-12-31 05:09:23 | INFO    | carepoint.main | EXTRACT | patient_master | file=patient_master.csv | rows=5251
+2026-12-31 05:09:23 | INFO    | carepoint.main | EXTRACT | appointments | file=appointments.csv | rows=8500
+2026-12-31 05:09:23 | INFO    | carepoint.main | EXTRACT | visits | file=visits.csv | rows=6503
+2026-12-31 05:09:23 | INFO    | carepoint.main | EXTRACT | lab_orders | file=lab_orders.csv | rows=4165
+2026-12-31 05:09:23 | INFO    | carepoint.main | EXTRACT | prescriptions | file=prescriptions.csv | rows=4800
+2026-12-31 05:09:23 | INFO    | carepoint.main | EXTRACT | pharmacy_dispensing | file=pharmacy_dispensing.csv | rows=4497
+2026-12-31 05:09:23 | INFO    | carepoint.main | EXTRACT | admissions_discharge | file=admissions_discharge.csv | rows=1395
+2026-12-31 05:09:23 | INFO    | carepoint.main | EXTRACT | bills | file=bills.csv | rows=5600
+2026-12-31 05:09:23 | INFO    | carepoint.main | EXTRACT | payments | file=payments.csv | rows=5835
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | department | clean_rows=10
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | doctor | clean_rows=44
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | patient | clean_rows=5020
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | patient_xref | clean_rows=5111
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | appointment | clean_rows=8250
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | visit | clean_rows=6420
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | lab_order | clean_rows=4050
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | prescription | clean_rows=4700
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | pharmacy_dispensing | clean_rows=4407
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | admission | clean_rows=1340
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | bill | clean_rows=5500
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | payment | clean_rows=5685
+2026-12-31 05:09:28 | INFO    | carepoint.main | TRANSFORM | quarantine | exception_rows=1245
+2026-12-31 05:09:28 | INFO    | carepoint.main | LOAD | department | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=10
+2026-12-31 05:09:28 | INFO    | carepoint.main | LOAD | doctor | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=44
+2026-12-31 05:09:29 | INFO    | carepoint.main | LOAD | patient | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=5020
+2026-12-31 05:09:29 | INFO    | carepoint.main | LOAD | patient_xref | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=5111
+2026-12-31 05:09:29 | INFO    | carepoint.main | LOAD | appointment | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=8250
+2026-12-31 05:09:29 | INFO    | carepoint.main | LOAD | visit | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=6420
+2026-12-31 05:09:29 | INFO    | carepoint.main | LOAD | lab_order | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=4050
+2026-12-31 05:09:30 | INFO    | carepoint.main | LOAD | prescription | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=4700
+2026-12-31 05:09:30 | INFO    | carepoint.main | LOAD | pharmacy_dispensing | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=4407
+2026-12-31 05:09:30 | INFO    | carepoint.main | LOAD | admission | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=1340
+2026-12-31 05:09:30 | INFO    | carepoint.main | LOAD | bill | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=5500
+2026-12-31 05:09:30 | INFO    | carepoint.main | LOAD | payment | batch=BATCH_2026_12_01_FULL | ins=0 upd=0 unchanged=5685
+2026-12-31 05:09:30 | INFO    | carepoint.main | Idempotency verified: True
+2026-12-31 05:09:30 | INFO    | carepoint.main | [Mission F] Evaluating Data Quality Scorecard & Publication Gate...
+2026-12-31 05:09:30 | INFO    | carepoint.main | DQ Gate Status: PASSED
+2026-12-31 05:09:30 | INFO    | carepoint.main | [Incidents] Running ALL 7 Real-World Incident Cards (#13-#19)...
+2026-12-31 05:09:30 | INFO    | carepoint.main | Incident Cards Passed: True (7/7)
+2026-12-31 05:09:30 | INFO    | carepoint.main | [Extensions] Running CDC Stream Simulation (B)...
+2026-12-31 05:09:30 | INFO    | carepoint.main | [Extensions] Running Controlled Date-Range Recovery (G)...
+2026-12-31 05:09:31 | INFO    | carepoint.main | [Extensions] Running Query Index Performance Benchmark (D)...
+2026-12-31 05:09:31 | INFO    | carepoint.main | Benchmark completed for 3 queries.
+2026-12-31 05:09:31 | INFO    | carepoint.main | [Extensions] Running PySpark vs Pandas Comparison (E)...
+2026-12-31 05:09:31 | INFO    | carepoint.main | [Mission E] Generating Patient Journey & Reconciliation outputs...
+2026-12-31 05:09:31 | INFO    | carepoint.main | Reconciliation billed=14879570.53 collected=12217922.62
+2026-12-31 05:09:31 | INFO    | carepoint.main | [Mission G] Executing 14 SQL BI Queries...
+2026-12-31 05:09:31 | INFO    | carepoint.main | Executed 14 SQL BI queries.
+2026-12-31 05:09:31 | INFO    | carepoint.main | [Extensions] Generating End-to-End KPI Data Lineage (C)...
+2026-12-31 05:09:31 | INFO    | carepoint.main | [Mission H] Generating Executive HTML Management Dashboard...
+2026-12-31 05:09:32 | INFO    | carepoint.main | Dashboard written to: /home/antigravity/carepoint-healthcare-platform/outputs/executive_dashboard.html
+2026-12-31 05:09:32 | INFO    | carepoint.main | === CarePoint End-to-End Pipeline COMPLETE ===

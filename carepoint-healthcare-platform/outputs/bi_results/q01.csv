@@ -1,0 +1,721 @@
+appt_date,department_name,status,appointment_count
+2026-11-30,Cardiology & Vascular Center,CANCELLED,9
+2026-11-30,Cardiology & Vascular Center,COMPLETED,21
+2026-11-30,Cardiology & Vascular Center,NO_SHOW,4
+2026-11-30,Cardiology & Vascular Center,SCHEDULED,15
+2026-11-30,Emergency & Trauma,CANCELLED,9
+2026-11-30,Emergency & Trauma,COMPLETED,25
+2026-11-30,Emergency & Trauma,NO_SHOW,7
+2026-11-30,Emergency & Trauma,SCHEDULED,7
+2026-11-30,General Medicine OPD,CANCELLED,8
+2026-11-30,General Medicine OPD,COMPLETED,19
+2026-11-30,General Medicine OPD,NO_SHOW,5
+2026-11-30,General Medicine OPD,SCHEDULED,4
+2026-11-30,Inpatient Ward Wing,CANCELLED,4
+2026-11-30,Inpatient Ward Wing,COMPLETED,31
+2026-11-30,Inpatient Ward Wing,NO_SHOW,5
+2026-11-30,Inpatient Ward Wing,SCHEDULED,7
+2026-11-30,Orthopedics,CANCELLED,5
+2026-11-30,Orthopedics,COMPLETED,24
+2026-11-30,Orthopedics,NO_SHOW,5
+2026-11-30,Orthopedics,SCHEDULED,11
+2026-11-30,Pediatrics,CANCELLED,5
+2026-11-30,Pediatrics,COMPLETED,21
+2026-11-30,Pediatrics,NO_SHOW,8
+2026-11-30,Pediatrics,SCHEDULED,7
+2026-11-29,Cardiology & Vascular Center,CANCELLED,6
+2026-11-29,Cardiology & Vascular Center,COMPLETED,25
+2026-11-29,Cardiology & Vascular Center,NO_SHOW,9
+2026-11-29,Cardiology & Vascular Center,SCHEDULED,6
+2026-11-29,Emergency & Trauma,CANCELLED,9
+2026-11-29,Emergency & Trauma,COMPLETED,21
+2026-11-29,Emergency & Trauma,NO_SHOW,9
+2026-11-29,Emergency & Trauma,SCHEDULED,11
+2026-11-29,General Medicine OPD,CANCELLED,12
+2026-11-29,General Medicine OPD,COMPLETED,23
+2026-11-29,General Medicine OPD,NO_SHOW,11
+2026-11-29,General Medicine OPD,SCHEDULED,8
+2026-11-29,Inpatient Ward Wing,CANCELLED,7
+2026-11-29,Inpatient Ward Wing,COMPLETED,25
+2026-11-29,Inpatient Ward Wing,NO_SHOW,5
+2026-11-29,Inpatient Ward Wing,SCHEDULED,10
+2026-11-29,Orthopedics,CANCELLED,7
+2026-11-29,Orthopedics,COMPLETED,26
+2026-11-29,Orthopedics,NO_SHOW,9
+2026-11-29,Orthopedics,SCHEDULED,5
+2026-11-29,Pediatrics,CANCELLED,2
+2026-11-29,Pediatrics,COMPLETED,17
+2026-11-29,Pediatrics,NO_SHOW,7
+2026-11-29,Pediatrics,SCHEDULED,7
+2026-11-28,Cardiology & Vascular Center,CANCELLED,6
+2026-11-28,Cardiology & Vascular Center,COMPLETED,19
+2026-11-28,Cardiology & Vascular Center,NO_SHOW,5
+2026-11-28,Cardiology & Vascular Center,SCHEDULED,12
+2026-11-28,Emergency & Trauma,CANCELLED,7
+2026-11-28,Emergency & Trauma,COMPLETED,12
+2026-11-28,Emergency & Trauma,NO_SHOW,8
+2026-11-28,Emergency & Trauma,SCHEDULED,10
+2026-11-28,General Medicine OPD,CANCELLED,7
+2026-11-28,General Medicine OPD,COMPLETED,25
+2026-11-28,General Medicine OPD,NO_SHOW,8
+2026-11-28,General Medicine OPD,SCHEDULED,8
+2026-11-28,Inpatient Ward Wing,CANCELLED,9
+2026-11-28,Inpatient Ward Wing,COMPLETED,27
+2026-11-28,Inpatient Ward Wing,NO_SHOW,6
+2026-11-28,Inpatient Ward Wing,SCHEDULED,8
+2026-11-28,Orthopedics,CANCELLED,9
+2026-11-28,Orthopedics,COMPLETED,19
+2026-11-28,Orthopedics,NO_SHOW,9
+2026-11-28,Orthopedics,SCHEDULED,11
+2026-11-28,Pediatrics,CANCELLED,8
+2026-11-28,Pediatrics,COMPLETED,20
+2026-11-28,Pediatrics,NO_SHOW,5
+2026-11-28,Pediatrics,SCHEDULED,7
+2026-11-27,Cardiology & Vascular Center,CANCELLED,4
+2026-11-27,Cardiology & Vascular Center,COMPLETED,25
+2026-11-27,Cardiology & Vascular Center,NO_SHOW,7
+2026-11-27,Cardiology & Vascular Center,SCHEDULED,5
+2026-11-27,Emergency & Trauma,CANCELLED,12
+2026-11-27,Emergency & Trauma,COMPLETED,19
+2026-11-27,Emergency & Trauma,NO_SHOW,8
+2026-11-27,Emergency & Trauma,SCHEDULED,6
+2026-11-27,General Medicine OPD,CANCELLED,5
+2026-11-27,General Medicine OPD,COMPLETED,20
+2026-11-27,General Medicine OPD,NO_SHOW,9
+2026-11-27,General Medicine OPD,SCHEDULED,12
+2026-11-27,Inpatient Ward Wing,CANCELLED,8
+2026-11-27,Inpatient Ward Wing,COMPLETED,22
+2026-11-27,Inpatient Ward Wing,NO_SHOW,8
+2026-11-27,Inpatient Ward Wing,SCHEDULED,8
+2026-11-27,Orthopedics,CANCELLED,13
+2026-11-27,Orthopedics,COMPLETED,17
+2026-11-27,Orthopedics,NO_SHOW,7
+2026-11-27,Orthopedics,SCHEDULED,8
+2026-11-27,Pediatrics,CANCELLED,7
+2026-11-27,Pediatrics,COMPLETED,17
+2026-11-27,Pediatrics,NO_SHOW,6
+2026-11-27,Pediatrics,SCHEDULED,4
+2026-11-26,Cardiology & Vascular Center,CANCELLED,8
+2026-11-26,Cardiology & Vascular Center,COMPLETED,25
+2026-11-26,Cardiology & Vascular Center,NO_SHOW,9
+2026-11-26,Cardiology & Vascular Center,SCHEDULED,8
+2026-11-26,Emergency & Trauma,CANCELLED,3
+2026-11-26,Emergency & Trauma,COMPLETED,25
+2026-11-26,Emergency & Trauma,NO_SHOW,6
+2026-11-26,Emergency & Trauma,SCHEDULED,6
+2026-11-26,General Medicine OPD,CANCELLED,3
+2026-11-26,General Medicine OPD,COMPLETED,15
+2026-11-26,General Medicine OPD,NO_SHOW,5
+2026-11-26,General Medicine OPD,SCHEDULED,9
+2026-11-26,Inpatient Ward Wing,CANCELLED,5
+2026-11-26,Inpatient Ward Wing,COMPLETED,35
+2026-11-26,Inpatient Ward Wing,NO_SHOW,7
+2026-11-26,Inpatient Ward Wing,SCHEDULED,7
+2026-11-26,Orthopedics,CANCELLED,8
+2026-11-26,Orthopedics,COMPLETED,24
+2026-11-26,Orthopedics,NO_SHOW,10
+2026-11-26,Orthopedics,SCHEDULED,5
+2026-11-26,Pediatrics,CANCELLED,6
+2026-11-26,Pediatrics,COMPLETED,19
+2026-11-26,Pediatrics,NO_SHOW,8
+2026-11-26,Pediatrics,SCHEDULED,8
+2026-11-25,Cardiology & Vascular Center,CANCELLED,3
+2026-11-25,Cardiology & Vascular Center,COMPLETED,33
+2026-11-25,Cardiology & Vascular Center,NO_SHOW,15
+2026-11-25,Cardiology & Vascular Center,SCHEDULED,4
+2026-11-25,Emergency & Trauma,CANCELLED,12
+2026-11-25,Emergency & Trauma,COMPLETED,18
+2026-11-25,Emergency & Trauma,NO_SHOW,4
+2026-11-25,Emergency & Trauma,SCHEDULED,4
+2026-11-25,General Medicine OPD,CANCELLED,12
+2026-11-25,General Medicine OPD,COMPLETED,23
+2026-11-25,General Medicine OPD,NO_SHOW,7
+2026-11-25,General Medicine OPD,SCHEDULED,10
+2026-11-25,Inpatient Ward Wing,CANCELLED,6
+2026-11-25,Inpatient Ward Wing,COMPLETED,24
+2026-11-25,Inpatient Ward Wing,NO_SHOW,8
+2026-11-25,Inpatient Ward Wing,SCHEDULED,7
+2026-11-25,Orthopedics,CANCELLED,12
+2026-11-25,Orthopedics,COMPLETED,27
+2026-11-25,Orthopedics,NO_SHOW,7
+2026-11-25,Orthopedics,SCHEDULED,4
+2026-11-25,Pediatrics,CANCELLED,8
+2026-11-25,Pediatrics,COMPLETED,33
+2026-11-25,Pediatrics,NO_SHOW,8
+2026-11-25,Pediatrics,SCHEDULED,10
+2026-11-24,Cardiology & Vascular Center,CANCELLED,8
+2026-11-24,Cardiology & Vascular Center,COMPLETED,21
+2026-11-24,Cardiology & Vascular Center,NO_SHOW,6
+2026-11-24,Cardiology & Vascular Center,SCHEDULED,6
+2026-11-24,Emergency & Trauma,CANCELLED,2
+2026-11-24,Emergency & Trauma,COMPLETED,23
+2026-11-24,Emergency & Trauma,NO_SHOW,8
+2026-11-24,Emergency & Trauma,SCHEDULED,6
+2026-11-24,General Medicine OPD,CANCELLED,3
+2026-11-24,General Medicine OPD,COMPLETED,28
+2026-11-24,General Medicine OPD,NO_SHOW,6
+2026-11-24,General Medicine OPD,SCHEDULED,9
+2026-11-24,Inpatient Ward Wing,CANCELLED,4
+2026-11-24,Inpatient Ward Wing,COMPLETED,18
+2026-11-24,Inpatient Ward Wing,NO_SHOW,10
+2026-11-24,Inpatient Ward Wing,SCHEDULED,8
+2026-11-24,Orthopedics,CANCELLED,4
+2026-11-24,Orthopedics,COMPLETED,19
+2026-11-24,Orthopedics,NO_SHOW,8
+2026-11-24,Orthopedics,SCHEDULED,7
+2026-11-24,Pediatrics,CANCELLED,8
+2026-11-24,Pediatrics,COMPLETED,30
+2026-11-24,Pediatrics,NO_SHOW,11
+2026-11-24,Pediatrics,SCHEDULED,5
+2026-11-23,Cardiology & Vascular Center,CANCELLED,10
+2026-11-23,Cardiology & Vascular Center,COMPLETED,18
+2026-11-23,Cardiology & Vascular Center,NO_SHOW,9
+2026-11-23,Cardiology & Vascular Center,SCHEDULED,7
+2026-11-23,Emergency & Trauma,CANCELLED,3
+2026-11-23,Emergency & Trauma,COMPLETED,21
+2026-11-23,Emergency & Trauma,NO_SHOW,8
+2026-11-23,Emergency & Trauma,SCHEDULED,9
+2026-11-23,General Medicine OPD,CANCELLED,7
+2026-11-23,General Medicine OPD,COMPLETED,22
+2026-11-23,General Medicine OPD,NO_SHOW,7
+2026-11-23,General Medicine OPD,SCHEDULED,9
+2026-11-23,Inpatient Ward Wing,CANCELLED,7
+2026-11-23,Inpatient Ward Wing,COMPLETED,23
+2026-11-23,Inpatient Ward Wing,NO_SHOW,6
+2026-11-23,Inpatient Ward Wing,SCHEDULED,3
+2026-11-23,Orthopedics,CANCELLED,12
+2026-11-23,Orthopedics,COMPLETED,22
+2026-11-23,Orthopedics,NO_SHOW,11
+2026-11-23,Orthopedics,SCHEDULED,3
+2026-11-23,Pediatrics,CANCELLED,2
+2026-11-23,Pediatrics,COMPLETED,29
+2026-11-23,Pediatrics,NO_SHOW,6
+2026-11-23,Pediatrics,SCHEDULED,6
+2026-11-22,Cardiology & Vascular Center,CANCELLED,8
+2026-11-22,Cardiology & Vascular Center,COMPLETED,20
+2026-11-22,Cardiology & Vascular Center,NO_SHOW,9
+2026-11-22,Cardiology & Vascular Center,SCHEDULED,6
+2026-11-22,Emergency & Trauma,CANCELLED,4
+2026-11-22,Emergency & Trauma,COMPLETED,15
+2026-11-22,Emergency & Trauma,NO_SHOW,10
+2026-11-22,Emergency & Trauma,SCHEDULED,6
+2026-11-22,General Medicine OPD,CANCELLED,8
+2026-11-22,General Medicine OPD,COMPLETED,25
+2026-11-22,General Medicine OPD,NO_SHOW,6
+2026-11-22,General Medicine OPD,SCHEDULED,9
+2026-11-22,Inpatient Ward Wing,CANCELLED,5
+2026-11-22,Inpatient Ward Wing,COMPLETED,20
+2026-11-22,Inpatient Ward Wing,NO_SHOW,9
+2026-11-22,Inpatient Ward Wing,SCHEDULED,7
+2026-11-22,Orthopedics,CANCELLED,8
+2026-11-22,Orthopedics,COMPLETED,28
+2026-11-22,Orthopedics,NO_SHOW,8
+2026-11-22,Orthopedics,SCHEDULED,3
+2026-11-22,Pediatrics,CANCELLED,7
+2026-11-22,Pediatrics,COMPLETED,26
+2026-11-22,Pediatrics,NO_SHOW,10
+2026-11-22,Pediatrics,SCHEDULED,12
+2026-11-21,Cardiology & Vascular Center,CANCELLED,7
+2026-11-21,Cardiology & Vascular Center,COMPLETED,16
+2026-11-21,Cardiology & Vascular Center,NO_SHOW,10
+2026-11-21,Cardiology & Vascular Center,SCHEDULED,4
+2026-11-21,Emergency & Trauma,CANCELLED,8
+2026-11-21,Emergency & Trauma,COMPLETED,23
+2026-11-21,Emergency & Trauma,NO_SHOW,12
+2026-11-21,Emergency & Trauma,SCHEDULED,6
+2026-11-21,General Medicine OPD,CANCELLED,10
+2026-11-21,General Medicine OPD,COMPLETED,19
+2026-11-21,General Medicine OPD,NO_SHOW,15
+2026-11-21,General Medicine OPD,SCHEDULED,10
+2026-11-21,Inpatient Ward Wing,CANCELLED,10
+2026-11-21,Inpatient Ward Wing,COMPLETED,23
+2026-11-21,Inpatient Ward Wing,NO_SHOW,4
+2026-11-21,Inpatient Ward Wing,SCHEDULED,5
+2026-11-21,Orthopedics,CANCELLED,7
+2026-11-21,Orthopedics,COMPLETED,18
+2026-11-21,Orthopedics,NO_SHOW,7
+2026-11-21,Orthopedics,SCHEDULED,8
+2026-11-21,Pediatrics,CANCELLED,6
+2026-11-21,Pediatrics,COMPLETED,22
+2026-11-21,Pediatrics,NO_SHOW,8
+2026-11-21,Pediatrics,SCHEDULED,8
+2026-11-20,Cardiology & Vascular Center,CANCELLED,7
+2026-11-20,Cardiology & Vascular Center,COMPLETED,23
+2026-11-20,Cardiology & Vascular Center,NO_SHOW,10
+2026-11-20,Cardiology & Vascular Center,SCHEDULED,5
+2026-11-20,Emergency & Trauma,CANCELLED,4
+2026-11-20,Emergency & Trauma,COMPLETED,27
+2026-11-20,Emergency & Trauma,NO_SHOW,6
+2026-11-20,Emergency & Trauma,SCHEDULED,6
+2026-11-20,General Medicine OPD,CANCELLED,7
+2026-11-20,General Medicine OPD,COMPLETED,27
+2026-11-20,General Medicine OPD,NO_SHOW,8
+2026-11-20,General Medicine OPD,SCHEDULED,9
+2026-11-20,Inpatient Ward Wing,CANCELLED,9
+2026-11-20,Inpatient Ward Wing,COMPLETED,18
+2026-11-20,Inpatient Ward Wing,NO_SHOW,9
+2026-11-20,Inpatient Ward Wing,SCHEDULED,5
+2026-11-20,Orthopedics,CANCELLED,7
+2026-11-20,Orthopedics,COMPLETED,22
+2026-11-20,Orthopedics,NO_SHOW,8
+2026-11-20,Orthopedics,SCHEDULED,12
+2026-11-20,Pediatrics,CANCELLED,9
+2026-11-20,Pediatrics,COMPLETED,30
+2026-11-20,Pediatrics,NO_SHOW,13
+2026-11-20,Pediatrics,SCHEDULED,12
+2026-11-19,Cardiology & Vascular Center,CANCELLED,6
+2026-11-19,Cardiology & Vascular Center,COMPLETED,24
+2026-11-19,Cardiology & Vascular Center,NO_SHOW,13
+2026-11-19,Cardiology & Vascular Center,SCHEDULED,6
+2026-11-19,Emergency & Trauma,CANCELLED,16
+2026-11-19,Emergency & Trauma,COMPLETED,17
+2026-11-19,Emergency & Trauma,NO_SHOW,6
+2026-11-19,Emergency & Trauma,SCHEDULED,4
+2026-11-19,General Medicine OPD,CANCELLED,8
+2026-11-19,General Medicine OPD,COMPLETED,20
+2026-11-19,General Medicine OPD,NO_SHOW,10
+2026-11-19,General Medicine OPD,SCHEDULED,11
+2026-11-19,Inpatient Ward Wing,CANCELLED,13
+2026-11-19,Inpatient Ward Wing,COMPLETED,24
+2026-11-19,Inpatient Ward Wing,NO_SHOW,5
+2026-11-19,Inpatient Ward Wing,SCHEDULED,7
+2026-11-19,Orthopedics,CANCELLED,6
+2026-11-19,Orthopedics,COMPLETED,23
+2026-11-19,Orthopedics,NO_SHOW,5
+2026-11-19,Orthopedics,SCHEDULED,3
+2026-11-19,Pediatrics,CANCELLED,3
+2026-11-19,Pediatrics,COMPLETED,22
+2026-11-19,Pediatrics,NO_SHOW,4
+2026-11-19,Pediatrics,SCHEDULED,8
+2026-11-18,Cardiology & Vascular Center,CANCELLED,7
+2026-11-18,Cardiology & Vascular Center,COMPLETED,18
+2026-11-18,Cardiology & Vascular Center,NO_SHOW,7
+2026-11-18,Cardiology & Vascular Center,SCHEDULED,10
+2026-11-18,Emergency & Trauma,CANCELLED,6
+2026-11-18,Emergency & Trauma,COMPLETED,16
+2026-11-18,Emergency & Trauma,NO_SHOW,11
+2026-11-18,Emergency & Trauma,SCHEDULED,11
+2026-11-18,General Medicine OPD,CANCELLED,13
+2026-11-18,General Medicine OPD,COMPLETED,18
+2026-11-18,General Medicine OPD,NO_SHOW,7
+2026-11-18,General Medicine OPD,SCHEDULED,7
+2026-11-18,Inpatient Ward Wing,CANCELLED,5
+2026-11-18,Inpatient Ward Wing,COMPLETED,19
+2026-11-18,Inpatient Ward Wing,NO_SHOW,9
+2026-11-18,Inpatient Ward Wing,SCHEDULED,3
+2026-11-18,Orthopedics,CANCELLED,14
+2026-11-18,Orthopedics,COMPLETED,19
+2026-11-18,Orthopedics,NO_SHOW,7
+2026-11-18,Orthopedics,SCHEDULED,13
+2026-11-18,Pediatrics,CANCELLED,10
+2026-11-18,Pediatrics,COMPLETED,21
+2026-11-18,Pediatrics,NO_SHOW,8
+2026-11-18,Pediatrics,SCHEDULED,10
+2026-11-17,Cardiology & Vascular Center,CANCELLED,6
+2026-11-17,Cardiology & Vascular Center,COMPLETED,22
+2026-11-17,Cardiology & Vascular Center,NO_SHOW,11
+2026-11-17,Cardiology & Vascular Center,SCHEDULED,5
+2026-11-17,Emergency & Trauma,CANCELLED,4
+2026-11-17,Emergency & Trauma,COMPLETED,19
+2026-11-17,Emergency & Trauma,NO_SHOW,6
+2026-11-17,Emergency & Trauma,SCHEDULED,8
+2026-11-17,General Medicine OPD,CANCELLED,5
+2026-11-17,General Medicine OPD,COMPLETED,26
+2026-11-17,General Medicine OPD,NO_SHOW,7
+2026-11-17,General Medicine OPD,SCHEDULED,5
+2026-11-17,Inpatient Ward Wing,CANCELLED,8
+2026-11-17,Inpatient Ward Wing,COMPLETED,29
+2026-11-17,Inpatient Ward Wing,NO_SHOW,8
+2026-11-17,Inpatient Ward Wing,SCHEDULED,4
+2026-11-17,Orthopedics,CANCELLED,8
+2026-11-17,Orthopedics,COMPLETED,24
+2026-11-17,Orthopedics,NO_SHOW,6
+2026-11-17,Orthopedics,SCHEDULED,6
+2026-11-17,Pediatrics,CANCELLED,12
+2026-11-17,Pediatrics,COMPLETED,19
+2026-11-17,Pediatrics,NO_SHOW,9
+2026-11-17,Pediatrics,SCHEDULED,16
+2026-11-16,Cardiology & Vascular Center,CANCELLED,10
+2026-11-16,Cardiology & Vascular Center,COMPLETED,23
+2026-11-16,Cardiology & Vascular Center,NO_SHOW,15
+2026-11-16,Cardiology & Vascular Center,SCHEDULED,9
+2026-11-16,Emergency & Trauma,CANCELLED,8
+2026-11-16,Emergency & Trauma,COMPLETED,24
+2026-11-16,Emergency & Trauma,NO_SHOW,8
+2026-11-16,Emergency & Trauma,SCHEDULED,10
+2026-11-16,General Medicine OPD,CANCELLED,7
+2026-11-16,General Medicine OPD,COMPLETED,23
+2026-11-16,General Medicine OPD,NO_SHOW,5
+2026-11-16,General Medicine OPD,SCHEDULED,14
+2026-11-16,Inpatient Ward Wing,CANCELLED,10
+2026-11-16,Inpatient Ward Wing,COMPLETED,27
+2026-11-16,Inpatient Ward Wing,NO_SHOW,6
+2026-11-16,Inpatient Ward Wing,SCHEDULED,7
+2026-11-16,Orthopedics,CANCELLED,5
+2026-11-16,Orthopedics,COMPLETED,21
+2026-11-16,Orthopedics,NO_SHOW,12
+2026-11-16,Orthopedics,SCHEDULED,6
+2026-11-16,Pediatrics,CANCELLED,10
+2026-11-16,Pediatrics,COMPLETED,37
+2026-11-16,Pediatrics,NO_SHOW,5
+2026-11-16,Pediatrics,SCHEDULED,4
+2026-11-15,Cardiology & Vascular Center,CANCELLED,9
+2026-11-15,Cardiology & Vascular Center,COMPLETED,25
+2026-11-15,Cardiology & Vascular Center,NO_SHOW,7
+2026-11-15,Cardiology & Vascular Center,SCHEDULED,8
+2026-11-15,Emergency & Trauma,CANCELLED,7
+2026-11-15,Emergency & Trauma,COMPLETED,27
+2026-11-15,Emergency & Trauma,NO_SHOW,10
+2026-11-15,Emergency & Trauma,SCHEDULED,1
+2026-11-15,General Medicine OPD,CANCELLED,8
+2026-11-15,General Medicine OPD,COMPLETED,18
+2026-11-15,General Medicine OPD,NO_SHOW,8
+2026-11-15,General Medicine OPD,SCHEDULED,3
+2026-11-15,Inpatient Ward Wing,CANCELLED,7
+2026-11-15,Inpatient Ward Wing,COMPLETED,27
+2026-11-15,Inpatient Ward Wing,NO_SHOW,10
+2026-11-15,Inpatient Ward Wing,SCHEDULED,9
+2026-11-15,Orthopedics,CANCELLED,9
+2026-11-15,Orthopedics,COMPLETED,29
+2026-11-15,Orthopedics,NO_SHOW,8
+2026-11-15,Orthopedics,SCHEDULED,4
+2026-11-15,Pediatrics,CANCELLED,8
+2026-11-15,Pediatrics,COMPLETED,25
+2026-11-15,Pediatrics,NO_SHOW,14
+2026-11-15,Pediatrics,SCHEDULED,12
+2026-11-14,Cardiology & Vascular Center,CANCELLED,3
+2026-11-14,Cardiology & Vascular Center,COMPLETED,10
+2026-11-14,Cardiology & Vascular Center,NO_SHOW,6
+2026-11-14,Cardiology & Vascular Center,SCHEDULED,9
+2026-11-14,Emergency & Trauma,CANCELLED,9
+2026-11-14,Emergency & Trauma,COMPLETED,16
+2026-11-14,Emergency & Trauma,NO_SHOW,9
+2026-11-14,Emergency & Trauma,SCHEDULED,5
+2026-11-14,General Medicine OPD,CANCELLED,3
+2026-11-14,General Medicine OPD,COMPLETED,33
+2026-11-14,General Medicine OPD,NO_SHOW,8
+2026-11-14,General Medicine OPD,SCHEDULED,4
+2026-11-14,Inpatient Ward Wing,CANCELLED,11
+2026-11-14,Inpatient Ward Wing,COMPLETED,24
+2026-11-14,Inpatient Ward Wing,NO_SHOW,6
+2026-11-14,Inpatient Ward Wing,SCHEDULED,7
+2026-11-14,Orthopedics,CANCELLED,8
+2026-11-14,Orthopedics,COMPLETED,18
+2026-11-14,Orthopedics,NO_SHOW,6
+2026-11-14,Orthopedics,SCHEDULED,7
+2026-11-14,Pediatrics,CANCELLED,6
+2026-11-14,Pediatrics,COMPLETED,24
+2026-11-14,Pediatrics,NO_SHOW,11
+2026-11-14,Pediatrics,SCHEDULED,7
+2026-11-13,Cardiology & Vascular Center,CANCELLED,8
+2026-11-13,Cardiology & Vascular Center,COMPLETED,29
+2026-11-13,Cardiology & Vascular Center,NO_SHOW,7
+2026-11-13,Cardiology & Vascular Center,SCHEDULED,6
+2026-11-13,Emergency & Trauma,CANCELLED,10
+2026-11-13,Emergency & Trauma,COMPLETED,17
+2026-11-13,Emergency & Trauma,NO_SHOW,8
+2026-11-13,Emergency & Trauma,SCHEDULED,11
+2026-11-13,General Medicine OPD,CANCELLED,10
+2026-11-13,General Medicine OPD,COMPLETED,23
+2026-11-13,General Medicine OPD,NO_SHOW,3
+2026-11-13,General Medicine OPD,SCHEDULED,7
+2026-11-13,Inpatient Ward Wing,CANCELLED,5
+2026-11-13,Inpatient Ward Wing,COMPLETED,27
+2026-11-13,Inpatient Ward Wing,NO_SHOW,9
+2026-11-13,Inpatient Ward Wing,SCHEDULED,14
+2026-11-13,Orthopedics,CANCELLED,6
+2026-11-13,Orthopedics,COMPLETED,26
+2026-11-13,Orthopedics,NO_SHOW,12
+2026-11-13,Orthopedics,SCHEDULED,4
+2026-11-13,Pediatrics,CANCELLED,7
+2026-11-13,Pediatrics,COMPLETED,25
+2026-11-13,Pediatrics,NO_SHOW,12
+2026-11-13,Pediatrics,SCHEDULED,8
+2026-11-12,Cardiology & Vascular Center,CANCELLED,13
+2026-11-12,Cardiology & Vascular Center,COMPLETED,29
+2026-11-12,Cardiology & Vascular Center,NO_SHOW,10
+2026-11-12,Cardiology & Vascular Center,SCHEDULED,7
+2026-11-12,Emergency & Trauma,CANCELLED,4
+2026-11-12,Emergency & Trauma,COMPLETED,24
+2026-11-12,Emergency & Trauma,NO_SHOW,7
+2026-11-12,Emergency & Trauma,SCHEDULED,3
+2026-11-12,General Medicine OPD,CANCELLED,6
+2026-11-12,General Medicine OPD,COMPLETED,22
+2026-11-12,General Medicine OPD,NO_SHOW,7
+2026-11-12,General Medicine OPD,SCHEDULED,7
+2026-11-12,Inpatient Ward Wing,CANCELLED,11
+2026-11-12,Inpatient Ward Wing,COMPLETED,12
+2026-11-12,Inpatient Ward Wing,NO_SHOW,9
+2026-11-12,Inpatient Ward Wing,SCHEDULED,6
+2026-11-12,Orthopedics,CANCELLED,4
+2026-11-12,Orthopedics,COMPLETED,27
+2026-11-12,Orthopedics,NO_SHOW,7
+2026-11-12,Orthopedics,SCHEDULED,12
+2026-11-12,Pediatrics,CANCELLED,5
+2026-11-12,Pediatrics,COMPLETED,22
+2026-11-12,Pediatrics,NO_SHOW,6
+2026-11-12,Pediatrics,SCHEDULED,11
+2026-11-11,Cardiology & Vascular Center,CANCELLED,12
+2026-11-11,Cardiology & Vascular Center,COMPLETED,22
+2026-11-11,Cardiology & Vascular Center,NO_SHOW,9
+2026-11-11,Cardiology & Vascular Center,SCHEDULED,10
+2026-11-11,Emergency & Trauma,CANCELLED,7
+2026-11-11,Emergency & Trauma,COMPLETED,13
+2026-11-11,Emergency & Trauma,NO_SHOW,4
+2026-11-11,Emergency & Trauma,SCHEDULED,7
+2026-11-11,General Medicine OPD,CANCELLED,10
+2026-11-11,General Medicine OPD,COMPLETED,16
+2026-11-11,General Medicine OPD,NO_SHOW,7
+2026-11-11,General Medicine OPD,SCHEDULED,12
+2026-11-11,Inpatient Ward Wing,CANCELLED,13
+2026-11-11,Inpatient Ward Wing,COMPLETED,30
+2026-11-11,Inpatient Ward Wing,NO_SHOW,6
+2026-11-11,Inpatient Ward Wing,SCHEDULED,11
+2026-11-11,Orthopedics,CANCELLED,14
+2026-11-11,Orthopedics,COMPLETED,21
+2026-11-11,Orthopedics,NO_SHOW,5
+2026-11-11,Orthopedics,SCHEDULED,7
+2026-11-11,Pediatrics,CANCELLED,9
+2026-11-11,Pediatrics,COMPLETED,25
+2026-11-11,Pediatrics,NO_SHOW,6
+2026-11-11,Pediatrics,SCHEDULED,3
+2026-11-10,Cardiology & Vascular Center,CANCELLED,9
+2026-11-10,Cardiology & Vascular Center,COMPLETED,18
+2026-11-10,Cardiology & Vascular Center,NO_SHOW,7
+2026-11-10,Cardiology & Vascular Center,SCHEDULED,8
+2026-11-10,Emergency & Trauma,CANCELLED,7
+2026-11-10,Emergency & Trauma,COMPLETED,21
+2026-11-10,Emergency & Trauma,NO_SHOW,7
+2026-11-10,Emergency & Trauma,SCHEDULED,10
+2026-11-10,General Medicine OPD,CANCELLED,8
+2026-11-10,General Medicine OPD,COMPLETED,33
+2026-11-10,General Medicine OPD,NO_SHOW,9
+2026-11-10,General Medicine OPD,SCHEDULED,9
+2026-11-10,Inpatient Ward Wing,CANCELLED,6
+2026-11-10,Inpatient Ward Wing,COMPLETED,26
+2026-11-10,Inpatient Ward Wing,NO_SHOW,6
+2026-11-10,Inpatient Ward Wing,SCHEDULED,11
+2026-11-10,Orthopedics,CANCELLED,5
+2026-11-10,Orthopedics,COMPLETED,26
+2026-11-10,Orthopedics,NO_SHOW,7
+2026-11-10,Orthopedics,SCHEDULED,12
+2026-11-10,Pediatrics,CANCELLED,5
+2026-11-10,Pediatrics,COMPLETED,16
+2026-11-10,Pediatrics,NO_SHOW,5
+2026-11-10,Pediatrics,SCHEDULED,7
+2026-11-09,Cardiology & Vascular Center,CANCELLED,5
+2026-11-09,Cardiology & Vascular Center,COMPLETED,28
+2026-11-09,Cardiology & Vascular Center,NO_SHOW,13
+2026-11-09,Cardiology & Vascular Center,SCHEDULED,9
+2026-11-09,Emergency & Trauma,CANCELLED,4
+2026-11-09,Emergency & Trauma,COMPLETED,18
+2026-11-09,Emergency & Trauma,NO_SHOW,5
+2026-11-09,Emergency & Trauma,SCHEDULED,6
+2026-11-09,General Medicine OPD,CANCELLED,6
+2026-11-09,General Medicine OPD,COMPLETED,23
+2026-11-09,General Medicine OPD,NO_SHOW,7
+2026-11-09,General Medicine OPD,SCHEDULED,7
+2026-11-09,Inpatient Ward Wing,CANCELLED,2
+2026-11-09,Inpatient Ward Wing,COMPLETED,18
+2026-11-09,Inpatient Ward Wing,NO_SHOW,10
+2026-11-09,Inpatient Ward Wing,SCHEDULED,8
+2026-11-09,Orthopedics,CANCELLED,15
+2026-11-09,Orthopedics,COMPLETED,32
+2026-11-09,Orthopedics,NO_SHOW,6
+2026-11-09,Orthopedics,SCHEDULED,12
+2026-11-09,Pediatrics,CANCELLED,14
+2026-11-09,Pediatrics,COMPLETED,31
+2026-11-09,Pediatrics,NO_SHOW,8
+2026-11-09,Pediatrics,SCHEDULED,6
+2026-11-08,Cardiology & Vascular Center,CANCELLED,9
+2026-11-08,Cardiology & Vascular Center,COMPLETED,28
+2026-11-08,Cardiology & Vascular Center,NO_SHOW,12
+2026-11-08,Cardiology & Vascular Center,SCHEDULED,9
+2026-11-08,Emergency & Trauma,CANCELLED,5
+2026-11-08,Emergency & Trauma,COMPLETED,22
+2026-11-08,Emergency & Trauma,NO_SHOW,6
+2026-11-08,Emergency & Trauma,SCHEDULED,8
+2026-11-08,General Medicine OPD,CANCELLED,8
+2026-11-08,General Medicine OPD,COMPLETED,23
+2026-11-08,General Medicine OPD,NO_SHOW,9
+2026-11-08,General Medicine OPD,SCHEDULED,8
+2026-11-08,Inpatient Ward Wing,CANCELLED,7
+2026-11-08,Inpatient Ward Wing,COMPLETED,13
+2026-11-08,Inpatient Ward Wing,NO_SHOW,7
+2026-11-08,Inpatient Ward Wing,SCHEDULED,10
+2026-11-08,Orthopedics,CANCELLED,10
+2026-11-08,Orthopedics,COMPLETED,19
+2026-11-08,Orthopedics,NO_SHOW,7
+2026-11-08,Orthopedics,SCHEDULED,7
+2026-11-08,Pediatrics,CANCELLED,11
+2026-11-08,Pediatrics,COMPLETED,14
+2026-11-08,Pediatrics,NO_SHOW,3
+2026-11-08,Pediatrics,SCHEDULED,5
+2026-11-07,Cardiology & Vascular Center,CANCELLED,9
+2026-11-07,Cardiology & Vascular Center,COMPLETED,23
+2026-11-07,Cardiology & Vascular Center,NO_SHOW,3
+2026-11-07,Cardiology & Vascular Center,SCHEDULED,4
+2026-11-07,Emergency & Trauma,CANCELLED,7
+2026-11-07,Emergency & Trauma,COMPLETED,29
+2026-11-07,Emergency & Trauma,NO_SHOW,7
+2026-11-07,Emergency & Trauma,SCHEDULED,8
+2026-11-07,General Medicine OPD,CANCELLED,5
+2026-11-07,General Medicine OPD,COMPLETED,25
+2026-11-07,General Medicine OPD,NO_SHOW,5
+2026-11-07,General Medicine OPD,SCHEDULED,8
+2026-11-07,Inpatient Ward Wing,CANCELLED,11
+2026-11-07,Inpatient Ward Wing,COMPLETED,23
+2026-11-07,Inpatient Ward Wing,NO_SHOW,12
+2026-11-07,Inpatient Ward Wing,SCHEDULED,7
+2026-11-07,Orthopedics,CANCELLED,15
+2026-11-07,Orthopedics,COMPLETED,23
+2026-11-07,Orthopedics,NO_SHOW,7
+2026-11-07,Orthopedics,SCHEDULED,9
+2026-11-07,Pediatrics,CANCELLED,10
+2026-11-07,Pediatrics,COMPLETED,21
+2026-11-07,Pediatrics,NO_SHOW,8
+2026-11-07,Pediatrics,SCHEDULED,3
+2026-11-06,Cardiology & Vascular Center,CANCELLED,4
+2026-11-06,Cardiology & Vascular Center,COMPLETED,21
+2026-11-06,Cardiology & Vascular Center,NO_SHOW,4
+2026-11-06,Cardiology & Vascular Center,SCHEDULED,6
+2026-11-06,Emergency & Trauma,CANCELLED,6
+2026-11-06,Emergency & Trauma,COMPLETED,29
+2026-11-06,Emergency & Trauma,NO_SHOW,6
+2026-11-06,Emergency & Trauma,SCHEDULED,5
+2026-11-06,General Medicine OPD,CANCELLED,9
+2026-11-06,General Medicine OPD,COMPLETED,13
+2026-11-06,General Medicine OPD,NO_SHOW,9
+2026-11-06,General Medicine OPD,SCHEDULED,5
+2026-11-06,Inpatient Ward Wing,CANCELLED,8
+2026-11-06,Inpatient Ward Wing,COMPLETED,25
+2026-11-06,Inpatient Ward Wing,NO_SHOW,14
+2026-11-06,Inpatient Ward Wing,SCHEDULED,4
+2026-11-06,Orthopedics,CANCELLED,12
+2026-11-06,Orthopedics,COMPLETED,31
+2026-11-06,Orthopedics,NO_SHOW,6
+2026-11-06,Orthopedics,SCHEDULED,7
+2026-11-06,Pediatrics,CANCELLED,6
+2026-11-06,Pediatrics,COMPLETED,20
+2026-11-06,Pediatrics,NO_SHOW,11
+2026-11-06,Pediatrics,SCHEDULED,12
+2026-11-05,Cardiology & Vascular Center,CANCELLED,9
+2026-11-05,Cardiology & Vascular Center,COMPLETED,26
+2026-11-05,Cardiology & Vascular Center,NO_SHOW,7
+2026-11-05,Cardiology & Vascular Center,SCHEDULED,10
+2026-11-05,Emergency & Trauma,CANCELLED,4
+2026-11-05,Emergency & Trauma,COMPLETED,17
+2026-11-05,Emergency & Trauma,NO_SHOW,5
+2026-11-05,Emergency & Trauma,SCHEDULED,8
+2026-11-05,General Medicine OPD,CANCELLED,10
+2026-11-05,General Medicine OPD,COMPLETED,16
+2026-11-05,General Medicine OPD,NO_SHOW,6
+2026-11-05,General Medicine OPD,SCHEDULED,6
+2026-11-05,Inpatient Ward Wing,CANCELLED,6
+2026-11-05,Inpatient Ward Wing,COMPLETED,22
+2026-11-05,Inpatient Ward Wing,NO_SHOW,6
+2026-11-05,Inpatient Ward Wing,SCHEDULED,8
+2026-11-05,Orthopedics,CANCELLED,6
+2026-11-05,Orthopedics,COMPLETED,28
+2026-11-05,Orthopedics,NO_SHOW,10
+2026-11-05,Orthopedics,SCHEDULED,7
+2026-11-05,Pediatrics,CANCELLED,7
+2026-11-05,Pediatrics,COMPLETED,30
+2026-11-05,Pediatrics,NO_SHOW,11
+2026-11-05,Pediatrics,SCHEDULED,10
+2026-11-04,Cardiology & Vascular Center,CANCELLED,9
+2026-11-04,Cardiology & Vascular Center,COMPLETED,29
+2026-11-04,Cardiology & Vascular Center,NO_SHOW,5
+2026-11-04,Cardiology & Vascular Center,SCHEDULED,5
+2026-11-04,Emergency & Trauma,CANCELLED,6
+2026-11-04,Emergency & Trauma,COMPLETED,22
+2026-11-04,Emergency & Trauma,NO_SHOW,3
+2026-11-04,Emergency & Trauma,SCHEDULED,9
+2026-11-04,General Medicine OPD,CANCELLED,8
+2026-11-04,General Medicine OPD,COMPLETED,24
+2026-11-04,General Medicine OPD,NO_SHOW,5
+2026-11-04,General Medicine OPD,SCHEDULED,3
+2026-11-04,Inpatient Ward Wing,CANCELLED,10
+2026-11-04,Inpatient Ward Wing,COMPLETED,30
+2026-11-04,Inpatient Ward Wing,NO_SHOW,4
+2026-11-04,Inpatient Ward Wing,SCHEDULED,6
+2026-11-04,Orthopedics,CANCELLED,12
+2026-11-04,Orthopedics,COMPLETED,24
+2026-11-04,Orthopedics,NO_SHOW,8
+2026-11-04,Orthopedics,SCHEDULED,12
+2026-11-04,Pediatrics,CANCELLED,9
+2026-11-04,Pediatrics,COMPLETED,20
+2026-11-04,Pediatrics,NO_SHOW,7
+2026-11-04,Pediatrics,SCHEDULED,4
+2026-11-03,Cardiology & Vascular Center,CANCELLED,9
+2026-11-03,Cardiology & Vascular Center,COMPLETED,18
+2026-11-03,Cardiology & Vascular Center,NO_SHOW,7
+2026-11-03,Cardiology & Vascular Center,SCHEDULED,5
+2026-11-03,Emergency & Trauma,CANCELLED,8
+2026-11-03,Emergency & Trauma,COMPLETED,30
+2026-11-03,Emergency & Trauma,NO_SHOW,12
+2026-11-03,Emergency & Trauma,SCHEDULED,8
+2026-11-03,General Medicine OPD,CANCELLED,6
+2026-11-03,General Medicine OPD,COMPLETED,18
+2026-11-03,General Medicine OPD,NO_SHOW,5
+2026-11-03,General Medicine OPD,SCHEDULED,11
+2026-11-03,Inpatient Ward Wing,CANCELLED,7
+2026-11-03,Inpatient Ward Wing,COMPLETED,23
+2026-11-03,Inpatient Ward Wing,NO_SHOW,5
+2026-11-03,Inpatient Ward Wing,SCHEDULED,8
+2026-11-03,Orthopedics,CANCELLED,8
+2026-11-03,Orthopedics,COMPLETED,28
+2026-11-03,Orthopedics,NO_SHOW,9
+2026-11-03,Orthopedics,SCHEDULED,12
+2026-11-03,Pediatrics,CANCELLED,8
+2026-11-03,Pediatrics,COMPLETED,27
+2026-11-03,Pediatrics,NO_SHOW,8
+2026-11-03,Pediatrics,SCHEDULED,8
+2026-11-02,Cardiology & Vascular Center,CANCELLED,13
+2026-11-02,Cardiology & Vascular Center,COMPLETED,21
+2026-11-02,Cardiology & Vascular Center,NO_SHOW,10
+2026-11-02,Cardiology & Vascular Center,SCHEDULED,5
+2026-11-02,Emergency & Trauma,CANCELLED,9
+2026-11-02,Emergency & Trauma,COMPLETED,27
+2026-11-02,Emergency & Trauma,NO_SHOW,1
+2026-11-02,Emergency & Trauma,SCHEDULED,12
+2026-11-02,General Medicine OPD,CANCELLED,5
+2026-11-02,General Medicine OPD,COMPLETED,19
+2026-11-02,General Medicine OPD,NO_SHOW,9
+2026-11-02,General Medicine OPD,SCHEDULED,8
+2026-11-02,Inpatient Ward Wing,CANCELLED,4
+2026-11-02,Inpatient Ward Wing,COMPLETED,22
+2026-11-02,Inpatient Ward Wing,NO_SHOW,2
+2026-11-02,Inpatient Ward Wing,SCHEDULED,6
+2026-11-02,Orthopedics,CANCELLED,3
+2026-11-02,Orthopedics,COMPLETED,21
+2026-11-02,Orthopedics,NO_SHOW,5
+2026-11-02,Orthopedics,SCHEDULED,7
+2026-11-02,Pediatrics,CANCELLED,6
+2026-11-02,Pediatrics,COMPLETED,22
+2026-11-02,Pediatrics,NO_SHOW,5
+2026-11-02,Pediatrics,SCHEDULED,9
+2026-11-01,Cardiology & Vascular Center,CANCELLED,8
+2026-11-01,Cardiology & Vascular Center,COMPLETED,34
+2026-11-01,Cardiology & Vascular Center,NO_SHOW,11
+2026-11-01,Cardiology & Vascular Center,SCHEDULED,7
+2026-11-01,Emergency & Trauma,CANCELLED,5
+2026-11-01,Emergency & Trauma,COMPLETED,17
+2026-11-01,Emergency & Trauma,NO_SHOW,16
+2026-11-01,Emergency & Trauma,SCHEDULED,14
+2026-11-01,General Medicine OPD,CANCELLED,7
+2026-11-01,General Medicine OPD,COMPLETED,26
+2026-11-01,General Medicine OPD,NO_SHOW,9
+2026-11-01,General Medicine OPD,SCHEDULED,10
+2026-11-01,Inpatient Ward Wing,CANCELLED,11
+2026-11-01,Inpatient Ward Wing,COMPLETED,22
+2026-11-01,Inpatient Ward Wing,NO_SHOW,4
+2026-11-01,Inpatient Ward Wing,SCHEDULED,2
+2026-11-01,Orthopedics,CANCELLED,11
+2026-11-01,Orthopedics,COMPLETED,26
+2026-11-01,Orthopedics,NO_SHOW,9
+2026-11-01,Orthopedics,SCHEDULED,5
+2026-11-01,Pediatrics,CANCELLED,10
+2026-11-01,Pediatrics,COMPLETED,24
+2026-11-01,Pediatrics,NO_SHOW,9
+2026-11-01,Pediatrics,SCHEDULED,6

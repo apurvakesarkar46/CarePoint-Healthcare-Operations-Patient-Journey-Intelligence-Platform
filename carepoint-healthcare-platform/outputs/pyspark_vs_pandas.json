@@ -1,0 +1,9 @@
+{
+  "file": "appointments.csv",
+  "rows": 8500,
+  "pandas_ms": 4.08,
+  "pandas_groups": 8,
+  "pyspark_available": false,
+  "pyspark_ms": null,
+  "note": "PySpark not installed in local environment; Pandas baseline captured for scale-up plan."
+}

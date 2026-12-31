@@ -1,0 +1,12 @@
+batch_id,source_table,total_records,accepted_records,rejected_records,duplicate_records,unresolved_records,late_arriving,warning_count,critical_failures,rejected_pct_critical,gate_status
+BATCH_2026_12_01_FULL,department_master,10,10,0,0,0,0,0,0,0.0,PASSED
+BATCH_2026_12_01_FULL,doctor_master,44,44,0,0,0,0,0,0,0.0,PASSED
+BATCH_2026_12_01_FULL,patient_master,5251,5020,140,120,35,0,140,20,0.38,PASSED
+BATCH_2026_12_01_FULL,appointments,8500,8250,140,110,0,0,153,97,1.14,PASSED
+BATCH_2026_12_01_FULL,visits,6503,6420,58,25,0,0,55,28,0.43,PASSED
+BATCH_2026_12_01_FULL,lab_orders,4165,4050,85,30,0,489,30,85,2.04,PASSED
+BATCH_2026_12_01_FULL,prescriptions,4800,4700,55,45,0,0,45,55,1.15,PASSED
+BATCH_2026_12_01_FULL,pharmacy_dispensing,4497,4407,70,20,0,0,20,70,1.56,PASSED
+BATCH_2026_12_01_FULL,admissions_discharge,1395,1340,55,0,0,0,0,55,3.94,PASSED
+BATCH_2026_12_01_FULL,bills,5600,5500,0,100,0,0,242,0,0.0,PASSED
+BATCH_2026_12_01_FULL,payments,5835,5685,60,90,0,0,0,150,2.57,PASSED

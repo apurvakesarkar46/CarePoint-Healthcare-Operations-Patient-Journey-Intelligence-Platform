@@ -1,0 +1,744 @@
+{
+  "Q01": {
+    "query_id": "Q01",
+    "title": "Daily appointment volume by department and status",
+    "row_count": 720,
+    "columns": [
+      "appt_date",
+      "department_name",
+      "status",
+      "appointment_count"
+    ],
+    "csv_file": "bi_results/q01.csv",
+    "sample_rows": [
+      {
+        "appt_date": "2026-11-30",
+        "department_name": "Cardiology & Vascular Center",
+        "status": "CANCELLED",
+        "appointment_count": 9
+      },
+      {
+        "appt_date": "2026-11-30",
+        "department_name": "Cardiology & Vascular Center",
+        "status": "COMPLETED",
+        "appointment_count": 21
+      },
+      {
+        "appt_date": "2026-11-30",
+        "department_name": "Cardiology & Vascular Center",
+        "status": "NO_SHOW",
+        "appointment_count": 4
+      },
+      {
+        "appt_date": "2026-11-30",
+        "department_name": "Cardiology & Vascular Center",
+        "status": "SCHEDULED",
+        "appointment_count": 15
+      },
+      {
+        "appt_date": "2026-11-30",
+        "department_name": "Emergency & Trauma",
+        "status": "CANCELLED",
+        "appointment_count": 9
+      }
+    ],
+    "sql": "SELECT\n    SUBSTR(a.appointment_datetime, 1, 10) AS appt_date,\n    d.department_name,\n    a.status,\n    COUNT(*) AS appointment_count\nFROM appointment a\nJOIN department d ON d.department_id = a.department_id\nGROUP BY SUBSTR(a.appointment_datetime, 1, 10), d.department_name, a.status\nORDER BY appt_date DESC, d.department_name, a.status"
+  },
+  "Q02": {
+    "query_id": "Q02",
+    "title": "Appointment-to-visit conversion rate by department",
+    "row_count": 6,
+    "columns": [
+      "department_name",
+      "total_appointments",
+      "converted_visits",
+      "conversion_rate_pct",
+      "noshow_cancel_rate_pct"
+    ],
+    "csv_file": "bi_results/q02.csv",
+    "sample_rows": [
+      {
+        "department_name": "Inpatient Ward Wing",
+        "total_appointments": 1366,
+        "converted_visits": 673,
+        "conversion_rate_pct": 49.27,
+        "noshow_cancel_rate_pct": 32.5
+      },
+      {
+        "department_name": "Emergency & Trauma",
+        "total_appointments": 1287,
+        "converted_visits": 612,
+        "conversion_rate_pct": 47.55,
+        "noshow_cancel_rate_pct": 33.26
+      },
+      {
+        "department_name": "Pediatrics",
+        "total_appointments": 1408,
+        "converted_visits": 663,
+        "conversion_rate_pct": 47.09,
+        "noshow_cancel_rate_pct": 32.95
+      },
+      {
+        "department_name": "Orthopedics",
+        "total_appointments": 1435,
+        "converted_visits": 675,
+        "conversion_rate_pct": 47.04,
+        "noshow_cancel_rate_pct": 34.43
+      },
+      {
+        "department_name": "Cardiology & Vascular Center",
+        "total_appointments": 1401,
+        "converted_visits": 659,
+        "conversion_rate_pct": 47.04,
+        "noshow_cancel_rate_pct": 35.05
+      }
+    ],
+    "sql": "SELECT\n    d.department_name,\n    COUNT(DISTINCT a.appointment_id) AS total_appointments,\n    COUNT(DISTINCT v.visit_id) AS converted_visits,\n    ROUND(100.0 * COUNT(DISTINCT v.visit_id) / NULLIF(COUNT(DISTINCT a.appointment_id), 0), 2) AS conversion_rate_pct,\n    ROUND(100.0 * SUM(CASE WHEN a.status IN ('NO_SHOW', 'CANCELLED') THEN 1 ELSE 0 END) / NULLIF(COUNT(DISTINCT a.appointment_id), 0), 2) AS noshow_cancel_rate_pct\nFROM appointment a\nJOIN department d ON d.department_id = a.department_id\nLEFT JOIN visit v ON v.appointment_id = a.appointment_id\nGROUP BY d.department_name\nORDER BY conversion_rate_pct DESC"
+  },
+  "Q03": {
+    "query_id": "Q03",
+    "title": "Average patient waiting time (minutes) by department and date",
+    "row_count": 180,
+    "columns": [
+      "department_name",
+      "visit_date",
+      "visit_count",
+      "avg_wait_minutes"
+    ],
+    "csv_file": "bi_results/q03.csv",
+    "sample_rows": [
+      {
+        "department_name": "General Medicine OPD",
+        "visit_date": "2026-11-30",
+        "visit_count": 40,
+        "avg_wait_minutes": 37.88
+      },
+      {
+        "department_name": "Cardiology & Vascular Center",
+        "visit_date": "2026-11-30",
+        "visit_count": 20,
+        "avg_wait_minutes": 36.5
+      },
+      {
+        "department_name": "Pediatrics",
+        "visit_date": "2026-11-30",
+        "visit_count": 19,
+        "avg_wait_minutes": 35.47
+      },
+      {
+        "department_name": "Orthopedics",
+        "visit_date": "2026-11-30",
+        "visit_count": 49,
+        "avg_wait_minutes": 34.39
+      },
+      {
+        "department_name": "Emergency & Trauma",
+        "visit_date": "2026-11-30",
+        "visit_count": 39,
+        "avg_wait_minutes": 34.05
+      }
+    ],
+    "sql": "SELECT\n    d.department_name,\n    SUBSTR(v.checkin_time, 1, 10) AS visit_date,\n    COUNT(*) AS visit_count,\n    ROUND(AVG(TIMESTAMPDIFF(MINUTE, v.checkin_time, v.consultation_start)), 2) AS avg_wait_minutes\nFROM visit v\nJOIN department d ON d.department_id = v.department_id\nWHERE v.consultation_start IS NOT NULL\n  AND v.consultation_start >= v.checkin_time\nGROUP BY d.department_name, SUBSTR(v.checkin_time, 1, 10)\nORDER BY visit_date DESC, avg_wait_minutes DESC"
+  },
+  "Q04": {
+    "query_id": "Q04",
+    "title": "Average consultation duration (minutes) by department",
+    "row_count": 6,
+    "columns": [
+      "department_name",
+      "completed_visits",
+      "avg_consultation_minutes",
+      "min_minutes",
+      "max_minutes"
+    ],
+    "csv_file": "bi_results/q04.csv",
+    "sample_rows": [
+      {
+        "department_name": "Emergency & Trauma",
+        "completed_visits": 1211,
+        "avg_consultation_minutes": 27.57,
+        "min_minutes": 7.999999523162842,
+        "max_minutes": 50.00000037252903
+      },
+      {
+        "department_name": "General Medicine OPD",
+        "completed_visits": 1192,
+        "avg_consultation_minutes": 27.47,
+        "min_minutes": 7.999999523162842,
+        "max_minutes": 50.00000037252903
+      },
+      {
+        "department_name": "Orthopedics",
+        "completed_visits": 1264,
+        "avg_consultation_minutes": 27.46,
+        "min_minutes": 7.999999523162842,
+        "max_minutes": 50.00000037252903
+      },
+      {
+        "department_name": "Inpatient Ward Wing",
+        "completed_visits": 1319,
+        "avg_consultation_minutes": 26.73,
+        "min_minutes": 7.999999523162842,
+        "max_minutes": 50.00000037252903
+      },
+      {
+        "department_name": "Cardiology & Vascular Center",
+        "completed_visits": 636,
+        "avg_consultation_minutes": 25.04,
+        "min_minutes": 7.999999523162842,
+        "max_minutes": 42.000000178813934
+      }
+    ],
+    "sql": "SELECT\n    d.department_name,\n    COUNT(*) AS completed_visits,\n    ROUND(AVG(TIMESTAMPDIFF(MINUTE, v.consultation_start, v.consultation_end)), 2) AS avg_consultation_minutes,\n    MIN(TIMESTAMPDIFF(MINUTE, v.consultation_start, v.consultation_end)) AS min_minutes,\n    MAX(TIMESTAMPDIFF(MINUTE, v.consultation_start, v.consultation_end)) AS max_minutes\nFROM visit v\nJOIN department d ON d.department_id = v.department_id\nWHERE v.consultation_start IS NOT NULL\n  AND v.consultation_end IS NOT NULL\n  AND v.consultation_end >= v.consultation_start\nGROUP BY d.department_name\nORDER BY avg_consultation_minutes DESC"
+  },
+  "Q05": {
+    "query_id": "Q05",
+    "title": "Laboratory turnaround time (hours) by test code and department",
+    "row_count": 60,
+    "columns": [
+      "department_name",
+      "test_code",
+      "completed_tests",
+      "avg_tat_hours",
+      "late_over_24h"
+    ],
+    "csv_file": "bi_results/q05.csv",
+    "sample_rows": [
+      {
+        "department_name": "Orthopedics",
+        "test_code": "CRP",
+        "completed_tests": 63,
+        "avg_tat_hours": 45.73,
+        "late_over_24h": 11
+      },
+      {
+        "department_name": "Pediatrics",
+        "test_code": "URINE",
+        "completed_tests": 30,
+        "avg_tat_hours": 36.72,
+        "late_over_24h": 5
+      },
+      {
+        "department_name": "Orthopedics",
+        "test_code": "TROPI",
+        "completed_tests": 68,
+        "avg_tat_hours": 36.03,
+        "late_over_24h": 14
+      },
+      {
+        "department_name": "Pediatrics",
+        "test_code": "CRP",
+        "completed_tests": 28,
+        "avg_tat_hours": 35.63,
+        "late_over_24h": 5
+      },
+      {
+        "department_name": "Emergency & Trauma",
+        "test_code": "CRP",
+        "completed_tests": 73,
+        "avg_tat_hours": 34.56,
+        "late_over_24h": 8
+      }
+    ],
+    "sql": "SELECT\n    d.department_name,\n    l.test_code,\n    COUNT(*) AS completed_tests,\n    ROUND(AVG(TIMESTAMPDIFF(MINUTE, l.ordered_at, l.result_ready_at) / 60.0), 2) AS avg_tat_hours,\n    SUM(CASE WHEN TIMESTAMPDIFF(MINUTE, l.ordered_at, l.result_ready_at) / 60.0 > 24.0 THEN 1 ELSE 0 END) AS late_over_24h\nFROM lab_order l\nJOIN visit v ON v.visit_id = l.visit_id\nJOIN department d ON d.department_id = v.department_id\nWHERE l.result_ready_at IS NOT NULL\n  AND l.result_ready_at >= l.ordered_at\nGROUP BY d.department_name, l.test_code\nORDER BY avg_tat_hours DESC"
+  },
+  "Q06": {
+    "query_id": "Q06",
+    "title": "Lab orders pending beyond 24-hour operational SLA threshold",
+    "row_count": 379,
+    "columns": [
+      "lab_order_id",
+      "visit_id",
+      "department_name",
+      "test_code",
+      "ordered_at",
+      "lab_status",
+      "hours_pending"
+    ],
+    "csv_file": "bi_results/q06.csv",
+    "sample_rows": [
+      {
+        "lab_order_id": "LAB002161",
+        "visit_id": "VIS005576",
+        "department_name": "Orthopedics",
+        "test_code": "TROPI",
+        "ordered_at": "2026-11-01 06:22:00",
+        "lab_status": "PENDING",
+        "hours_pending": 857.6
+      },
+      {
+        "lab_order_id": "LAB001610",
+        "visit_id": "VIS004235",
+        "department_name": "Inpatient Ward Wing",
+        "test_code": "URINE",
+        "ordered_at": "2026-11-01 09:29:00",
+        "lab_status": "PENDING",
+        "hours_pending": 854.5
+      },
+      {
+        "lab_order_id": "LAB002414",
+        "visit_id": "VIS001426",
+        "department_name": "Cardiology & Vascular Center",
+        "test_code": "CBC",
+        "ordered_at": "2026-11-01 09:51:00",
+        "lab_status": "PENDING",
+        "hours_pending": 854.1
+      },
+      {
+        "lab_order_id": "LAB002477",
+        "visit_id": "VIS000546",
+        "department_name": "Cardiology & Vascular Center",
+        "test_code": "TSH",
+        "ordered_at": "2026-11-01 10:07:00",
+        "lab_status": "PENDING",
+        "hours_pending": 853.9
+      },
+      {
+        "lab_order_id": "LAB000527",
+        "visit_id": "VIS000884",
+        "department_name": "Orthopedics",
+        "test_code": "LIPID",
+        "ordered_at": "2026-11-01 12:35:00",
+        "lab_status": "PENDING",
+        "hours_pending": 851.4
+      }
+    ],
+    "sql": "SELECT\n    l.lab_order_id,\n    l.visit_id,\n    d.department_name,\n    l.test_code,\n    l.ordered_at,\n    l.lab_status,\n    ROUND(TIMESTAMPDIFF(MINUTE, l.ordered_at, '2026-12-07 00:00:00') / 60.0, 1) AS hours_pending\nFROM lab_order l\nJOIN visit v ON v.visit_id = l.visit_id\nJOIN department d ON d.department_id = v.department_id\nWHERE l.lab_status = 'PENDING'\n  AND TIMESTAMPDIFF(MINUTE, l.ordered_at, '2026-12-07 00:00:00') / 60.0 > 24.0\nORDER BY hours_pending DESC"
+  },
+  "Q07": {
+    "query_id": "Q07",
+    "title": "Prescribed vs dispensed quantities (partial, excess, exact, undispensed)",
+    "row_count": 4,
+    "columns": [
+      "dispense_recon_status",
+      "prescription_count",
+      "total_prescribed_qty",
+      "total_dispensed_qty",
+      "net_qty_variance"
+    ],
+    "csv_file": "bi_results/q07.csv",
+    "sample_rows": [
+      {
+        "dispense_recon_status": "EXACT_DISPENSE",
+        "prescription_count": 3673,
+        "total_prescribed_qty": 58008,
+        "total_dispensed_qty": 58008,
+        "net_qty_variance": 0
+      },
+      {
+        "dispense_recon_status": "PARTIAL_DISPENSE",
+        "prescription_count": 491,
+        "total_prescribed_qty": 7857,
+        "total_dispensed_qty": 5773,
+        "net_qty_variance": -2084
+      },
+      {
+        "dispense_recon_status": "NOT_DISPENSED",
+        "prescription_count": 293,
+        "total_prescribed_qty": 4582,
+        "total_dispensed_qty": 0,
+        "net_qty_variance": -4582
+      },
+      {
+        "dispense_recon_status": "EXCESS_DISPENSE",
+        "prescription_count": 243,
+        "total_prescribed_qty": 3832,
+        "total_dispensed_qty": 5294,
+        "net_qty_variance": 1462
+      }
+    ],
+    "sql": "SELECT\n    dispense_recon_status,\n    COUNT(*) AS prescription_count,\n    SUM(prescribed_quantity) AS total_prescribed_qty,\n    SUM(dispensed_quantity) AS total_dispensed_qty,\n    SUM(qty_variance) AS net_qty_variance\nFROM vw_rx_dispense_reconciliation\nGROUP BY dispense_recon_status\nORDER BY prescription_count DESC"
+  },
+  "Q08": {
+    "query_id": "Q08",
+    "title": "Daily billing amount, discount and net revenue by department",
+    "row_count": 184,
+    "columns": [
+      "bill_date",
+      "department_name",
+      "bills_count",
+      "gross_amount",
+      "total_discount",
+      "net_revenue"
+    ],
+    "csv_file": "bi_results/q08.csv",
+    "sample_rows": [
+      {
+        "bill_date": "2026-12-01",
+        "department_name": "Inpatient Ward Wing",
+        "bills_count": 5,
+        "gross_amount": 13223.62,
+        "total_discount": 835.75,
+        "net_revenue": 12387.87
+      },
+      {
+        "bill_date": "2026-12-01",
+        "department_name": "Orthopedics",
+        "bills_count": 5,
+        "gross_amount": 10662.35,
+        "total_discount": 554.65,
+        "net_revenue": 10107.7
+      },
+      {
+        "bill_date": "2026-12-01",
+        "department_name": "Emergency & Trauma",
+        "bills_count": 2,
+        "gross_amount": 7297.34,
+        "total_discount": 0.0,
+        "net_revenue": 7297.34
+      },
+      {
+        "bill_date": "2026-12-01",
+        "department_name": "General Medicine OPD",
+        "bills_count": 2,
+        "gross_amount": 5046.89,
+        "total_discount": 641.36,
+        "net_revenue": 4405.53
+      },
+      {
+        "bill_date": "2026-11-30",
+        "department_name": "Inpatient Ward Wing",
+        "bills_count": 45,
+        "gross_amount": 138271.45,
+        "total_discount": 6409.79,
+        "net_revenue": 131861.66
+      }
+    ],
+    "sql": "SELECT\n    b.bill_date,\n    d.department_name,\n    COUNT(*) AS bills_count,\n    ROUND(SUM(b.consultation_charge + b.lab_charge + b.pharmacy_charge), 2) AS gross_amount,\n    ROUND(SUM(b.discount), 2) AS total_discount,\n    ROUND(SUM(b.net_amount), 2) AS net_revenue\nFROM bill b\nJOIN visit v ON v.visit_id = b.visit_id\nJOIN department d ON d.department_id = v.department_id\nGROUP BY b.bill_date, d.department_name\nORDER BY b.bill_date DESC, net_revenue DESC"
+  },
+  "Q09": {
+    "query_id": "Q09",
+    "title": "Bill-to-payment reconciliation summary",
+    "row_count": 4,
+    "columns": [
+      "reconciliation_status",
+      "bill_count",
+      "total_billed",
+      "total_collected",
+      "net_balance_diff"
+    ],
+    "csv_file": "bi_results/q09.csv",
+    "sample_rows": [
+      {
+        "reconciliation_status": "FULLY_PAID",
+        "bill_count": 3903,
+        "total_billed": 10580602.02,
+        "total_collected": 10580602.02,
+        "net_balance_diff": 0.0
+      },
+      {
+        "reconciliation_status": "PARTIALLY_PAID",
+        "bill_count": 720,
+        "total_billed": 2017466.17,
+        "total_collected": 1020105.07,
+        "net_balance_diff": -997361.1
+      },
+      {
+        "reconciliation_status": "UNPAID",
+        "bill_count": 662,
+        "total_billed": 1739370.6,
+        "total_collected": 0.0,
+        "net_balance_diff": -1739370.6
+      },
+      {
+        "reconciliation_status": "OVERPAID",
+        "bill_count": 215,
+        "total_billed": 542131.74,
+        "total_collected": 617215.53,
+        "net_balance_diff": 75083.79
+      }
+    ],
+    "sql": "SELECT\n    reconciliation_status,\n    COUNT(*) AS bill_count,\n    ROUND(SUM(net_amount), 2) AS total_billed,\n    ROUND(SUM(successful_paid), 2) AS total_collected,\n    ROUND(SUM(balance_diff), 2) AS net_balance_diff\nFROM vw_bill_payment_reconciliation\nGROUP BY reconciliation_status\nORDER BY bill_count DESC"
+  },
+  "Q10": {
+    "query_id": "Q10",
+    "title": "Inpatient admission count, avg length of stay (hours), pending discharges",
+    "row_count": 6,
+    "columns": [
+      "ward_id",
+      "total_admissions",
+      "discharged_count",
+      "pending_discharge_count",
+      "avg_los_hours"
+    ],
+    "csv_file": "bi_results/q10.csv",
+    "sample_rows": [
+      {
+        "ward_id": "WARD_ORTHO",
+        "total_admissions": 234,
+        "discharged_count": 200,
+        "pending_discharge_count": 34,
+        "avg_los_hours": 109.99
+      },
+      {
+        "ward_id": "WARD_ICU",
+        "total_admissions": 232,
+        "discharged_count": 200,
+        "pending_discharge_count": 32,
+        "avg_los_hours": 97.6
+      },
+      {
+        "ward_id": "WARD_B1",
+        "total_admissions": 227,
+        "discharged_count": 191,
+        "pending_discharge_count": 36,
+        "avg_los_hours": 104.18
+      },
+      {
+        "ward_id": "WARD_A2",
+        "total_admissions": 223,
+        "discharged_count": 191,
+        "pending_discharge_count": 32,
+        "avg_los_hours": 105.46
+      },
+      {
+        "ward_id": "WARD_A1",
+        "total_admissions": 215,
+        "discharged_count": 188,
+        "pending_discharge_count": 27,
+        "avg_los_hours": 106.14
+      }
+    ],
+    "sql": "SELECT\n    ward_id,\n    COUNT(*) AS total_admissions,\n    SUM(CASE WHEN discharge_status = 'DISCHARGED' THEN 1 ELSE 0 END) AS discharged_count,\n    SUM(CASE WHEN discharge_status = 'ADMITTED' OR discharged_at IS NULL THEN 1 ELSE 0 END) AS pending_discharge_count,\n    ROUND(AVG(CASE WHEN discharged_at IS NOT NULL AND discharged_at >= admitted_at\n                   THEN TIMESTAMPDIFF(MINUTE, admitted_at, discharged_at) / 60.0 END), 2) AS avg_los_hours\nFROM admission\nGROUP BY ward_id\nORDER BY total_admissions DESC"
+  },
+  "Q11": {
+    "query_id": "Q11",
+    "title": "Patient revisit count using canonical patient keys",
+    "row_count": 1834,
+    "columns": [
+      "canonical_patient_key",
+      "city",
+      "gender_code",
+      "total_visits",
+      "departments_visited",
+      "first_visit_date",
+      "last_visit_date"
+    ],
+    "csv_file": "bi_results/q11.csv",
+    "sample_rows": [
+      {
+        "canonical_patient_key": "CPK001121",
+        "city": "Pune",
+        "gender_code": "F",
+        "total_visits": 7,
+        "departments_visited": 3,
+        "first_visit_date": "2026-11-01",
+        "last_visit_date": "2026-11-26"
+      },
+      {
+        "canonical_patient_key": "CPK004387",
+        "city": "Pune",
+        "gender_code": "F",
+        "total_visits": 7,
+        "departments_visited": 6,
+        "first_visit_date": "2026-11-04",
+        "last_visit_date": "2026-11-26"
+      },
+      {
+        "canonical_patient_key": "CPK001221",
+        "city": "Kolkata",
+        "gender_code": "F",
+        "total_visits": 6,
+        "departments_visited": 4,
+        "first_visit_date": "2026-11-02",
+        "last_visit_date": "2026-11-29"
+      },
+      {
+        "canonical_patient_key": "CPK001497",
+        "city": "Pune",
+        "gender_code": "F",
+        "total_visits": 6,
+        "departments_visited": 3,
+        "first_visit_date": "2026-11-09",
+        "last_visit_date": "2026-11-28"
+      },
+      {
+        "canonical_patient_key": "CPK002075",
+        "city": "Ahmedabad",
+        "gender_code": "O",
+        "total_visits": 6,
+        "departments_visited": 4,
+        "first_visit_date": "2026-11-03",
+        "last_visit_date": "2026-11-28"
+      }
+    ],
+    "sql": "SELECT\n    p.canonical_patient_key,\n    p.city,\n    p.gender_code,\n    COUNT(DISTINCT v.visit_id) AS total_visits,\n    COUNT(DISTINCT v.department_id) AS departments_visited,\n    MIN(SUBSTR(v.checkin_time, 1, 10)) AS first_visit_date,\n    MAX(SUBSTR(v.checkin_time, 1, 10)) AS last_visit_date\nFROM patient p\nJOIN visit v ON v.canonical_patient_key = p.canonical_patient_key\nGROUP BY p.canonical_patient_key, p.city, p.gender_code\nHAVING COUNT(DISTINCT v.visit_id) >= 2\nORDER BY total_visits DESC, last_visit_date DESC"
+  },
+  "Q12": {
+    "query_id": "Q12",
+    "title": "Department operational scorecard (combined appointment, visit, lab, rx, billing)",
+    "row_count": 6,
+    "columns": [
+      "department_name",
+      "appointments",
+      "visits",
+      "avg_wait_min",
+      "lab_orders",
+      "pending_labs",
+      "prescriptions",
+      "net_revenue",
+      "collected",
+      "collection_rate_pct"
+    ],
+    "csv_file": "bi_results/q12.csv",
+    "sample_rows": [
+      {
+        "department_name": "Inpatient Ward Wing",
+        "appointments": 1366,
+        "visits": 1344,
+        "avg_wait_min": 35.0,
+        "lab_orders": 834,
+        "pending_labs": 88,
+        "prescriptions": 988,
+        "net_revenue": 3073020.06,
+        "collected": 2500020.23,
+        "collection_rate_pct": 81.35
+      },
+      {
+        "department_name": "Orthopedics",
+        "appointments": 1435,
+        "visits": 1297,
+        "avg_wait_min": 35.5,
+        "lab_orders": 817,
+        "pending_labs": 73,
+        "prescriptions": 966,
+        "net_revenue": 3011242.05,
+        "collected": 2475409.45,
+        "collection_rate_pct": 82.21
+      },
+      {
+        "department_name": "General Medicine OPD",
+        "appointments": 1353,
+        "visits": 1219,
+        "avg_wait_min": 34.1,
+        "lab_orders": 769,
+        "pending_labs": 55,
+        "prescriptions": 892,
+        "net_revenue": 2936205.48,
+        "collected": 2412959.71,
+        "collection_rate_pct": 82.18
+      },
+      {
+        "department_name": "Emergency & Trauma",
+        "appointments": 1287,
+        "visits": 1238,
+        "avg_wait_min": 34.4,
+        "lab_orders": 803,
+        "pending_labs": 82,
+        "prescriptions": 898,
+        "net_revenue": 2832050.55,
+        "collected": 2345769.74,
+        "collection_rate_pct": 82.83
+      },
+      {
+        "department_name": "Cardiology & Vascular Center",
+        "appointments": 1401,
+        "visits": 659,
+        "avg_wait_min": 40.5,
+        "lab_orders": 425,
+        "pending_labs": 37,
+        "prescriptions": 463,
+        "net_revenue": 1530414.24,
+        "collected": 1256640.62,
+        "collection_rate_pct": 82.11
+      }
+    ],
+    "sql": "SELECT\n    d.department_name,\n    COALESCE(a.appt_cnt, 0) AS appointments,\n    COALESCE(v.visit_cnt, 0) AS visits,\n    COALESCE(v.avg_wait_min, 0) AS avg_wait_min,\n    COALESCE(l.lab_cnt, 0) AS lab_orders,\n    COALESCE(l.pending_labs, 0) AS pending_labs,\n    COALESCE(rx.rx_cnt, 0) AS prescriptions,\n    COALESCE(b.net_revenue, 0) AS net_revenue,\n    COALESCE(b.collected, 0) AS collected,\n    ROUND(100.0 * COALESCE(b.collected, 0) / NULLIF(COALESCE(b.net_revenue, 0), 0), 2) AS collection_rate_pct\nFROM department d\nLEFT JOIN (\n    SELECT department_id, COUNT(*) AS appt_cnt\n    FROM appointment GROUP BY department_id\n) a ON a.department_id = d.department_id\nLEFT JOIN (\n    SELECT department_id, COUNT(*) AS visit_cnt,\n           ROUND(AVG(CASE WHEN consultation_start >= checkin_time\n                          THEN TIMESTAMPDIFF(MINUTE, checkin_time, consultation_start) END), 1) AS avg_wait_min\n    FROM visit GROUP BY department_id\n) v ON v.department_id = d.department_id\nLEFT JOIN (\n    SELECT v.department_id, COUNT(*) AS lab_cnt,\n           SUM(CASE WHEN l.lab_status = 'PENDING' THEN 1 ELSE 0 END) AS pending_labs\n    FROM lab_order l JOIN visit v ON v.visit_id = l.visit_id\n    GROUP BY v.department_id\n) l ON l.department_id = d.department_id\nLEFT JOIN (\n    SELECT v.department_id, COUNT(*) AS rx_cnt\n    FROM prescription rx JOIN visit v ON v.visit_id = rx.visit_id\n    GROUP BY v.department_id\n) rx ON rx.department_id = d.department_id\nLEFT JOIN (\n    SELECT v.department_id,\n           ROUND(SUM(b.net_amount), 2) AS net_revenue,\n           ROUND(SUM(bpr.successful_paid), 2) AS collected\n    FROM bill b\n    JOIN visit v ON v.visit_id = b.visit_id\n    JOIN vw_bill_payment_reconciliation bpr ON bpr.bill_id = b.bill_id\n    GROUP BY v.department_id\n) b ON b.department_id = d.department_id\nWHERE d.department_type IN ('OPD', 'EMERGENCY', 'IPD')\nORDER BY net_revenue DESC"
+  },
+  "Q13": {
+    "query_id": "Q13",
+    "title": "Payment mode settlement distribution (Bonus BI)",
+    "row_count": 6,
+    "columns": [
+      "payment_mode",
+      "payment_status",
+      "txn_count",
+      "total_amount"
+    ],
+    "csv_file": "bi_results/q13.csv",
+    "sample_rows": [
+      {
+        "payment_mode": "CARD",
+        "payment_status": "SUCCESS",
+        "txn_count": 1111,
+        "total_amount": 2834651.56
+      },
+      {
+        "payment_mode": "INSURANCE",
+        "payment_status": "SUCCESS",
+        "txn_count": 1313,
+        "total_amount": 2828738.84
+      },
+      {
+        "payment_mode": "UPI",
+        "payment_status": "SUCCESS",
+        "txn_count": 1368,
+        "total_amount": 2608952.04
+      },
+      {
+        "payment_mode": "NETBANKING",
+        "payment_status": "SUCCESS",
+        "txn_count": 779,
+        "total_amount": 1976614.64
+      },
+      {
+        "payment_mode": "CASH",
+        "payment_status": "SUCCESS",
+        "txn_count": 809,
+        "total_amount": 1968965.54
+      }
+    ],
+    "sql": "SELECT\n    payment_mode,\n    payment_status,\n    COUNT(*) AS txn_count,\n    ROUND(SUM(amount), 2) AS total_amount\nFROM payment\nGROUP BY payment_mode, payment_status\nORDER BY total_amount DESC"
+  },
+  "Q14": {
+    "query_id": "Q14",
+    "title": "Daily hospital operations & revenue trend (Bonus Dashboard Trend)",
+    "row_count": 30,
+    "columns": [
+      "op_date",
+      "visits",
+      "bills",
+      "billed_revenue",
+      "collected_revenue"
+    ],
+    "csv_file": "bi_results/q14.csv",
+    "sample_rows": [
+      {
+        "op_date": "2026-11-01",
+        "visits": 243,
+        "bills": 199,
+        "billed_revenue": 539436.53,
+        "collected_revenue": 453509.56
+      },
+      {
+        "op_date": "2026-11-02",
+        "visits": 215,
+        "bills": 185,
+        "billed_revenue": 460289.33,
+        "collected_revenue": 382011.83
+      },
+      {
+        "op_date": "2026-11-03",
+        "visits": 232,
+        "bills": 198,
+        "billed_revenue": 524925.19,
+        "collected_revenue": 445541.93
+      },
+      {
+        "op_date": "2026-11-04",
+        "visits": 224,
+        "bills": 192,
+        "billed_revenue": 501439.8,
+        "collected_revenue": 403727.55
+      },
+      {
+        "op_date": "2026-11-05",
+        "visits": 228,
+        "bills": 199,
+        "billed_revenue": 517245.79,
+        "collected_revenue": 447089.94
+      }
+    ],
+    "sql": "SELECT\n    SUBSTR(v.checkin_time, 1, 10) AS op_date,\n    COUNT(DISTINCT v.visit_id) AS visits,\n    COUNT(DISTINCT b.bill_id) AS bills,\n    ROUND(COALESCE(SUM(b.net_amount), 0), 2) AS billed_revenue,\n    ROUND(COALESCE(SUM(bpr.successful_paid), 0), 2) AS collected_revenue\nFROM visit v\nLEFT JOIN bill b ON b.visit_id = v.visit_id\nLEFT JOIN vw_bill_payment_reconciliation bpr ON bpr.bill_id = b.bill_id\nGROUP BY SUBSTR(v.checkin_time, 1, 10)\nORDER BY op_date ASC"
+  }
+}

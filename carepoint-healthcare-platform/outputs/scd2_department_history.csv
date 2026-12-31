@@ -1,0 +1,12 @@
+dept_hist_sk,department_id,department_name,department_type,active_flag,effective_from,effective_to,current_flag,change_reason
+1,DEPT01,General Medicine OPD,OPD,Y,2025-01-01 00:00:00,,Y,INITIAL_LOAD
+2,DEPT02,Cardiology,OPD,Y,2025-01-01 00:00:00,2026-12-07 09:20:00,N,INITIAL_LOAD
+3,DEPT03,Orthopedics,OPD,Y,2025-01-01 00:00:00,,Y,INITIAL_LOAD
+4,DEPT04,Pediatrics,OPD,Y,2025-01-01 00:00:00,,Y,INITIAL_LOAD
+5,DEPT05,Emergency & Trauma,EMERGENCY,Y,2025-01-01 00:00:00,,Y,INITIAL_LOAD
+6,DEPT06,Inpatient Ward Wing,IPD,Y,2025-01-01 00:00:00,,Y,INITIAL_LOAD
+7,DEPT07,Diagnostic Laboratory,LAB,Y,2025-01-01 00:00:00,,Y,INITIAL_LOAD
+8,DEPT08,Central Pharmacy,PHARMACY,Y,2025-01-01 00:00:00,,Y,INITIAL_LOAD
+9,DEPT09,Revenue & Billing,BILLING,Y,2025-01-01 00:00:00,,Y,INITIAL_LOAD
+10,DEPT10,Radiology Legacy,DIAGNOSTICS,N,2025-06-15 00:00:00,,Y,INITIAL_LOAD
+11,DEPT02,Cardiology & Vascular Center,OPD,Y,2026-12-07 09:20:00,,Y,CDC_UPDATE

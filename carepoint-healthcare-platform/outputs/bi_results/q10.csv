@@ -1,0 +1,7 @@
+ward_id,total_admissions,discharged_count,pending_discharge_count,avg_los_hours
+WARD_ORTHO,234,200,34,109.99
+WARD_ICU,232,200,32,97.6
+WARD_B1,227,191,36,104.18
+WARD_A2,223,191,32,105.46
+WARD_A1,215,188,27,106.14
+WARD_PED,209,185,24,98.89

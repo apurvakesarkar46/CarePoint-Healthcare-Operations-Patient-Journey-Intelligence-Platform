@@ -1,0 +1,27 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/pyenv/versions/3.12.16/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /home/antigravity/carepoint-healthcare-platform
+plugins: anyio-4.16.0
+collecting ... collected 18 items
+
+tests/test_carepoint_pipeline.py::test_parse_timestamp_multiple_formats PASSED [  5%]
+tests/test_carepoint_pipeline.py::test_standardize_patient_gender_and_city PASSED [ 11%]
+tests/test_carepoint_pipeline.py::test_identity_resolution_never_merges_name_only PASSED [ 16%]
+tests/test_carepoint_pipeline.py::test_identity_resolution_blocks_collision PASSED [ 22%]
+tests/test_carepoint_pipeline.py::test_identity_resolution_links_same_person_across_systems PASSED [ 27%]
+tests/test_carepoint_pipeline.py::test_quality_gate_blocks_corrupted_batch_and_passes_clean PASSED [ 33%]
+tests/test_carepoint_pipeline.py::test_warehouse_scale_exceeds_hackathon_minimums PASSED [ 38%]
+tests/test_carepoint_pipeline.py::test_warehouse_foreign_key_constraint_enforced PASSED [ 44%]
+tests/test_carepoint_pipeline.py::test_warehouse_zero_bad_chronology_in_trusted_tables PASSED [ 50%]
+tests/test_carepoint_pipeline.py::test_warehouse_zero_negative_payments PASSED [ 55%]
+tests/test_carepoint_pipeline.py::test_warehouse_unique_transaction_references PASSED [ 61%]
+tests/test_carepoint_pipeline.py::test_idempotent_rerun_proof_artifact PASSED [ 66%]
+tests/test_carepoint_pipeline.py::test_all_seven_incident_cards_passed PASSED [ 72%]
+tests/test_carepoint_pipeline.py::test_reconciliation_totals_consistent PASSED [ 77%]
+tests/test_carepoint_pipeline.py::test_scd_type2_versions_exist PASSED   [ 83%]
+tests/test_carepoint_pipeline.py::test_cdc_deduplicated_sequence_applied PASSED [ 88%]
+tests/test_carepoint_pipeline.py::test_bi_queries_at_least_twelve_executed PASSED [ 94%]
+tests/test_carepoint_pipeline.py::test_dashboard_and_lineage_artifacts_exist PASSED [100%]
+
+============================== 18 passed in 0.74s ==============================

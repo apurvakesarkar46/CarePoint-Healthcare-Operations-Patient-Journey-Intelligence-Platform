@@ -1,0 +1,10 @@
+{
+  "recovery_id": "REC_bills_20261231050930",
+  "dataset": "bills",
+  "date_from": "2026-11-10",
+  "date_to": "2026-11-15",
+  "rows_in_window": 1109,
+  "inserted": 0,
+  "updated": 2,
+  "unchanged": 1107
+}

@@ -1,0 +1,495 @@
+{
+  "total_datasets_profiled": 11,
+  "total_raw_rows": 46600,
+  "datasets": [
+    {
+      "dataset": "department_master",
+      "row_count": 10,
+      "column_count": 5,
+      "columns": [
+        "department_id",
+        "department_name",
+        "department_type",
+        "active_flag",
+        "updated_at"
+      ],
+      "dtypes": {
+        "department_id": "str",
+        "department_name": "str",
+        "department_type": "str",
+        "active_flag": "str",
+        "updated_at": "str"
+      },
+      "business_key": "department_id",
+      "distinct_business_keys": 10,
+      "null_business_keys": 0,
+      "exact_duplicate_rows": 0,
+      "duplicate_business_key_rows": 0,
+      "null_percentage_by_col": {
+        "department_id": 0.0,
+        "department_name": 0.0,
+        "department_type": 0.0,
+        "active_flag": 0.0,
+        "updated_at": 0.0
+      },
+      "non_iso_date_counts": {},
+      "invalid_status_values": {},
+      "financial_or_domain_anomalies": {}
+    },
+    {
+      "dataset": "doctor_master",
+      "row_count": 44,
+      "column_count": 6,
+      "columns": [
+        "doctor_id",
+        "doctor_token",
+        "department_id",
+        "specialty",
+        "active_flag",
+        "updated_at"
+      ],
+      "dtypes": {
+        "doctor_id": "str",
+        "doctor_token": "str",
+        "department_id": "str",
+        "specialty": "str",
+        "active_flag": "str",
+        "updated_at": "str"
+      },
+      "business_key": "doctor_id",
+      "distinct_business_keys": 44,
+      "null_business_keys": 0,
+      "exact_duplicate_rows": 0,
+      "duplicate_business_key_rows": 0,
+      "null_percentage_by_col": {
+        "doctor_id": 0.0,
+        "doctor_token": 0.0,
+        "department_id": 0.0,
+        "specialty": 0.0,
+        "active_flag": 0.0,
+        "updated_at": 0.0
+      },
+      "non_iso_date_counts": {},
+      "invalid_status_values": {},
+      "financial_or_domain_anomalies": {}
+    },
+    {
+      "dataset": "patient_master",
+      "row_count": 5251,
+      "column_count": 9,
+      "columns": [
+        "patient_id",
+        "name_token",
+        "dob",
+        "gender_code",
+        "phone_token",
+        "city",
+        "registration_date",
+        "updated_at",
+        "source_system"
+      ],
+      "dtypes": {
+        "patient_id": "str",
+        "name_token": "str",
+        "dob": "str",
+        "gender_code": "str",
+        "phone_token": "str",
+        "city": "str",
+        "registration_date": "str",
+        "updated_at": "str",
+        "source_system": "str"
+      },
+      "business_key": "patient_id",
+      "distinct_business_keys": 5111,
+      "null_business_keys": 5,
+      "exact_duplicate_rows": 0,
+      "duplicate_business_key_rows": 135,
+      "null_percentage_by_col": {
+        "patient_id": 0.1,
+        "name_token": 0.0,
+        "dob": 0.0,
+        "gender_code": 1.09,
+        "phone_token": 2.72,
+        "city": 1.71,
+        "registration_date": 0.0,
+        "updated_at": 0.0,
+        "source_system": 0.0
+      },
+      "non_iso_date_counts": {
+        "dob": 345,
+        "updated_at": 262
+      },
+      "invalid_status_values": {},
+      "financial_or_domain_anomalies": {}
+    },
+    {
+      "dataset": "appointments",
+      "row_count": 8500,
+      "column_count": 7,
+      "columns": [
+        "appointment_id",
+        "patient_id",
+        "department_id",
+        "doctor_id",
+        "appointment_datetime",
+        "status",
+        "source_system"
+      ],
+      "dtypes": {
+        "appointment_id": "str",
+        "patient_id": "str",
+        "department_id": "str",
+        "doctor_id": "str",
+        "appointment_datetime": "str",
+        "status": "str",
+        "source_system": "str"
+      },
+      "business_key": "appointment_id",
+      "distinct_business_keys": 8390,
+      "null_business_keys": 0,
+      "exact_duplicate_rows": 110,
+      "duplicate_business_key_rows": 110,
+      "null_percentage_by_col": {
+        "appointment_id": 0.0,
+        "patient_id": 0.0,
+        "department_id": 0.0,
+        "doctor_id": 0.0,
+        "appointment_datetime": 0.0,
+        "status": 0.0,
+        "source_system": 0.0
+      },
+      "non_iso_date_counts": {
+        "appointment_datetime": 409
+      },
+      "invalid_status_values": {
+        "COMPLETE": 122,
+        "completed": 121,
+        "Done": 117,
+        "Booked": 60,
+        "scheduled": 55,
+        "no-show": 46,
+        "Cancelled": 45,
+        "No Show": 43,
+        "canceled": 34,
+        "CANCEL": 31,
+        "NOSHOW": 22,
+        "PENDING_REVIEW_X": 13
+      },
+      "financial_or_domain_anomalies": {}
+    },
+    {
+      "dataset": "visits",
+      "row_count": 6503,
+      "column_count": 8,
+      "columns": [
+        "visit_id",
+        "appointment_id",
+        "patient_id",
+        "department_id",
+        "checkin_time",
+        "consultation_start",
+        "consultation_end",
+        "visit_status"
+      ],
+      "dtypes": {
+        "visit_id": "str",
+        "appointment_id": "str",
+        "patient_id": "str",
+        "department_id": "str",
+        "checkin_time": "str",
+        "consultation_start": "str",
+        "consultation_end": "str",
+        "visit_status": "str"
+      },
+      "business_key": "visit_id",
+      "distinct_business_keys": 6478,
+      "null_business_keys": 0,
+      "exact_duplicate_rows": 25,
+      "duplicate_business_key_rows": 25,
+      "null_percentage_by_col": {
+        "visit_id": 0.0,
+        "appointment_id": 38.92,
+        "patient_id": 0.0,
+        "department_id": 0.0,
+        "checkin_time": 0.0,
+        "consultation_start": 0.0,
+        "consultation_end": 2.48,
+        "visit_status": 0.0
+      },
+      "non_iso_date_counts": {},
+      "invalid_status_values": {},
+      "financial_or_domain_anomalies": {}
+    },
+    {
+      "dataset": "lab_orders",
+      "row_count": 4165,
+      "column_count": 8,
+      "columns": [
+        "lab_order_id",
+        "visit_id",
+        "test_code",
+        "ordered_at",
+        "sample_collected_at",
+        "result_ready_at",
+        "lab_status",
+        "updated_at"
+      ],
+      "dtypes": {
+        "lab_order_id": "str",
+        "visit_id": "str",
+        "test_code": "str",
+        "ordered_at": "str",
+        "sample_collected_at": "str",
+        "result_ready_at": "str",
+        "lab_status": "str",
+        "updated_at": "str"
+      },
+      "business_key": "lab_order_id",
+      "distinct_business_keys": 4135,
+      "null_business_keys": 0,
+      "exact_duplicate_rows": 30,
+      "duplicate_business_key_rows": 30,
+      "null_percentage_by_col": {
+        "lab_order_id": 0.0,
+        "visit_id": 0.77,
+        "test_code": 0.0,
+        "ordered_at": 0.0,
+        "sample_collected_at": 0.0,
+        "result_ready_at": 11.36,
+        "lab_status": 0.0,
+        "updated_at": 0.0
+      },
+      "non_iso_date_counts": {},
+      "invalid_status_values": {},
+      "financial_or_domain_anomalies": {}
+    },
+    {
+      "dataset": "prescriptions",
+      "row_count": 4800,
+      "column_count": 6,
+      "columns": [
+        "prescription_id",
+        "visit_id",
+        "medicine_code",
+        "prescribed_quantity",
+        "prescribed_at",
+        "prescription_status"
+      ],
+      "dtypes": {
+        "prescription_id": "str",
+        "visit_id": "str",
+        "medicine_code": "str",
+        "prescribed_quantity": "int64",
+        "prescribed_at": "str",
+        "prescription_status": "str"
+      },
+      "business_key": "prescription_id",
+      "distinct_business_keys": 4755,
+      "null_business_keys": 0,
+      "exact_duplicate_rows": 45,
+      "duplicate_business_key_rows": 45,
+      "null_percentage_by_col": {
+        "prescription_id": 0.0,
+        "visit_id": 0.0,
+        "medicine_code": 0.0,
+        "prescribed_quantity": 0.0,
+        "prescribed_at": 0.0,
+        "prescription_status": 0.0
+      },
+      "non_iso_date_counts": {},
+      "invalid_status_values": {},
+      "financial_or_domain_anomalies": {
+        "invalid_quantity_rows": 35
+      }
+    },
+    {
+      "dataset": "pharmacy_dispensing",
+      "row_count": 4497,
+      "column_count": 6,
+      "columns": [
+        "dispense_id",
+        "prescription_id",
+        "medicine_code",
+        "dispensed_quantity",
+        "dispensed_at",
+        "dispense_status"
+      ],
+      "dtypes": {
+        "dispense_id": "str",
+        "prescription_id": "str",
+        "medicine_code": "str",
+        "dispensed_quantity": "int64",
+        "dispensed_at": "str",
+        "dispense_status": "str"
+      },
+      "business_key": "dispense_id",
+      "distinct_business_keys": 4477,
+      "null_business_keys": 0,
+      "exact_duplicate_rows": 20,
+      "duplicate_business_key_rows": 20,
+      "null_percentage_by_col": {
+        "dispense_id": 0.0,
+        "prescription_id": 0.0,
+        "medicine_code": 0.0,
+        "dispensed_quantity": 0.0,
+        "dispensed_at": 0.0,
+        "dispense_status": 0.0
+      },
+      "non_iso_date_counts": {},
+      "invalid_status_values": {},
+      "financial_or_domain_anomalies": {}
+    },
+    {
+      "dataset": "admissions_discharge",
+      "row_count": 1395,
+      "column_count": 7,
+      "columns": [
+        "admission_id",
+        "patient_id",
+        "visit_id",
+        "ward_id",
+        "admitted_at",
+        "discharged_at",
+        "discharge_status"
+      ],
+      "dtypes": {
+        "admission_id": "str",
+        "patient_id": "str",
+        "visit_id": "str",
+        "ward_id": "str",
+        "admitted_at": "str",
+        "discharged_at": "str",
+        "discharge_status": "str"
+      },
+      "business_key": "admission_id",
+      "distinct_business_keys": 1395,
+      "null_business_keys": 0,
+      "exact_duplicate_rows": 0,
+      "duplicate_business_key_rows": 0,
+      "null_percentage_by_col": {
+        "admission_id": 0.0,
+        "patient_id": 0.0,
+        "visit_id": 1.08,
+        "ward_id": 0.0,
+        "admitted_at": 0.0,
+        "discharged_at": 13.26,
+        "discharge_status": 0.0
+      },
+      "non_iso_date_counts": {},
+      "invalid_status_values": {},
+      "financial_or_domain_anomalies": {}
+    },
+    {
+      "dataset": "bills",
+      "row_count": 5600,
+      "column_count": 10,
+      "columns": [
+        "bill_id",
+        "visit_id",
+        "bill_date",
+        "consultation_charge",
+        "lab_charge",
+        "pharmacy_charge",
+        "discount",
+        "net_amount",
+        "bill_status",
+        "updated_at"
+      ],
+      "dtypes": {
+        "bill_id": "str",
+        "visit_id": "str",
+        "bill_date": "str",
+        "consultation_charge": "float64",
+        "lab_charge": "float64",
+        "pharmacy_charge": "float64",
+        "discount": "float64",
+        "net_amount": "float64",
+        "bill_status": "str",
+        "updated_at": "str"
+      },
+      "business_key": "bill_id",
+      "distinct_business_keys": 5500,
+      "null_business_keys": 0,
+      "exact_duplicate_rows": 60,
+      "duplicate_business_key_rows": 100,
+      "null_percentage_by_col": {
+        "bill_id": 0.0,
+        "visit_id": 0.0,
+        "bill_date": 0.0,
+        "consultation_charge": 0.0,
+        "lab_charge": 0.0,
+        "pharmacy_charge": 0.0,
+        "discount": 0.0,
+        "net_amount": 0.0,
+        "bill_status": 0.0,
+        "updated_at": 0.0
+      },
+      "non_iso_date_counts": {},
+      "invalid_status_values": {},
+      "financial_or_domain_anomalies": {
+        "incorrect_net_amount_rows": 146,
+        "negative_net_amount_rows": 0
+      }
+    },
+    {
+      "dataset": "payments",
+      "row_count": 5835,
+      "column_count": 8,
+      "columns": [
+        "payment_id",
+        "bill_id",
+        "payment_datetime",
+        "amount",
+        "payment_mode",
+        "payment_status",
+        "transaction_reference",
+        "updated_at"
+      ],
+      "dtypes": {
+        "payment_id": "str",
+        "bill_id": "str",
+        "payment_datetime": "str",
+        "amount": "float64",
+        "payment_mode": "str",
+        "payment_status": "str",
+        "transaction_reference": "str",
+        "updated_at": "str"
+      },
+      "business_key": "payment_id",
+      "distinct_business_keys": 5745,
+      "null_business_keys": 0,
+      "exact_duplicate_rows": 90,
+      "duplicate_business_key_rows": 90,
+      "null_percentage_by_col": {
+        "payment_id": 0.0,
+        "bill_id": 0.0,
+        "payment_datetime": 0.0,
+        "amount": 0.0,
+        "payment_mode": 0.0,
+        "payment_status": 0.0,
+        "transaction_reference": 0.0,
+        "updated_at": 0.0
+      },
+      "non_iso_date_counts": {},
+      "invalid_status_values": {},
+      "financial_or_domain_anomalies": {
+        "negative_or_zero_amount_rows": 15,
+        "duplicate_txn_ref_rows": 90
+      }
+    }
+  ],
+  "cross_table_fk_anomalies": {
+    "appointments_unknown_patient": 80,
+    "appointments_unknown_department": 17,
+    "appointments_inactive_department": 35,
+    "appointments_unknown_doctor": 0,
+    "visits_unknown_patient": 0,
+    "visits_unmatched_appointment": 30,
+    "lab_orders_missing_or_invalid_visit": 65,
+    "prescriptions_invalid_visit": 20,
+    "pharmacy_unmatched_prescription": 40,
+    "admissions_missing_or_invalid_visit": 30,
+    "bills_invalid_visit": 0,
+    "payments_orphan_bill": 45
+  }
+}

@@ -1,0 +1,5 @@
+source_name,watermark_column,last_watermark,updated_at
+patient,updated_at,2026-12-06 11:00:00,2026-12-31 05:09:30
+lab_order,updated_at,2026-12-06 12:15:00,2026-12-31 05:09:30
+bill,updated_at,2026-12-01 04:16:00,2026-12-31 05:09:23
+payment,updated_at,2026-12-01 09:16:00,2026-12-31 05:09:23

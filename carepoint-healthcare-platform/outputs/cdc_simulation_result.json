@@ -1,0 +1,53 @@
+{
+  "stats": {
+    "processed": 5,
+    "skipped_duplicate": 1,
+    "inserted": 2,
+    "updated": 2,
+    "deleted": 1
+  },
+  "events": [
+    {
+      "seq": 1001,
+      "op": "INSERT",
+      "entity": "patient",
+      "key": "PAT95001",
+      "status": "APPLIED"
+    },
+    {
+      "seq": 1002,
+      "op": "INSERT",
+      "entity": "patient",
+      "key": "PAT95002",
+      "status": "APPLIED"
+    },
+    {
+      "seq": 1003,
+      "op": "UPDATE",
+      "entity": "patient",
+      "key": "PAT95001",
+      "status": "APPLIED"
+    },
+    {
+      "seq": 1003,
+      "op": "UPDATE",
+      "entity": "patient",
+      "key": "PAT95001",
+      "status": "SKIPPED_DUPLICATE"
+    },
+    {
+      "seq": 1004,
+      "op": "UPDATE",
+      "entity": "department",
+      "key": "DEPT02",
+      "status": "APPLIED"
+    },
+    {
+      "seq": 1005,
+      "op": "DELETE",
+      "entity": "patient",
+      "key": "PAT95002",
+      "status": "APPLIED"
+    }
+  ]
+}

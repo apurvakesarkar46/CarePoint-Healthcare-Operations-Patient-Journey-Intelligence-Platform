@@ -1,0 +1,28 @@
+{
+  "engine": "sqlite",
+  "datasets_profiled": 11,
+  "total_raw_rows": 46600,
+  "table_row_counts": {
+    "department": 10,
+    "doctor": 44,
+    "patient": 5032,
+    "patient_xref": 5123,
+    "appointment": 8250,
+    "visit": 6420,
+    "lab_order": 4050,
+    "prescription": 4700,
+    "pharmacy_dispensing": 4407,
+    "admission": 1340,
+    "bill": 5500,
+    "payment": 5685,
+    "quarantine_records": 1245,
+    "etl_run_control": 14,
+    "patient_scd2": 5044,
+    "department_scd2": 11,
+    "cdc_audit_log": 5
+  },
+  "idempotency_verified": true,
+  "dq_overall_status": "PASSED",
+  "incidents_passed": "7/7",
+  "bi_queries_executed": 14
+}

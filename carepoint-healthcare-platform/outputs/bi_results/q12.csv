@@ -1,0 +1,7 @@
+department_name,appointments,visits,avg_wait_min,lab_orders,pending_labs,prescriptions,net_revenue,collected,collection_rate_pct
+Inpatient Ward Wing,1366,1344,35.0,834,88,988,3073020.06,2500020.23,81.35
+Orthopedics,1435,1297,35.5,817,73,966,3011242.05,2475409.45,82.21
+General Medicine OPD,1353,1219,34.1,769,55,892,2936205.48,2412959.71,82.18
+Emergency & Trauma,1287,1238,34.4,803,82,898,2832050.55,2345769.74,82.83
+Cardiology & Vascular Center,1401,659,40.5,425,37,463,1530414.24,1256640.62,82.11
+Pediatrics,1408,663,39.7,402,44,493,1496638.15,1227122.87,81.99

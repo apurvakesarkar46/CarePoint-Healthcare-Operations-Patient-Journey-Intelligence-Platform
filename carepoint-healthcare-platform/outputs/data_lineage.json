@@ -1,0 +1,91 @@
+{
+  "kpi_lineage_traces": [
+    {
+      "kpi_name": "Payment Collection Rate (%)",
+      "dashboard_tile": "KPI #7 \u2014 Executive Dashboard",
+      "bi_sql_query": "Q09 (sql/05_bi_analytics_queries.sql)",
+      "warehouse_view": "vw_bill_payment_reconciliation",
+      "warehouse_tables": [
+        "bill",
+        "payment",
+        "visit",
+        "department"
+      ],
+      "raw_source_files": [
+        "data/raw/bills.csv",
+        "data/raw/payments.csv",
+        "data/incident_feeds/bills_correction_day2.csv"
+      ],
+      "sample_source_record": {
+        "bill_id": "BILL000015",
+        "visit_id": "VIS002649",
+        "net_amount": 3181.31,
+        "bill_status": "REVISED",
+        "etl_batch_id": "BATCH_INC18_BILL_CORR"
+      },
+      "etl_run_trace": {
+        "run_id": "RUN_BATCH_2026_12_01_FULL_bill",
+        "batch_id": "BATCH_2026_12_01_FULL",
+        "source_name": "bill",
+        "status": "SUCCESS",
+        "rows_inserted": 0,
+        "rows_updated": 0
+      }
+    },
+    {
+      "kpi_name": "Average Waiting Time (min)",
+      "dashboard_tile": "KPI #5 \u2014 Executive Dashboard",
+      "bi_sql_query": "Q03 (sql/05_bi_analytics_queries.sql)",
+      "warehouse_view": "vw_patient_journey",
+      "warehouse_tables": [
+        "visit",
+        "department"
+      ],
+      "raw_source_files": [
+        "data/raw/visits.csv",
+        "data/raw/department_master.csv"
+      ],
+      "sample_source_record": {
+        "visit_id": "VIS000001",
+        "department_id": "DEPT06",
+        "checkin_time": "2026-11-14 16:00:00",
+        "consultation_start": "2026-11-14 16:26:00",
+        "etl_batch_id": "BATCH_2026_12_01_FULL"
+      },
+      "etl_run_trace": {
+        "run_id": "RUN_BATCH_2026_12_01_FULL_visit",
+        "batch_id": "BATCH_2026_12_01_FULL",
+        "source_name": "visit",
+        "status": "SUCCESS"
+      }
+    },
+    {
+      "kpi_name": "Pending Lab Orders (>24h SLA)",
+      "dashboard_tile": "KPI #6 \u2014 Executive Dashboard",
+      "bi_sql_query": "Q06 (sql/05_bi_analytics_queries.sql)",
+      "warehouse_view": "N/A (Direct fact query)",
+      "warehouse_tables": [
+        "lab_order",
+        "visit",
+        "department"
+      ],
+      "raw_source_files": [
+        "data/raw/lab_orders.csv",
+        "data/incident_feeds/lab_orders_late_day2.csv"
+      ],
+      "sample_source_record": {
+        "lab_order_id": "LAB002055",
+        "visit_id": "VIS005718",
+        "lab_status": "RESULT_READY",
+        "updated_at": "2026-11-01 04:22:36",
+        "etl_batch_id": "BATCH_2026_12_01_FULL"
+      },
+      "etl_run_trace": {
+        "run_id": "RUN_BATCH_2026_12_02_INC_lab_inc",
+        "batch_id": "BATCH_2026_12_02_INC",
+        "source_name": "lab_order",
+        "status": "SUCCESS"
+      }
+    }
+  ]
+}

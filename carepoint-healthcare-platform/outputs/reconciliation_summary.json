@@ -1,0 +1,25 @@
+{
+  "total_canonical_patients": 5032,
+  "total_appointments": 8250,
+  "total_visits": 6420,
+  "appointments_without_visits": 4333,
+  "visits_without_appointments_walkin": 2503,
+  "quarantined_lab_missing_visit": 65,
+  "pharmacy_reconciliation": {
+    "exact_dispense": 3673,
+    "partial_dispense": 491,
+    "excess_dispense": 243,
+    "not_dispensed": 293
+  },
+  "billing_reconciliation": {
+    "unpaid": 662,
+    "partially_paid": 720,
+    "fully_paid": 3903,
+    "overpaid": 215,
+    "orphan_payments_quarantined": 45,
+    "total_billed": 14879570.53,
+    "total_successful_paid": 12217922.62
+  },
+  "ipd_pending_discharge": 185,
+  "ipd_invalid_stay_quarantined": 25
+}
