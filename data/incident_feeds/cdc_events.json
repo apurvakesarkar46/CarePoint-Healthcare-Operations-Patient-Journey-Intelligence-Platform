@@ -1,0 +1,84 @@
+[
+  {
+    "seq": 1001,
+    "op": "INSERT",
+    "entity": "patient",
+    "event_time": "2026-12-07 09:00:00",
+    "payload": {
+      "patient_id": "PAT95001",
+      "name_token": "CDC_TOK_1",
+      "dob": "1988-03-11",
+      "gender_code": "M",
+      "phone_token": "PH_CDC_01",
+      "city": "Mumbai",
+      "registration_date": "2026-12-07",
+      "updated_at": "2026-12-07 09:00:00",
+      "source_system": "CDC_STREAM"
+    }
+  },
+  {
+    "seq": 1002,
+    "op": "INSERT",
+    "entity": "patient",
+    "event_time": "2026-12-07 09:05:00",
+    "payload": {
+      "patient_id": "PAT95002",
+      "name_token": "CDC_TOK_2",
+      "dob": "1994-11-22",
+      "gender_code": "F",
+      "phone_token": "PH_CDC_02",
+      "city": "Pune",
+      "registration_date": "2026-12-07",
+      "updated_at": "2026-12-07 09:05:00",
+      "source_system": "CDC_STREAM"
+    }
+  },
+  {
+    "seq": 1003,
+    "op": "UPDATE",
+    "entity": "patient",
+    "event_time": "2026-12-07 09:15:00",
+    "payload": {
+      "patient_id": "PAT95001",
+      "city": "Delhi",
+      "updated_at": "2026-12-07 09:15:00",
+      "source_system": "CDC_STREAM"
+    }
+  },
+  {
+    "seq": 1004,
+    "op": "UPDATE",
+    "entity": "department",
+    "event_time": "2026-12-07 09:20:00",
+    "payload": {
+      "department_id": "DEPT02",
+      "department_name": "Cardiology & Vascular Center",
+      "department_type": "OPD",
+      "active_flag": "Y",
+      "updated_at": "2026-12-07 09:20:00"
+    }
+  },
+  {
+    "seq": 1005,
+    "op": "DELETE",
+    "entity": "patient",
+    "event_time": "2026-12-07 09:30:00",
+    "payload": {
+      "patient_id": "PAT95002",
+      "updated_at": "2026-12-07 09:30:00",
+      "reason": "SYNTHETIC_SOFT_DELETE_TEST"
+    }
+  },
+  {
+    "seq": 1003,
+    "op": "UPDATE",
+    "entity": "patient",
+    "event_time": "2026-12-07 09:15:00",
+    "payload": {
+      "patient_id": "PAT95001",
+      "city": "Delhi",
+      "updated_at": "2026-12-07 09:15:00",
+      "source_system": "CDC_STREAM"
+    }
+  }
+]

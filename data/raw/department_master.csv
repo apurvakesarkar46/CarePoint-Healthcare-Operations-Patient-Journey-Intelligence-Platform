@@ -1,0 +1,11 @@
+department_id,department_name,department_type,active_flag,updated_at
+DEPT01,General Medicine OPD,OPD,Y,2025-01-01 00:00:00
+DEPT02,Cardiology,OPD,Y,2025-01-01 00:00:00
+DEPT03,Orthopedics,OPD,Y,2025-01-01 00:00:00
+DEPT04,Pediatrics,OPD,Y,2025-01-01 00:00:00
+DEPT05,Emergency & Trauma,EMERGENCY,Y,2025-01-01 00:00:00
+DEPT06,Inpatient Ward Wing,IPD,Y,2025-01-01 00:00:00
+DEPT07,Diagnostic Laboratory,LAB,Y,2025-01-01 00:00:00
+DEPT08,Central Pharmacy,PHARMACY,Y,2025-01-01 00:00:00
+DEPT09,Revenue & Billing,BILLING,Y,2025-01-01 00:00:00
+DEPT10,Radiology Legacy,DIAGNOSTICS,N,2025-06-15 00:00:00
