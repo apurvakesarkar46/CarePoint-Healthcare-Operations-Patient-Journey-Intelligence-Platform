@@ -1,0 +1,89 @@
+project_name: "CarePoint Healthcare Operations & Patient Journey Intelligence Platform"
+batch_id: "BATCH_2026_12_01_FULL"
+load_mode: "FULL"  # FULL or INCREMENTAL
+
+database:
+  # Switch to 'mysql' when running against a local MySQL 8.0 server
+  engine: "sqlite"
+  sqlite_path: "outputs/carepoint_dw.sqlite"
+  mysql:
+    host: "127.0.0.1"
+    port: 3306
+    user: "root"
+    password: ""
+    database: "carepoint_dw"
+
+paths:
+  raw_dir: "data/raw"
+  incident_feeds_dir: "data/incident_feeds"
+  sql_dir: "sql"
+  output_dir: "outputs"
+  log_file: "outputs/etl_pipeline.log"
+
+sources:
+  department_master:
+    file: "department_master.csv"
+    target_table: "department"
+    primary_key: "department_id"
+    incremental: false
+  doctor_master:
+    file: "doctor_master.csv"
+    target_table: "doctor"
+    primary_key: "doctor_id"
+    incremental: false
+  patient_master:
+    file: "patient_master.csv"
+    target_table: "patient"
+    primary_key: "canonical_patient_key"
+    incremental: true
+    watermark_column: "updated_at"
+  appointments:
+    file: "appointments.csv"
+    target_table: "appointment"
+    primary_key: "appointment_id"
+    incremental: false
+  visits:
+    file: "visits.csv"
+    target_table: "visit"
+    primary_key: "visit_id"
+    incremental: false
+  lab_orders:
+    file: "lab_orders.csv"
+    target_table: "lab_order"
+    primary_key: "lab_order_id"
+    incremental: true
+    watermark_column: "updated_at"
+  prescriptions:
+    file: "prescriptions.csv"
+    target_table: "prescription"
+    primary_key: "prescription_id"
+    incremental: false
+  pharmacy_dispensing:
+    file: "pharmacy_dispensing.csv"
+    target_table: "pharmacy_dispensing"
+    primary_key: "dispense_id"
+    incremental: false
+  admissions_discharge:
+    file: "admissions_discharge.csv"
+    target_table: "admission"
+    primary_key: "admission_id"
+    incremental: false
+  bills:
+    file: "bills.csv"
+    target_table: "bill"
+    primary_key: "bill_id"
+    incremental: true
+    watermark_column: "updated_at"
+  payments:
+    file: "payments.csv"
+    target_table: "payment"
+    primary_key: "payment_id"
+    incremental: true
+    watermark_column: "updated_at"
+
+quality_thresholds:
+  max_null_pk_pct: 0.0
+  max_rejected_pct_warning: 5.0
+  max_rejected_pct_critical_gate: 15.0
+  lab_pending_sla_hours: 24
+  lab_late_tat_hours: 24
